@@ -1,0 +1,2342 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="中图中华地图版高中地理必修第一册知识框架：单元知识、过程原理、图表判读、易错点与复盘清单。">
+  <title>上海高一上地理知识框架｜中图中华地图版必修第一册</title>
+  <style>
+
+:root {
+  --ink: #243744;
+  --ink-soft: #4c6270;
+  --heading: #123b4b;
+  --teal: #0c6d75;
+  --teal-bright: #2197a0;
+  --teal-pale: #eaf6f6;
+  --amber: #d98217;
+  --amber-pale: #fff7eb;
+  --line: #d8e4e9;
+  --paper: #ffffff;
+  --bg: #edf3f6;
+  --code-bg: #102a38;
+  --code-ink: #e9f5f7;
+  --shadow: 0 24px 70px rgba(21, 57, 76, 0.12);
+  --radius: 22px;
+}
+
+* { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 20px;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at 8% 4%, rgba(44, 151, 160, 0.17), transparent 30rem),
+    radial-gradient(circle at 96% 10%, rgba(235, 159, 65, 0.12), transparent 28rem),
+    var(--bg);
+  background-attachment: fixed;
+  font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC",
+    "Source Han Sans SC", "Segoe UI", system-ui, -apple-system, sans-serif;
+  font-size: 16px;
+  line-height: 1.86;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+a {
+  color: #0a6874;
+  text-decoration: none;
+  transition: color 0.15s ease, background-color 0.15s ease;
+}
+a:hover { color: #074b55; text-decoration: underline; }
+a:focus-visible, summary:focus-visible {
+  outline: 3px solid rgba(31, 143, 154, 0.42);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+.skip-link {
+  position: fixed;
+  top: -80px;
+  left: 18px;
+  z-index: 100;
+  padding: 10px 16px;
+  color: #fff;
+  background: #0d5964;
+  border-radius: 0 0 10px 10px;
+}
+.skip-link:focus { top: 0; }
+
+.layout {
+  display: grid;
+  grid-template-columns: 292px minmax(0, 1fr);
+  gap: 28px;
+  width: min(1540px, 100%);
+  margin: 0 auto;
+  padding: 26px;
+}
+
+/* ---------- Sidebar / contents ---------- */
+.sidebar {
+  position: sticky;
+  top: 26px;
+  align-self: start;
+  max-height: calc(100vh - 52px);
+  overflow: auto;
+  padding: 24px 18px 22px;
+  color: #e8f5f7;
+  background:
+    radial-gradient(circle at 100% 0%, rgba(66, 201, 196, 0.18), transparent 16rem),
+    linear-gradient(155deg, #123b50 0%, #0c4a54 58%, #0d5960 100%);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: var(--radius);
+  box-shadow: 0 20px 50px rgba(14, 53, 70, 0.23);
+  scrollbar-width: thin;
+  scrollbar-color: rgba(210, 240, 242, 0.33) transparent;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #fff;
+  text-decoration: none;
+}
+.brand:hover { color: #fff; text-decoration: none; }
+.brand-mark {
+  display: grid;
+  place-items: center;
+  flex: 0 0 48px;
+  width: 48px;
+  height: 48px;
+  color: #0c4650;
+  background: linear-gradient(145deg, #f7dfb1, #efb85f);
+  border-radius: 15px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.66);
+  font-size: 1.45rem;
+  font-weight: 800;
+  line-height: 1;
+}
+.brand-copy { display: flex; flex-direction: column; line-height: 1.45; }
+.brand-copy strong { color: #fff; font-size: 1.06rem; letter-spacing: 0.04em; }
+.brand-copy small { color: #a9d5d9; font-size: 0.77rem; letter-spacing: 0.08em; }
+
+.toc-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 26px 6px 10px;
+  color: #9ad3d6;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+}
+.toc-label::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: rgba(186, 228, 231, 0.2);
+}
+
+.toc ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.toc > ul > li { margin: 3px 0; }
+.toc > ul > li > a {
+  color: #f1fbfc;
+  font-size: 0.91rem;
+  font-weight: 650;
+}
+.toc ul ul {
+  margin: 2px 0 9px 9px;
+  padding-left: 9px;
+  border-left: 1px solid rgba(181, 226, 230, 0.19);
+}
+.toc ul ul li { margin: 0; }
+.toc ul ul a {
+  display: block;
+  padding: 4px 8px;
+  color: #b9dce0;
+  border-radius: 7px;
+  font-size: 0.82rem;
+  line-height: 1.55;
+}
+.toc a {
+  display: block;
+  padding: 5px 8px;
+  color: #d9eef1;
+  border-radius: 7px;
+  text-decoration: none;
+}
+.toc a:hover {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.1);
+  text-decoration: none;
+}
+
+.mobile-toc {
+  display: none;
+  margin: 0 0 14px;
+  color: var(--heading);
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(21, 57, 76, 0.07);
+}
+.mobile-toc summary {
+  padding: 13px 17px;
+  cursor: pointer;
+  font-weight: 700;
+  list-style-position: inside;
+}
+.mobile-toc .toc {
+  max-height: 56vh;
+  overflow: auto;
+  margin: 0;
+  padding: 4px 16px 17px;
+}
+.mobile-toc .toc ul ul a { color: #315868; }
+.mobile-toc .toc > ul > li > a { color: var(--heading); }
+.mobile-toc .toc ul ul { border-left-color: #c8dfe2; }
+
+/* ---------- Main sheet ---------- */
+.sheet {
+  position: relative;
+  min-width: 0;
+  overflow: hidden;
+  padding: 54px clamp(24px, 5vw, 72px) 48px;
+  background: var(--paper);
+  border: 1px solid rgba(208, 224, 231, 0.86);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+.sheet::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 6px;
+  background: linear-gradient(90deg, #0b5965, #2c9da5 46%, #e7aa4f);
+}
+
+article { min-width: 0; }
+
+article > h1 {
+  margin: 0.15em 0 0.68em;
+  color: #0f3445;
+  font-size: clamp(2rem, 4.3vw, 3.05rem);
+  font-weight: 800;
+  letter-spacing: 0.01em;
+  line-height: 1.28;
+}
+article > h1::after {
+  content: "";
+  display: block;
+  width: 78px;
+  height: 5px;
+  margin-top: 22px;
+  background: linear-gradient(90deg, #16818c, #e7a33e);
+  border-radius: 999px;
+}
+
+article h2 {
+  margin: 3.25rem 0 1.2rem;
+  padding-bottom: 0.52rem;
+  color: #0d5260;
+  border-bottom: 2px solid #b7d9de;
+  font-size: clamp(1.52rem, 2.3vw, 1.9rem);
+  font-weight: 750;
+  letter-spacing: 0.015em;
+  line-height: 1.42;
+  scroll-margin-top: 18px;
+}
+article h3 {
+  margin: 2.55rem 0 1rem;
+  padding-left: 0.8rem;
+  color: #124f5e;
+  border-left: 5px solid #24929c;
+  font-size: 1.38rem;
+  font-weight: 750;
+  line-height: 1.48;
+  scroll-margin-top: 18px;
+}
+article h4 {
+  margin: 2.08rem 0 0.72rem;
+  color: #1c5368;
+  font-size: 1.1rem;
+  font-weight: 750;
+  line-height: 1.55;
+  scroll-margin-top: 18px;
+}
+article p { margin: 0.85em 0; }
+article strong { color: #163b4c; font-weight: 750; }
+article hr {
+  margin: 2.3rem 0;
+  border: 0;
+  border-top: 1px solid var(--line);
+}
+
+article ul, article ol {
+  margin: 0.68em 0;
+  padding-left: 1.75em;
+}
+article li { margin: 0.32em 0; padding-left: 0.12em; }
+article li > ul, article li > ol { margin-top: 0.25em; margin-bottom: 0.25em; }
+article ul > li::marker { color: #14808b; }
+article ol > li::marker { color: #0f7380; font-weight: 700; }
+
+/* ---------- Callouts ---------- */
+blockquote {
+  margin: 1.45rem 0;
+  padding: 1.05rem 1.3rem;
+  color: #274d59;
+  background: #eff8f8;
+  border-left: 4px solid #3a9ca7;
+  border-radius: 0 13px 13px 0;
+}
+blockquote > p:first-child { margin-top: 0; }
+blockquote > p:last-child { margin-bottom: 0; }
+
+blockquote.lead {
+  background: linear-gradient(90deg, #edf7f8, #f7fbfc);
+  border-left-color: #208b96;
+  font-weight: 550;
+}
+blockquote.warning {
+  color: #593b17;
+  background: linear-gradient(100deg, #fff7ea, #fffaf3);
+  border-left-color: #dd851f;
+}
+blockquote.warning strong { color: #a5520a; }
+blockquote.aside {
+  color: #425c69;
+  background: #f4f8fa;
+  border-left-color: #769eac;
+  font-size: 0.95rem;
+}
+blockquote.meta {
+  margin: 0 0 1.8rem;
+  padding: 1.4rem 1.55rem;
+  color: #e7f5f7;
+  background:
+    radial-gradient(circle at 100% 0%, rgba(67, 193, 190, 0.24), transparent 17rem),
+    linear-gradient(135deg, #123b50, #0d6069);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-left: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 15px;
+  box-shadow: 0 12px 28px rgba(16, 63, 77, 0.17);
+}
+blockquote.meta strong { color: #ffd99d; }
+
+/* ---------- Code ---------- */
+code {
+  padding: 0.12em 0.4em;
+  color: #125a65;
+  background: #edf6f7;
+  border: 1px solid #d8e9eb;
+  border-radius: 5px;
+  font-family: "Cascadia Mono", Consolas, "SFMono-Regular", Menlo, "Microsoft YaHei", monospace;
+  font-size: 0.93em;
+  overflow-wrap: anywhere;
+}
+pre {
+  margin: 1.15rem 0 1.4rem;
+  padding: 1.15rem 1.35rem;
+  overflow-x: auto;
+  color: var(--code-ink);
+  background:
+    radial-gradient(circle at 100% 0%, rgba(46, 163, 166, 0.14), transparent 18rem),
+    var(--code-bg);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 14px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  font-size: 0.92rem;
+  line-height: 1.68;
+  tab-size: 4;
+}
+pre code {
+  padding: 0;
+  color: inherit;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  font-size: inherit;
+  overflow-wrap: normal;
+}
+
+/* ---------- Tables ---------- */
+.table-wrap {
+  margin: 1.15rem 0 1.55rem;
+  overflow-x: auto;
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  background: #fff;
+  scrollbar-width: thin;
+  scrollbar-color: #aacbd0 #eff5f6;
+}
+table {
+  width: 100%;
+  min-width: 620px;
+  border-collapse: collapse;
+  font-size: 0.94rem;
+  line-height: 1.7;
+}
+thead th {
+  padding: 0.74rem 0.9rem;
+  color: #fff;
+  background: #14515e;
+  border-right: 1px solid rgba(255, 255, 255, 0.14);
+  font-weight: 700;
+  letter-spacing: 0.025em;
+  text-align: left;
+  white-space: nowrap;
+}
+thead th:last-child { border-right: 0; }
+tbody td {
+  padding: 0.7rem 0.9rem;
+  vertical-align: top;
+  border-top: 1px solid #dce8ed;
+  border-right: 1px solid #e9f0f3;
+}
+tbody td:last-child { border-right: 0; }
+tbody tr:nth-child(even) { background: #f8fbfc; }
+tbody tr:hover { background: #eef8f9; }
+tbody td:first-child { color: #17475a; font-weight: 650; }
+td code { white-space: normal; }
+
+/* ---------- Review checklist ---------- */
+li.task-item {
+  position: relative;
+  margin: 0.48em 0;
+  padding-left: 1.85em;
+  list-style: none;
+}
+li.task-item::before {
+  content: "";
+  position: absolute;
+  top: 0.48em;
+  left: 0;
+  width: 1.05em;
+  height: 1.05em;
+  background: #fff;
+  border: 2px solid #29929c;
+  border-radius: 4px;
+  box-shadow: inset 0 0 0 2px #fff;
+}
+
+/* ---------- Footer / floating control ---------- */
+.doc-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px 20px;
+  margin-top: 3.2rem;
+  padding-top: 1.15rem;
+  color: #718692;
+  border-top: 1px solid var(--line);
+  font-size: 0.8rem;
+  line-height: 1.7;
+}
+.to-top {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 20;
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  color: #fff;
+  background: #0d6570;
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  border-radius: 50%;
+  box-shadow: 0 8px 24px rgba(15, 82, 94, 0.26);
+  font-size: 1.24rem;
+  line-height: 1;
+  text-decoration: none;
+}
+.to-top:hover {
+  color: #fff;
+  background: #0a515b;
+  text-decoration: none;
+  transform: translateY(-1px);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1120px) {
+  .layout {
+    display: block;
+    width: min(1080px, 100%);
+    padding: 16px;
+  }
+  .sidebar { display: none; }
+  .mobile-toc { display: block; }
+  .sheet { padding: 42px clamp(20px, 5vw, 52px) 40px; }
+  .to-top { right: 15px; bottom: 15px; width: 42px; height: 42px; }
+}
+
+@media (max-width: 600px) {
+  body { font-size: 15px; line-height: 1.82; }
+  .layout { padding: 10px; }
+  .sheet { padding: 34px 18px 32px; border-radius: 17px; }
+  article > h1 { font-size: 1.86rem; }
+  article h2 { font-size: 1.42rem; margin-top: 2.65rem; }
+  article h3 { font-size: 1.2rem; }
+  article h4 { font-size: 1.04rem; }
+  blockquote { padding: 0.92rem 1rem; }
+  blockquote.meta { padding: 1.1rem 1.1rem; }
+  pre { padding: 1rem; font-size: 0.84rem; }
+  table { font-size: 0.9rem; }
+  .mobile-toc { border-radius: 12px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  a, .to-top { transition: none; }
+}
+
+/* ---------- Print ---------- */
+@media print {
+  @page { size: A4; margin: 15mm 13mm; }
+  html { scroll-behavior: auto; }
+  body {
+    color: #172b35;
+    background: #fff;
+    font-family: "Microsoft YaHei", "SimSun", sans-serif;
+    font-size: 10.5pt;
+    line-height: 1.65;
+  }
+  .layout { display: block; width: auto; padding: 0; }
+  .sidebar, .mobile-toc, .to-top, .skip-link { display: none !important; }
+  .sheet {
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    overflow: visible;
+  }
+  .sheet::before { display: none; }
+  article > h1 { margin-top: 0; font-size: 23pt; }
+  article > h1::after { margin-top: 10px; height: 3px; }
+  article h2 { margin-top: 1.55em; font-size: 16pt; break-after: avoid; }
+  article h3 { margin-top: 1.35em; font-size: 13pt; break-after: avoid; }
+  article h4 { margin-top: 1.1em; font-size: 11pt; break-after: avoid; }
+  article p, article li { orphans: 3; widows: 3; }
+  article a { color: inherit; text-decoration: none; }
+  blockquote { padding: 0.65em 0.9em; break-inside: avoid; }
+  blockquote.meta { color: #172b35; background: #f0f6f7; border: 1px solid #b9d3d7; box-shadow: none; }
+  blockquote.meta strong { color: #174a59; }
+  blockquote.warning { background: #fff8ee; }
+  code { color: #164b55; background: #f2f6f7; }
+  pre {
+    overflow: visible;
+    color: #17323f;
+    background: #f3f7f8;
+    border: 1px solid #c9dce1;
+    box-shadow: none;
+    font-size: 8.5pt;
+    break-inside: avoid;
+  }
+  pre code { white-space: pre-wrap; overflow-wrap: anywhere; }
+  .table-wrap { overflow: visible; border-radius: 0; break-inside: auto; }
+  table { min-width: 0; font-size: 8.7pt; line-height: 1.55; }
+  thead { display: table-header-group; }
+  thead th { color: #17323f; background: #e7f1f3; border: 1px solid #bfd3d9; white-space: normal; }
+  tbody td { border-color: #d5e1e5; padding: 0.42em 0.5em; }
+  tbody tr:nth-child(even) { background: #f8fbfc; }
+  tbody tr:hover { background: inherit; }
+  tr { break-inside: avoid; }
+  .doc-footer { margin-top: 2em; }
+  .doc-footer, .to-top { display: none !important; }
+}
+
+  </style>
+  <style>
+/* 地理版补充：防止“圈层”“分层”等两字表头被压成竖排 */
+thead th:first-child { white-space: nowrap; }
+@media print {
+  thead th:first-child { white-space: nowrap; }
+}
+  </style>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">跳到正文</a>
+  <div class="layout">
+    <aside class="sidebar">
+      <a class="brand" href="#top" aria-label="返回页面顶部">
+        <span class="brand-mark" aria-hidden="true">地</span>
+        <span class="brand-copy"><strong>地理知识框架</strong><small>中图中华地图版 · 必修第一册</small></span>
+      </a>
+      <div class="toc-label">目录</div>
+      <nav class="toc" aria-label="章节目录"><ul>
+<li><a href="#sec-overview">一、全册总览</a>
+<ul>
+<li><a href="#sec-logic">1. 四单元之间的逻辑关系</a></li>
+<li><a href="#sec-catalog">2. 教材目录速览</a></li>
+<li><a href="#sec-intro">3. 走进地理学与地理信息技术</a></li>
+</ul>
+</li>
+<li><a href="#sec-units">二、分单元知识框架</a>
+<ul>
+<li><a href="#sec-unit1">第1单元 行星地球</a></li>
+<li><a href="#sec-t1">主题1 地球的宇宙环境</a></li>
+<li><a href="#sec-t2">主题2 地球的圈层结构</a></li>
+<li><a href="#sec-t3">主题3 地球的演化过程</a></li>
+<li><a href="#sec-unit2">第2单元 大气环境</a></li>
+<li><a href="#sec-t4">主题4 大气的组成和垂直分层</a></li>
+<li><a href="#sec-t5">主题5 大气的受热过程与运动</a></li>
+<li><a href="#sec-t6">主题6 常见的气象灾害</a></li>
+<li><a href="#sec-unit3">第3单元 水环境</a></li>
+<li><a href="#sec-t7">主题7 自然界的水循环</a></li>
+<li><a href="#sec-t8">主题8 海水的性质和运动</a></li>
+<li><a href="#sec-t9">主题9 常见的海洋灾害</a></li>
+<li><a href="#sec-unit4">第4单元 陆地环境</a></li>
+<li><a href="#sec-t10">主题10 主要地貌类型</a></li>
+<li><a href="#sec-t11">主题11 土壤与植被</a></li>
+<li><a href="#sec-t12">主题12 常见的地质灾害</a></li>
+</ul>
+</li>
+<li><a href="#sec-synthesis">三、跨单元综合：把知识连成线</a>
+<ul>
+<li><a href="#sec-syn1">1. 用“要素—过程—影响”分析地理问题</a></li>
+<li><a href="#sec-syn2">2. 自然地理环境的整体性</a></li>
+<li><a href="#sec-syn3">3. 自然灾害链与上海防灾</a></li>
+<li><a href="#sec-syn4">4. 图表判读速查</a></li>
+<li><a href="#sec-syn5">5. 复盘清单</a></li>
+<li><a href="#sec-syn6">6. 整理依据</a></li>
+</ul>
+</li>
+</ul></nav>
+    </aside>
+    <main id="main-content">
+      <details class="mobile-toc"><summary>展开章节目录</summary><nav class="toc" aria-label="移动端章节目录"><ul>
+<li><a href="#sec-overview">一、全册总览</a>
+<ul>
+<li><a href="#sec-logic">1. 四单元之间的逻辑关系</a></li>
+<li><a href="#sec-catalog">2. 教材目录速览</a></li>
+<li><a href="#sec-intro">3. 走进地理学与地理信息技术</a></li>
+</ul>
+</li>
+<li><a href="#sec-unit1">第1单元 行星地球</a>
+<ul>
+<li><a href="#sec-t1">主题1 地球的宇宙环境</a></li>
+<li><a href="#sec-t2">主题2 地球的圈层结构</a></li>
+<li><a href="#sec-t3">主题3 地球的演化过程</a></li>
+</ul>
+</li>
+<li><a href="#sec-unit2">第2单元 大气环境</a>
+<ul>
+<li><a href="#sec-t4">主题4 大气的组成和垂直分层</a></li>
+<li><a href="#sec-t5">主题5 大气的受热过程与运动</a></li>
+<li><a href="#sec-t6">主题6 常见的气象灾害</a></li>
+</ul>
+</li>
+<li><a href="#sec-unit3">第3单元 水环境</a>
+<ul>
+<li><a href="#sec-t7">主题7 自然界的水循环</a></li>
+<li><a href="#sec-t8">主题8 海水的性质和运动</a></li>
+<li><a href="#sec-t9">主题9 常见的海洋灾害</a></li>
+</ul>
+</li>
+<li><a href="#sec-unit4">第4单元 陆地环境</a>
+<ul>
+<li><a href="#sec-t10">主题10 主要地貌类型</a></li>
+<li><a href="#sec-t11">主题11 土壤与植被</a></li>
+<li><a href="#sec-t12">主题12 常见的地质灾害</a></li>
+</ul>
+</li>
+<li><a href="#sec-synthesis">三、跨单元综合：把知识连成线</a>
+<ul>
+<li><a href="#sec-syn1">1. 用“要素—过程—影响”分析地理问题</a></li>
+<li><a href="#sec-syn2">2. 自然地理环境的整体性</a></li>
+<li><a href="#sec-syn3">3. 自然灾害链与上海防灾</a></li>
+<li><a href="#sec-syn4">4. 图表判读速查</a></li>
+<li><a href="#sec-syn5">5. 复盘清单</a></li>
+<li><a href="#sec-syn6">6. 整理依据</a></li>
+</ul>
+</li>
+</ul></nav></details>
+      <div class="sheet">
+        <article>
+<h1 id="sec-top">上海高一上地理知识框架</h1>
+<blockquote class="meta">
+<p><strong>适用教材</strong>：中国地图出版社、中华地图学社《普通高中教科书·地理·必修 第一册》（2020年8月第1版，2023年6月第5次印刷），上海市中小学（幼儿园）课程改革委员会组织编写，段玉山主编，周义钦、苏小兵副主编，本册主编王军，ISBN 978-7-5588-0257-7。<br />
+<strong>覆盖范围</strong>：“走进地理学”与第1—4单元（行星地球、大气环境、水环境、陆地环境），以及各单元复习指导、实践活动和“地理野外实践活动方法指导”。上海各校进度可能前后调整，部分学校会结合选择性必修内容加深；本框架以必修第一册正文为主线。<br />
+<strong>使用说明</strong>：按“单元→主题→知识块→方法/易错”整理。标有 <strong>【拓展】</strong> 的内容是帮助理解和解题的补充，不属于教材正文必学范围；标有 <strong>【易错】</strong> 的是高频失分点；标有 <strong>【上海】</strong> 的是结合本地情境的案例。</p>
+</blockquote>
+<p><strong>答题约定</strong>：描述类问题按“位置—分布—变化—特征”说清；成因类问题按“自然（气候、地形、水文、土壤、植被）＋人文（人口、城市、产业、交通、技术）”分点；影响类问题分“有利/不利、生态/经济/社会”；措施类问题按“工程、生物、管理、技术”落地。读图先看图名、图例、坐标和单位，再提取数据、比较差异、解释原因。</p>
+<hr />
+<h2 id="sec-overview">一、全册总览</h2>
+<h3 id="sec-logic">1. 四单元之间的逻辑关系</h3>
+<pre><code class="language-text">走进地理学
+  地理学的研究对象、内容体系与地理信息技术（RS、GNSS、GIS）
+        │ 提供“观察—定位—分析—表达”的工具
+        ▼
+第1单元 行星地球
+  宇宙环境、圈层结构、演化过程
+        │ 回答“地球在哪里、由什么组成、怎样演化”
+        ▼
+第2单元 大气环境
+  大气组成与分层、受热过程与运动、气象灾害
+        │ 大气是水与陆地之间物质、能量交换的枢纽
+        ▼
+第3单元 水环境
+  水循环、海水性质与运动、海洋灾害
+        │ 水把大气、陆地、海洋连成一个整体
+        ▼
+第4单元 陆地环境
+  地貌、土壤与植被、地质灾害
+        │ 陆地是自然地理要素相互作用的“舞台”
+        ▼
+跨单元综合
+  自然地理环境的整体性、灾害链、人地协调
+</code></pre>
+<p><strong>一条主线</strong>：宇宙中的地球 → 圈层分化 → 大气圈 → 水圈 → 陆地环境 → 自然要素相互作用。<br />
+<strong>核心观念</strong>：时空尺度（在哪里、什么时间、多大规模）；要素联系（气候、地形、水文、土壤、植被相互影响）；过程演变（过去—现在—未来）；人地协调（人类活动既受自然制约，也改变自然）。</p>
+<h3 id="sec-catalog">2. 教材目录速览</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>单元</th>
+<th>主题</th>
+<th>主要内容</th>
+<th>教材页码</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>走进地理学</td>
+<td>—</td>
+<td>地理学的研究对象、内容体系、地理信息技术</td>
+<td>4</td>
+</tr>
+<tr>
+<td>第1单元</td>
+<td>主题1</td>
+<td>地球的宇宙环境：天体、天体系统、太阳系、太阳辐射与太阳活动</td>
+<td>9</td>
+</tr>
+<tr>
+<td></td>
+<td>主题2</td>
+<td>地球的圈层结构：地震波、内部圈层、外部圈层</td>
+<td>19</td>
+</tr>
+<tr>
+<td></td>
+<td>主题3</td>
+<td>地球的演化过程：地层、地质年代、地球演化史</td>
+<td>26</td>
+</tr>
+<tr>
+<td></td>
+<td>复习与实践</td>
+<td>单元复习指导；借助移动应用程序实地观察星空</td>
+<td>35—36</td>
+</tr>
+<tr>
+<td>第2单元</td>
+<td>主题4</td>
+<td>大气的组成和垂直分层</td>
+<td>39</td>
+</tr>
+<tr>
+<td></td>
+<td>主题5</td>
+<td>大气的受热过程与运动：受热过程、热力环流、风</td>
+<td>48</td>
+</tr>
+<tr>
+<td></td>
+<td>主题6</td>
+<td>常见的气象灾害：台风、洪涝</td>
+<td>58</td>
+</tr>
+<tr>
+<td></td>
+<td>复习与实践</td>
+<td>单元复习指导；校园气象站建设与气象观测</td>
+<td>65—66</td>
+</tr>
+<tr>
+<td>第3单元</td>
+<td>主题7</td>
+<td>自然界的水循环：水圈构成、水循环过程与意义</td>
+<td>69</td>
+</tr>
+<tr>
+<td></td>
+<td>主题8</td>
+<td>海水的性质和运动：温度、盐度、密度、波浪、潮汐、洋流</td>
+<td>75</td>
+</tr>
+<tr>
+<td></td>
+<td>主题9</td>
+<td>常见的海洋灾害：风暴潮、赤潮</td>
+<td>87</td>
+</tr>
+<tr>
+<td></td>
+<td>复习与实践</td>
+<td>单元复习指导；长江口海水盐度变化特征分析</td>
+<td>93—94</td>
+</tr>
+<tr>
+<td>第4单元</td>
+<td>主题10</td>
+<td>主要地貌类型：流水地貌、喀斯特地貌、风成地貌、黄土地貌</td>
+<td>97</td>
+</tr>
+<tr>
+<td></td>
+<td>主题11</td>
+<td>土壤与植被</td>
+<td>105</td>
+</tr>
+<tr>
+<td></td>
+<td>主题12</td>
+<td>常见的地质灾害：地震、滑坡和泥石流</td>
+<td>119</td>
+</tr>
+<tr>
+<td></td>
+<td>复习与实践</td>
+<td>单元复习指导；利用三维GIS观察典型地貌</td>
+<td>126—127</td>
+</tr>
+<tr>
+<td>附录</td>
+<td>—</td>
+<td>地理野外实践活动方法指导；主要地理词汇中英文对照</td>
+<td>129—133</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="sec-intro">3. 走进地理学与地理信息技术</h3>
+<ul>
+<li><strong>地理学的研究对象</strong>：地球表层自然现象和人文现象，以及它们之间的相互关系。它既研究“在哪里、是什么”，也研究“为什么这样分布、会怎样变化”。</li>
+<li><strong>内容体系</strong>：自然地理（地貌、气候、水文、土壤、植被等）＋人文地理（人口、城镇、产业、交通等）＋地理信息技术（遥感、全球导航卫星系统、地理信息系统）。</li>
+<li><strong>三个发展阶段</strong>：古代地理学以描述性记载为主；近代地理学以条理化归纳和解释为主；现代地理学关注地理现象的内在机制并预测其演变。</li>
+<li><strong>地理实践力</strong>：会观察、会观测、会调查、会实验、会制图、会用地理信息技术解决问题。教材中的“探究”“实验”“实践活动”都是在训练这条线索。</li>
+</ul>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>技术</th>
+<th>核心功能</th>
+<th>回答的问题</th>
+<th>典型应用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>遥感（RS）</td>
+<td>从远距离获取地物反射或辐射的电磁波信息，形成影像</td>
+<td>“那里有什么、覆盖多大面积”</td>
+<td>土地利用调查、农作物长势监测、灾害范围评估、城市扩张监测</td>
+</tr>
+<tr>
+<td>全球导航卫星系统（GNSS）</td>
+<td>利用卫星信号确定位置、速度和时间</td>
+<td>“我在哪里、目标在哪里”</td>
+<td>导航定位、测绘、灾害救援、精准农业、共享单车定位</td>
+</tr>
+<tr>
+<td>地理信息系统（GIS）</td>
+<td>对地理数据进行输入、存储、查询、分析、制图和可视化</td>
+<td>“空间上有什么关系、怎样决策”</td>
+<td>选址分析、路径规划、洪水淹没模拟、城市管网管理</td>
+</tr>
+</tbody>
+</table></div>
+<p>三者关系可以记成：<strong>RS 负责“看”，GNSS 负责“定”，GIS 负责“算和画”</strong>。RS 获取面状影像，GNSS 提供精确点位，GIS 把多图层数据叠加分析，最后输出地图或决策方案。</p>
+<hr />
+<h2 id="sec-units">二、分单元知识框架</h2>
+<h2 id="sec-unit1">第1单元 行星地球</h2>
+<blockquote class="lead">
+<p><strong>本单元主线</strong>：先确定地球在宇宙中的位置，再认识地球的圈层结构，最后按时间顺序梳理地球的演化过程。空间、结构、时间三条线索合起来，构成对“地球”的整体认识。</p>
+</blockquote>
+<h3 id="sec-t1">主题1 地球的宇宙环境</h3>
+<h4>1. 天体与天体系统</h4>
+<ul>
+<li><strong>天体</strong>：宇宙中物质和结构的总称，包括自然天体（恒星、星云、行星、卫星、彗星、流星体、星际物质等）和人造天体（航天器、空间站等）。</li>
+<li><strong>最基本的天体</strong>是恒星和星云：恒星由炽热气体组成、能自己发光；星云由气体和尘埃组成、呈云雾状。</li>
+<li><strong>天体系统</strong>：运动着的天体相互吸引、相互绕转，形成不同级别的系统。判断两个天体是否属于同一天体系统，关键看它们之间是否存在绕转关系。</li>
+</ul>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>天体类型</th>
+<th>主要特征</th>
+<th>举例</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>恒星</td>
+<td>炽热气体球，自身发光发热，质量大</td>
+<td>太阳</td>
+</tr>
+<tr>
+<td>星云</td>
+<td>气体和尘埃组成，云雾状，体积和质量很大</td>
+<td>猎户座大星云</td>
+</tr>
+<tr>
+<td>行星</td>
+<td>绕恒星运行，质量较大，呈球状，自身不发光</td>
+<td>地球、火星、木星</td>
+</tr>
+<tr>
+<td>卫星</td>
+<td>绕行星运行</td>
+<td>月球</td>
+</tr>
+<tr>
+<td>彗星</td>
+<td>扁长轨道绕太阳运行，靠近太阳时出现彗尾</td>
+<td>哈雷彗星</td>
+</tr>
+<tr>
+<td>流星体</td>
+<td>星际空间的固体小块，进入大气层摩擦发光形成流星</td>
+<td>流星雨</td>
+</tr>
+<tr>
+<td>星际物质</td>
+<td>星际空间的气体和尘埃</td>
+<td>星际云</td>
+</tr>
+</tbody>
+</table></div>
+<pre><code class="language-text">可观测宇宙（总星系）
+├─ 银河系
+│  ├─ 太阳系
+│  │  ├─ 地月系（地球＋月球）
+│  │  └─ 其他行星系统
+│  └─ 其他恒星系统
+└─ 河外星系
+</code></pre>
+<p>级别由低到高：<strong>地月系 → 太阳系 → 银河系 → 可观测宇宙</strong>。河外星系与银河系同级，不是银河系的组成部分。</p>
+<h4>2. 太阳系与地球</h4>
+<p>太阳系由太阳、八大行星及其卫星、小行星、彗星、流星体和行星际物质组成。八大行星按距日由近及远依次是：<strong>水星、金星、地球、火星、木星、土星、天王星、海王星</strong>。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>分类</th>
+<th>行星</th>
+<th>共同特征</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>类地行星</td>
+<td>水星、金星、地球、火星</td>
+<td>距日近，体积和质量较小，密度较大，表面为岩石</td>
+</tr>
+<tr>
+<td>巨行星</td>
+<td>木星、土星</td>
+<td>体积和质量大，密度小，主要由气体和冰物质组成</td>
+</tr>
+<tr>
+<td>远日行星</td>
+<td>天王星、海王星</td>
+<td>距日远，表面温度低，密度较小</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>小行星带</strong>位于火星轨道和木星轨道之间。</li>
+<li><strong>运动特征</strong>：八大行星绕日公转具有同向性、共面性、近圆性，说明它们可能由同一星云演化而来。</li>
+<li><strong>地球的“普通性”</strong>：从运动特征和结构特征看，地球与其他类地行星相似，只是太阳系中一颗普通行星。</li>
+<li><strong>地球的“特殊性”</strong>：目前已知唯一存在高级智慧生命的行星。条件分外部和自身两类。</li>
+</ul>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>条件类型</th>
+<th>具体条件</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>外部条件</td>
+<td>太阳光照稳定</td>
+<td>太阳生命期长，地球获得持续稳定的能量</td>
+</tr>
+<tr>
+<td></td>
+<td>大小行星各行其道、互不干扰</td>
+<td>提供安全的宇宙环境，减少撞击</td>
+</tr>
+<tr>
+<td>自身条件</td>
+<td>日地距离适中</td>
+<td>地表温度适宜，存在液态水</td>
+</tr>
+<tr>
+<td></td>
+<td>地球质量和体积适中</td>
+<td>能吸引大气，形成适合生物呼吸的大气层</td>
+</tr>
+<tr>
+<td></td>
+<td>自转和公转周期适中</td>
+<td>昼夜、季节温差不过大，适合生命活动</td>
+</tr>
+<tr>
+<td></td>
+<td>存在液态水</td>
+<td>生命活动必需</td>
+</tr>
+</tbody>
+</table></div>
+<h4>3. 太阳辐射对地球的影响</h4>
+<ul>
+<li><strong>太阳辐射</strong>：太阳以电磁波的形式向外传递能量，能量来自太阳内部的核聚变（氢聚变为氦）。</li>
+<li><strong>对自然环境</strong>：维持地表温度；推动水循环、大气运动和生物活动，是地球表层最主要的能量来源。</li>
+<li><strong>对人类活动</strong>：提供太阳能；煤、石油、天然气等化石能源本质上储存的是地质历史时期的太阳能；影响农业、建筑采光、光伏发电等。</li>
+<li><strong>分布差异</strong>：一般由低纬向高纬递减；同纬度地区，海拔高、空气稀薄、晴天多的地方太阳辐射强（如青藏高原）；四川盆地阴雨多，太阳辐射弱。</li>
+</ul>
+<h4>4. 太阳活动及其影响</h4>
+<p>太阳大气从里到外分为光球层、色球层、日冕层，不同层的太阳活动类型不同。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>太阳大气层</th>
+<th>主要活动</th>
+<th>特征</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>光球层</td>
+<td>黑子</td>
+<td>温度比周围低而显得暗；黑子相对数是太阳活动强弱的标志；活动周期约11年</td>
+</tr>
+<tr>
+<td>色球层</td>
+<td>耀斑、日珥</td>
+<td>耀斑是突然增亮的斑块，释放巨大能量，是太阳活动最激烈的显示</td>
+</tr>
+<tr>
+<td>日冕层</td>
+<td>太阳风</td>
+<td>向外抛射高速带电粒子流</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>影响电离层</strong>：扰动电离层，干扰无线电短波通信，甚至造成通信中断。</li>
+<li><strong>影响磁场</strong>：扰动地球磁场，产生“磁暴”，指南针不能正确指示方向。</li>
+<li><strong>产生极光</strong>：高能带电粒子流冲进两极高空大气，产生极光。</li>
+<li><strong>影响航天</strong>：威胁航天器、卫星和宇航员安全，干扰卫星导航与通信。</li>
+<li><strong>与气候相关</strong>：太阳活动与地球上的水旱灾害、气候异常存在一定相关性，但因果机制复杂，不能简单对应。</li>
+</ul>
+<blockquote class="warning">
+<p><strong>【易错】</strong><br />
+① 恒星和星云是最基本的天体，但“最基本”不等于“数量最多”；行星、卫星不发光，不能称为恒星。<br />
+② 天体系统必须存在相互绕转关系；太阳系不包括河外星系，银河系也不等于可观测宇宙。<br />
+③ 黑子并不“黑”，只是温度较低；耀斑在色球层，不在光球层；太阳风在日冕层。<br />
+④ 太阳辐射强不等于气温高：青藏高原太阳辐射强，但海拔高、空气稀薄，气温低。<br />
+⑤ 太阳活动周期约为11年，是统计平均周期，不是精确的11年一次。</p>
+</blockquote>
+<h3 id="sec-t2">主题2 地球的圈层结构</h3>
+<h4>1. 地震波与地球内部圈层的划分</h4>
+<p>人类无法直接观察地球内部，主要依靠地震波传播速度的变化推断内部结构。地震波分为纵波（P波）和横波（S波）。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>地震波</th>
+<th>传播速度</th>
+<th>可通过的介质</th>
+<th>质点振动方向</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>纵波（P波）</td>
+<td>较快</td>
+<td>固体、液体、气体</td>
+<td>与传播方向一致（压缩—拉伸）</td>
+</tr>
+<tr>
+<td>横波（S波）</td>
+<td>较慢</td>
+<td>只能通过固体</td>
+<td>与传播方向垂直</td>
+</tr>
+</tbody>
+</table></div>
+<p>两个关键不连续面：</p>
+<ul>
+<li><strong>莫霍面</strong>：大陆地下平均约33 km（大洋约6 km）处，纵波和横波速度都明显增加，是地壳与地幔的分界。</li>
+<li><strong>古登堡面</strong>：地下约2900 km处，纵波速度突然下降，横波完全消失，是地幔与地核的分界。</li>
+</ul>
+<pre><code class="language-text">地表
+│  地壳（平均约17 km；大陆厚、大洋薄）
+├──────── 莫霍面（P、S波速度都明显增加）
+│  地幔
+│    上地幔（上部有软流层，岩浆主要发源地）
+│    下地幔
+├──────── 古登堡面（P波速度骤降，S波消失）
+│  地核
+│    外核（液态，S波不能通过）
+│    内核（固态）
+└──────── 地心
+</code></pre>
+<h4>2. 地球内部圈层</h4>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>圈层</th>
+<th>范围</th>
+<th>主要特征</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>地壳</td>
+<td>地表至莫霍面</td>
+<td>由岩石组成；厚度不均，大陆地壳厚（平均约33 km），大洋地壳薄（约6 km）；海拔越高，地壳越厚</td>
+</tr>
+<tr>
+<td>地幔</td>
+<td>莫霍面至古登堡面</td>
+<td>分上地幔和下地幔；上地幔上部存在软流层，物质处于熔融状态，是岩浆的主要发源地</td>
+</tr>
+<tr>
+<td>地核</td>
+<td>古登堡面至地心</td>
+<td>分外核和内核；外核呈液态或熔融状态，内核呈固态；温度高、压力大，主要成分是铁和镍</td>
+</tr>
+</tbody>
+</table></div>
+<h4>3. 岩石圈与软流层</h4>
+<ul>
+<li><strong>岩石圈</strong>：地壳和上地幔顶部（软流层以上）由坚硬岩石组成的部分。岩石圈不等于地壳，它比地壳厚。</li>
+<li><strong>软流层</strong>：位于上地幔上部（约80—400 km），物质处于熔融状态，能缓慢流动，是岩浆的主要发源地，也是板块运动的重要基础。</li>
+<li>岩石圈“漂浮”在软流层之上，板块运动、地震、火山、造山运动都与此有关。</li>
+</ul>
+<h4>4. 地球外部圈层</h4>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>圈层</th>
+<th>组成</th>
+<th>主要特点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>大气圈</td>
+<td>气体和悬浮物质</td>
+<td>主要成分是氮和氧；下界为地表，上界可达2000—3000 km；天气现象发生在对流层</td>
+</tr>
+<tr>
+<td>水圈</td>
+<td>海洋、河流、湖泊、冰川、地下水、大气水等</td>
+<td>连续但不规则；海洋水占绝大部分；是物质迁移和能量转换的重要载体</td>
+</tr>
+<tr>
+<td>生物圈</td>
+<td>地球表层生物及其生存环境</td>
+<td>不单独占有空间，渗透于大气圈底部、水圈全部和岩石圈上部；是最活跃的圈层</td>
+</tr>
+</tbody>
+</table></div>
+<p>外部圈层之间相互渗透、相互影响：大气圈为生物提供氧气和二氧化碳，水圈为生物提供水分，生物圈改造大气成分、参与水循环和土壤形成。</p>
+<blockquote class="warning">
+<p><strong>【易错】</strong><br />
+① 岩石圈＝地壳＋上地幔顶部（软流层以上），不能把岩石圈等同于地壳。<br />
+② 软流层位于上地幔上部，不在下地幔，也不在地壳；岩浆主要来自软流层。<br />
+③ 横波不能在液体中传播，因此外核为液态或熔融状态；纵波可以通过外核，所以纵波速度只是下降而不是消失。<br />
+④ 生物圈不单独占有空间，不能说“生物圈位于地表以上”。<br />
+⑤ 地震波速度变化是划分圈层的依据，不是钻探结果。</p>
+</blockquote>
+<h3 id="sec-t3">主题3 地球的演化过程</h3>
+<h4>1. 地层与地质年代</h4>
+<ul>
+<li><strong>地层</strong>：地壳中呈层状分布的岩石层。沉积岩地层一般遵循“下老上新”的规律，未经强烈构造变动时，越往下年龄越老。</li>
+<li><strong>化石</strong>：保存在地层中的古生物遗体、遗物或遗迹。同一时代的地层往往含有相同或相似的化石；不同时代的地层含有不同的化石。化石是确定地层顺序和时代的重要依据。</li>
+<li><strong>地质年代单位</strong>：由大到小为宙、代、纪、世。地球历史约46亿年，前寒武纪约占90%。</li>
+<li><strong>测年方法</strong>：放射性同位素测年（如碳-14测较年轻样品，铀-238测古老岩石）；结合地层叠覆关系和化石组合确定相对年代。</li>
+</ul>
+<h4>2. 主要地质年代与生物演化</h4>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>宙</th>
+<th>代</th>
+<th>主要生物与事件</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>前寒武纪</td>
+<td>冥古宙</td>
+<td>地球形成初期，表面岩浆活动强烈，无生命</td>
+</tr>
+<tr>
+<td></td>
+<td>太古宙</td>
+<td>原始海洋形成，蓝藻等原核生物出现，开始通过光合作用释放氧气</td>
+</tr>
+<tr>
+<td></td>
+<td>元古宙</td>
+<td>藻类繁盛，多细胞生物出现，大气中氧气含量逐渐增加</td>
+</tr>
+<tr>
+<td>显生宙</td>
+<td>古生代</td>
+<td>早期海洋无脊椎动物繁盛（三叶虫、笔石等）；中期鱼类繁盛；晚期两栖类、爬行类出现，蕨类植物繁盛，是重要成煤期</td>
+</tr>
+<tr>
+<td></td>
+<td>中生代</td>
+<td>爬行动物时代，恐龙繁盛；裸子植物繁盛；重要成煤期；末期发生生物大灭绝，恐龙灭绝</td>
+</tr>
+<tr>
+<td></td>
+<td>新生代</td>
+<td>哺乳动物时代；被子植物繁盛；第四纪出现人类</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>古生代末期</strong>：约2.5亿年前，发生地球历史上规模最大的生物大灭绝，海洋生物大量消失。</li>
+<li><strong>中生代末期</strong>：约6600万年前，恐龙等大量生物灭绝，为哺乳动物兴起提供空间。</li>
+<li><strong>演化总趋势</strong>：由简单到复杂、由低级到高级、由海洋到陆地、由水生到陆生。</li>
+</ul>
+<h4>3. 地球演化史的四个阶段</h4>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>阶段</th>
+<th>时间（约）</th>
+<th>主要特征</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>地球形成与原始圈层分化</td>
+<td>46亿—40亿年前</td>
+<td>地球形成，内部物质分异，逐渐形成地壳、地幔、地核；原始大气和原始海洋形成</td>
+</tr>
+<tr>
+<td>生命起源与低等生物发展阶段</td>
+<td>40亿—5.4亿年前</td>
+<td>原始海洋中出现生命，蓝藻等原核生物、藻类和多细胞生物先后出现，大气逐渐富含氧气</td>
+</tr>
+<tr>
+<td>生物大发展与大灭绝阶段</td>
+<td>5.4亿—0.66亿年前</td>
+<td>寒武纪生物大爆发，海洋无脊椎动物、鱼类、两栖类、爬行类、恐龙先后繁盛；蕨类、裸子植物繁盛；发生多次生物大灭绝</td>
+</tr>
+<tr>
+<td>哺乳动物与人类发展阶段</td>
+<td>0.66亿年前至今</td>
+<td>哺乳动物和被子植物繁盛，第四纪出现人类；人类活动开始显著改变地表环境</td>
+</tr>
+</tbody>
+</table></div>
+<h4>4. 化石与测年方法</h4>
+<ul>
+<li><strong>相对年代</strong>：利用地层叠覆关系（下老上新）、化石顺序、构造切割关系判断先后。</li>
+<li><strong>绝对年代</strong>：利用放射性同位素的衰变规律测定。碳-14半衰期约5730年，适合数万年以内的样品；铀-238半衰期约45亿年，适合测定古老岩石。</li>
+<li><strong>注意</strong>：地层倒转、断层错动、岩浆侵入会使“下老上新”出现例外，需要结合构造现象综合判断。</li>
+</ul>
+<blockquote class="warning">
+<p><strong>【易错】</strong><br />
+① 前寒武纪约占地球历史的90%，不是“寒武纪以前很短的一段时间”。<br />
+② 蓝藻是原核生物，不是藻类植物；元古宙才出现多细胞生物。<br />
+③ 恐龙生活在中生代，不是古生代；古生代末期和中生代末期是两次重要生物大灭绝，前者规模更大。<br />
+④ 地层“下老上新”只在未经倒转、错断的沉积岩层中成立。<br />
+⑤ 化石只能保存在沉积岩中，岩浆岩、变质岩中一般难以保存完整化石。</p>
+</blockquote>
+<h2 id="sec-unit2">第2单元 大气环境</h2>
+<blockquote class="lead">
+<p><strong>本单元主线</strong>：先认识大气的“成分和分层”，再理解大气“怎样受热、怎样运动”，最后把原理落到台风、洪涝等气象灾害上。核心逻辑是“太阳辐射→冷热不均→气压差异→空气运动→天气与灾害”。</p>
+</blockquote>
+<h3 id="sec-t4">主题4 大气的组成和垂直分层</h3>
+<h4>1. 大气的组成及作用</h4>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>成分</th>
+<th>体积分数（干洁空气）</th>
+<th>主要作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>氮（N₂）</td>
+<td>约78%</td>
+<td>生物体内蛋白质等的基本元素；性质稳定，稀释氧气</td>
+</tr>
+<tr>
+<td>氧（O₂）</td>
+<td>约21%</td>
+<td>生物呼吸作用必需；参与燃烧和氧化反应</td>
+</tr>
+<tr>
+<td>氩（Ar）等稀有气体</td>
+<td>约0.93%</td>
+<td>含量少，性质稳定</td>
+</tr>
+<tr>
+<td>二氧化碳（CO₂）</td>
+<td>约0.03%</td>
+<td>绿色植物光合作用的原料；吸收地面长波辐射，具有保温作用</td>
+</tr>
+<tr>
+<td>水汽</td>
+<td>因时因地变化大</td>
+<td>成云致雨的必要条件；吸收地面辐射，影响气温</td>
+</tr>
+<tr>
+<td>杂质（尘埃）</td>
+<td>含量不定</td>
+<td>作为凝结核，促进水汽凝结；参与散射，影响能见度</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>臭氧（O₃）</strong>：集中在平流层，能吸收紫外线，保护地表生物，被称为“地球的保护伞”。</li>
+<li><strong>人类活动的影响</strong>：燃烧化石燃料使 CO₂ 增多，增强温室效应；氟氯烃等破坏臭氧层；颗粒物排放造成雾霾，影响空气质量与能见度。</li>
+</ul>
+<h4>2. 大气的垂直分层</h4>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>分层</th>
+<th>高度范围</th>
+<th>气温随高度变化</th>
+<th>运动特征</th>
+<th>与人类的关系</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>对流层</td>
+<td>低纬约17—18 km，中纬约10—12 km，高纬约8—9 km</td>
+<td>随高度升高而降低，平均每升高100 m约降低0.6℃</td>
+<td>对流运动显著</td>
+<td>水汽、杂质集中，天气现象复杂多变，与人类关系最密切</td>
+</tr>
+<tr>
+<td>平流层</td>
+<td>对流层顶至约50—55 km</td>
+<td>随高度升高而升高（臭氧吸收紫外线）</td>
+<td>以平流运动为主</td>
+<td>水汽、杂质少，能见度好，大气平稳，适合高空飞行；有臭氧层</td>
+</tr>
+<tr>
+<td>高层大气</td>
+<td>约50—55 km以上</td>
+<td>先随高度降低，再随高度升高</td>
+<td>空气稀薄，存在电离层</td>
+<td>电离层能反射无线电短波，影响无线电通信；有极光、流星现象</td>
+</tr>
+</tbody>
+</table></div>
+<h4>3. 各层与人类活动</h4>
+<ul>
+<li><strong>对流层</strong>：云、雨、雪、雾、雷电等天气现象都发生在这一层；飞机在对流层飞行易颠簸，所以民航多在平流层底部飞行。</li>
+<li><strong>平流层</strong>：大气平稳、能见度好，适合高空飞行；臭氧层吸收紫外线，保护地球生命。</li>
+<li><strong>高层大气</strong>：电离层反射无线电短波，短波通信、广播依赖它；太阳活动强烈时会干扰电离层，影响通信。</li>
+</ul>
+<blockquote class="warning">
+<p><strong>【易错】</strong><br />
+① 对流层的高度因纬度而异：低纬最厚、高纬最薄，不能记成固定12 km。<br />
+② 对流层气温随高度升高而降低，平流层相反；不要把所有大气层都当成“越高越冷”。<br />
+③ 天气现象发生在对流层，不是平流层；平流层大气平稳，适合飞行。<br />
+④ 臭氧层在平流层，不在对流层；臭氧是吸收紫外线，不是吸收红外线。<br />
+⑤ 二氧化碳含量虽少，却是重要的温室气体，不能因“比例小”而忽略其作用。</p>
+</blockquote>
+<h3 id="sec-t5">主题5 大气的受热过程与运动</h3>
+<h4>1. 大气受热过程</h4>
+<pre><code class="language-text">太阳短波辐射
+   │ 穿过大气时被削弱（吸收、反射、散射）
+   ▼
+地面吸收 → 地面增温
+   │ 地面以长波辐射向上传递（地面辐射）
+   ▼
+大气中的水汽、CO₂吸收地面辐射 → 大气增温
+   │ 大气以大气逆辐射把热量还给地面
+   ▼
+地面保温（大气逆辐射补偿地面损失的热量）
+</code></pre>
+<p>记忆口诀：<strong>太阳暖大地，大地暖大气，大气还大地</strong>。</p>
+<ul>
+<li><strong>削弱作用</strong>：吸收（具有选择性，臭氧吸收紫外线，水汽和 CO₂ 吸收红外线）、反射（云层和尘埃，无选择性，云越厚反射越强）、散射（空气分子和细小尘埃，蓝光最易被散射，所以天空呈蔚蓝色；日出日落时阳光穿过大气路径长，蓝光被散射掉，剩下红光）。</li>
+<li><strong>保温作用</strong>：大气逆辐射把热量还给地面，补偿地面辐射损失的热量。云量多、水汽多、CO₂ 浓度高时，大气逆辐射强，保温作用强。</li>
+</ul>
+<h4>2. 大气受热原理的应用</h4>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>现象</th>
+<th>原理分析</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>晴天昼夜温差大，阴天昼夜温差小</td>
+<td>晴天白天削弱弱、气温高，夜晚云少、逆辐射弱、降温快；阴天相反</td>
+</tr>
+<tr>
+<td>霜冻多发生在晴朗的夜晚</td>
+<td>晴夜大气逆辐射弱，地面散热快，近地面气温骤降，易形成霜冻</td>
+</tr>
+<tr>
+<td>青藏高原太阳辐射强但气温低</td>
+<td>海拔高、空气稀薄，大气对太阳辐射的削弱少，太阳辐射强；但空气稀薄、水汽和 CO₂ 少，吸收地面辐射少，保温作用弱，气温低</td>
+</tr>
+<tr>
+<td>温室大棚能提高温度</td>
+<td>太阳短波辐射可进入棚内，地面长波辐射和棚内热量不易散失，起到保温作用</td>
+</tr>
+<tr>
+<td>人造烟幕可防霜冻</td>
+<td>烟幕增强大气逆辐射，减少地面热量损失</td>
+</tr>
+<tr>
+<td>全球气候变暖</td>
+<td>CO₂ 等温室气体增多，吸收地面辐射增多，大气逆辐射增强，保温作用加剧</td>
+</tr>
+<tr>
+<td>城市热岛效应</td>
+<td>城市人为热排放多、下垫面硬化、绿地水面少，气温高于郊区</td>
+</tr>
+</tbody>
+</table></div>
+<h4>3. 热力环流</h4>
+<p><strong>形成过程</strong>：地面冷热不均 → 空气垂直运动（受热上升、冷却下沉）→ 同一水平面产生气压差异 → 空气水平运动（由高压流向低压）。热力环流是大气运动最简单的形式。</p>
+<pre><code class="language-text">等压面（高空）
+     高压           低压
+       ↑              ↓
+    ………（等压面弯曲）………
+       ↑              ↓
+     低压           高压
+等压面（近地面）
+      A地（受热）     B地（冷却）
+</code></pre>
+<ul>
+<li><strong>气压规律</strong>：同一地点，气压随高度增加而降低，所以近地面气压始终高于高空；近地面受热处形成低压，冷却处形成高压，高空相反。</li>
+<li><strong>等压面弯曲</strong>：高压处等压面上凸，低压处等压面下凹。“高凸低凹”可用来快速判断高低压。</li>
+<li><strong>风的方向</strong>：近地面风由高压吹向低压；高空风同样由高压吹向低压，但高空的高低压与近地面相反，所以高空风向与近地面相反。</li>
+</ul>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>实例</th>
+<th>白天</th>
+<th>夜晚</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>海陆风</td>
+<td>陆地升温快，形成低压；海洋升温慢，形成高压；近地面风由海洋吹向陆地，为海风</td>
+<td>陆地降温快，形成高压；海洋降温慢，形成低压；近地面风由陆地吹向海洋，为陆风</td>
+</tr>
+<tr>
+<td>山谷风</td>
+<td>山坡受热快，气流上升，谷底空气沿坡上升，为谷风</td>
+<td>山坡降温快，冷空气沿坡下沉，为山风</td>
+</tr>
+<tr>
+<td>城市热岛环流</td>
+<td>城市气温高，气流上升；郊区气温低，气流下沉；近地面风由郊区吹向城市</td>
+<td>同样存在，夜间可能更强</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>应用</strong>：城市绿地、卫星城应布局在热岛环流之外；污染较重的工业企业不宜布局在城市热岛环流之内，也不宜布局在近地面风由郊区吹向城市的上风向。</p>
+<h4>4. 大气水平运动——风</h4>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>作用力</th>
+<th>方向</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>水平气压梯度力</td>
+<td>垂直于等压线，由高压指向低压</td>
+<td>形成风的直接原因；决定风的初始方向和风力大小</td>
+</tr>
+<tr>
+<td>地转偏向力</td>
+<td>北半球向右偏，南半球向左偏，赤道不偏</td>
+<td>只改变风向，不改变风速；纬度越高，偏转越明显</td>
+</tr>
+<tr>
+<td>摩擦力</td>
+<td>与风向相反</td>
+<td>减小风速；近地面显著，高空可忽略</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>高空风</strong>：受水平气压梯度力和地转偏向力共同作用，二力平衡时，风向与等压线平行。</li>
+<li><strong>近地面风</strong>：受三个力共同作用，风向与等压线斜交；北半球向右斜，南半球向左斜。</li>
+<li><strong>风向判断步骤</strong>：①画出水平气压梯度力（垂直于等压线，由高压指向低压）；②北半球向右偏、南半球向左偏；③高空偏转约90°，近地面偏转约30°—45°。</li>
+<li><strong>风力大小</strong>：等压线越密集，水平气压梯度力越大，风速越大；温差越大、摩擦力越小（海面、高空），风力越大。</li>
+</ul>
+<blockquote class="warning">
+<p><strong>【易错】</strong><br />
+① 大气逆辐射不是大气向宇宙空间辐射，而是大气把热量还给地面；它起保温作用。<br />
+② 近地面受热形成低压，不是高压；高空高低压与近地面相反。<br />
+③ 地转偏向力只改变风向，不改变风速；摩擦力既改变风向也减小风速。<br />
+④ 高空风与等压线平行，近地面风与等压线斜交，不要混淆。<br />
+⑤ 城市热岛环流中，近地面风由郊区吹向城市，污染企业不能布局在城市上风向。</p>
+</blockquote>
+<h3 id="sec-t6">主题6 常见的气象灾害</h3>
+<h4>1. 台风</h4>
+<ul>
+<li><strong>定义</strong>：西北太平洋上强烈发展的热带气旋，中心气压低，四周气流逆时针辐合。</li>
+<li><strong>结构</strong>：台风眼（中心，气流下沉，天气晴朗）、眼墙（台风眼周围，狂风暴雨最强烈）、外围大风区（风力向四周逐渐减弱）。</li>
+<li><strong>时间</strong>：夏秋季节，我国东南沿海5—10月受影响，7—9月最集中。</li>
+<li><strong>路径</strong>：西移、西北移、转向等；影响我国台湾、广东、福建、浙江、海南等地，也可能北上影响上海、江苏、山东。</li>
+<li><strong>危害</strong>：狂风、暴雨、风暴潮；引发洪涝、滑坡、泥石流，破坏房屋、交通、电力设施。</li>
+<li><strong>防御</strong>：加强监测预报；加固海堤、房屋；船只回港避风；及时转移危险区域人员；做好城市排涝。</li>
+</ul>
+<p><strong>【拓展】</strong>热带气旋按中心附近最大风力分为热带低压、热带风暴、强热带风暴、台风、强台风、超强台风。西北太平洋称“台风”，大西洋和东太平洋称“飓风”，印度洋称“热带风暴”。</p>
+<h4>2. 洪涝</h4>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>项目</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>自然原因</td>
+<td>降水集中且强度大（季风气候、梅雨、台风暴雨）；地势低平、排水不畅；河网密集、河道弯曲；泥沙淤积抬高河床；湖泊调蓄能力下降</td>
+</tr>
+<tr>
+<td>人为原因</td>
+<td>围湖造田、填河造地，削弱调蓄能力；破坏植被，加剧水土流失；城市地面硬化，下渗减少、地表径流增加；占用河道、违规建设</td>
+</tr>
+<tr>
+<td>分布</td>
+<td>我国东部季风区，长江中下游、淮河流域、黄河下游、珠江流域；上海受梅雨、台风暴雨和潮汐顶托影响</td>
+</tr>
+<tr>
+<td>危害</td>
+<td>淹没农田城镇、破坏交通电力、造成人员伤亡和财产损失；引发滑坡、泥石流、疫病</td>
+</tr>
+<tr>
+<td>防御</td>
+<td>兴修水利、加固堤防、疏浚河道；退耕还林还湖；建设蓄洪区；完善监测预报；建设海绵城市，增加下渗和蓄水</td>
+</tr>
+</tbody>
+</table></div>
+<h4>3. 气象灾害的防御</h4>
+<ul>
+<li><strong>监测预报</strong>：气象卫星、雷达、自动气象站组成监测网，提前发布预警。</li>
+<li><strong>工程措施</strong>：加固海堤、防洪墙，修建水库、蓄洪区，疏浚河道，建设排涝泵站。</li>
+<li><strong>生物措施</strong>：植树造林，保护湿地、湖泊，增强涵养水源和调蓄洪水的能力。</li>
+<li><strong>管理措施</strong>：制定应急预案，开展防灾演练，划定危险区，组织人员转移。</li>
+<li><strong>个人防护</strong>：台风来临时减少外出，远离广告牌、临时建筑和低洼地带；洪涝发生时向高处转移，不涉水通过积水路段。</li>
+</ul>
+<blockquote class="warning">
+<p><strong>【易错】</strong><br />
+① 台风是热带气旋，不是冷锋；台风眼天气晴朗，眼墙风雨最强。<br />
+② 台风并非“只有坏处”：它能带来降水，缓解伏旱，但灾害性远大于益处。<br />
+③ 洪涝是“降水多”与“排水不畅”共同作用的结果，不能只答降水多。<br />
+④ 城市内涝的重要原因是地面硬化、下渗减少，不是“城市降水一定比郊区多”。<br />
+⑤ 防御措施要分工程、生物、管理三类，不能只写“加强监测”。</p>
+</blockquote>
+<h2 id="sec-unit3">第3单元 水环境</h2>
+<blockquote class="lead">
+<p><strong>本单元主线</strong>：从“水在哪里、怎样循环”入手，认识水圈的结构和水循环的意义；再研究海水的温度、盐度、密度和运动；最后分析风暴潮、赤潮等海洋灾害。水是连接大气圈、岩石圈、生物圈的纽带。</p>
+</blockquote>
+<h3 id="sec-t7">主题7 自然界的水循环</h3>
+<h4>1. 水圈构成</h4>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>水体</th>
+<th>占全球水量比例</th>
+<th>特点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>海洋水</td>
+<td>约96.5%</td>
+<td>水量最大，是水圈的主体</td>
+</tr>
+<tr>
+<td>陆地淡水</td>
+<td>约2.5%</td>
+<td>冰川约占淡水总量的2/3，地下水约占30%，湖泊、河流、沼泽水少量</td>
+</tr>
+<tr>
+<td>大气水</td>
+<td>极少</td>
+<td>含量少、变化快，参与水循环最活跃</td>
+</tr>
+</tbody>
+</table></div>
+<p>人类可直接利用的淡水资源主要是河流水、淡水湖泊水和浅层地下水，占全球水量比例很小，因此水资源十分宝贵。</p>
+<h4>2. 水循环的过程与类型</h4>
+<pre><code class="language-text">        太阳辐射（能量）
+             │
+  海洋 ──蒸发──→ 水汽 ──水汽输送──→ 陆地上空
+   ↑                                  │
+   │                                降水
+   │                                  ↓
+   │                          陆地表面（植被、土壤）
+   │                            ├─ 植物蒸腾 ──→ 水汽
+   │                            ├─ 下渗 ──→ 地下径流 ──┐
+   │                            └─ 地表径流 ──────────┤
+   └──────────────────────────────────────────────────┘
+</code></pre>
+<ul>
+<li><strong>主要环节</strong>：蒸发、植物蒸腾、水汽输送、降水、地表径流、下渗、地下径流。</li>
+<li><strong>海陆间循环（大循环）</strong>：海洋蒸发→水汽输送到陆地→降水→地表径流和地下径流回到海洋。意义最重要，使陆地水不断得到补充和更新。</li>
+<li><strong>陆地内循环</strong>：陆地蒸发和植物蒸腾→水汽在陆地上空凝结→降水回到陆地。水量较小，但对内陆地区很重要。</li>
+<li><strong>海上内循环</strong>：海洋蒸发→降水回到海洋。水量最大，但对陆地淡水更新作用小。</li>
+</ul>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>循环类型</th>
+<th>发生领域</th>
+<th>主要环节</th>
+<th>意义</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>海陆间循环</td>
+<td>海洋与陆地之间</td>
+<td>蒸发、水汽输送、降水、径流、下渗</td>
+<td>使陆地淡水不断更新，是最重要的循环</td>
+</tr>
+<tr>
+<td>陆地内循环</td>
+<td>陆地内部</td>
+<td>蒸发、蒸腾、降水</td>
+<td>补给内陆水资源，水量较小</td>
+</tr>
+<tr>
+<td>海上内循环</td>
+<td>海洋内部</td>
+<td>蒸发、降水</td>
+<td>水量最大，调节海洋热量</td>
+</tr>
+</tbody>
+</table></div>
+<h4>3. 水循环的地理意义</h4>
+<ul>
+<li><strong>维持全球水量平衡</strong>：使海洋、陆地、大气之间的水量保持动态平衡。</li>
+<li><strong>更新陆地淡水资源</strong>：海陆间循环使陆地水不断得到补充，是人类用水的重要保障。</li>
+<li><strong>塑造地表形态</strong>：流水侵蚀、搬运、堆积，形成峡谷、冲积扇、三角洲等地貌。</li>
+<li><strong>调节全球热量</strong>：水汽输送和蒸发吸热、降水放热，缓解不同纬度间的温差。</li>
+<li><strong>促进物质迁移和能量转换</strong>：把泥沙、盐分、营养物质从陆地带入海洋，把热量从低纬带到高纬。</li>
+</ul>
+<h4>4. 人类活动对水循环的影响</h4>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>人类活动</th>
+<th>对水循环环节的影响</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>修建水库</td>
+<td>调节地表径流的时间分布，增加蒸发和下渗</td>
+</tr>
+<tr>
+<td>跨流域调水</td>
+<td>改变地表径流的空间分布</td>
+</tr>
+<tr>
+<td>植树造林</td>
+<td>增加下渗、蒸腾，减少地表径流，涵养水源</td>
+</tr>
+<tr>
+<td>城市地面硬化</td>
+<td>减少下渗，增加地表径流，易形成城市内涝</td>
+</tr>
+<tr>
+<td>过度开采地下水</td>
+<td>地下水位下降，地面沉降，海水入侵</td>
+</tr>
+<tr>
+<td>围湖造田</td>
+<td>削弱湖泊调蓄洪水的能力，加剧洪涝</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote class="warning">
+<p><strong>【易错】</strong><br />
+① 海陆间循环使陆地淡水不断更新，是最重要的循环；海上内循环水量最大，但不能更新陆地淡水。<br />
+② 水循环的动力来自太阳辐射和重力，不是“地球自转”。<br />
+③ 植树造林增加下渗和蒸腾，减少地表径流；城市硬化相反。<br />
+④ 水循环把泥沙带入海洋，属于物质迁移，不是“水汽输送”。<br />
+⑤ 水资源短缺既有自然原因（降水时空分布不均），也有人为原因（污染、浪费、过度开采）。</p>
+</blockquote>
+<h3 id="sec-t8">主题8 海水的性质和运动</h3>
+<h4>1. 海水温度</h4>
+<ul>
+<li><strong>水平分布</strong>：表层海水温度由低纬向高纬递减；同一海区，夏季高于冬季。</li>
+<li><strong>洋流影响</strong>：暖流经过的海区水温较高，寒流经过的海区水温较低。</li>
+<li><strong>垂直分布</strong>：随深度增加而降低；1000 m以下变化很小，深层海水温度低而稳定。</li>
+<li><strong>影响因素</strong>：太阳辐射（纬度）、季节、洋流、海陆分布、海水深度。</li>
+<li><strong>影响</strong>：调节全球热量平衡；影响沿海气候（暖流增温增湿，寒流降温减湿）；影响海洋生物分布；影响航运（结冰期）和海水养殖。</li>
+</ul>
+<h4>2. 海水盐度</h4>
+<p><strong>盐度</strong>：单位质量海水中所含溶解盐类物质的质量，通常用千分比表示。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>影响因素</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>降水量与蒸发量</td>
+<td>降水大于蒸发，盐度降低；蒸发大于降水，盐度升高</td>
+</tr>
+<tr>
+<td>径流注入</td>
+<td>河流注入淡水，盐度降低；河口附近盐度明显偏低</td>
+</tr>
+<tr>
+<td>洋流</td>
+<td>暖流盐度较高，寒流盐度较低</td>
+</tr>
+<tr>
+<td>海冰融化与结冰</td>
+<td>结冰时盐分排出，周围海水盐度升高；融冰时盐度降低</td>
+</tr>
+<tr>
+<td>海域封闭程度</td>
+<td>封闭海域受外海影响小，盐度高低取决于当地降水、蒸发和径流</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>水平分布规律</strong>：副热带海区盐度最高（降水少、蒸发旺盛）；赤道海区盐度略低（降水多）；由副热带海区向南北两侧递减。</li>
+<li><strong>同纬度差异</strong>：暖流经过海区盐度高，寒流经过海区盐度低；有河流注入的海区盐度低。</li>
+<li><strong>极值</strong>：红海盐度最高（约4%，蒸发强、降水少、无淡水注入、海域封闭）；波罗的海盐度最低（不足1%，蒸发弱、降水多、淡水注入多、海域封闭）。</li>
+</ul>
+<h4>3. 海水密度</h4>
+<ul>
+<li><strong>影响因素</strong>：温度（温度越高，密度越小）、盐度（盐度越高，密度越大）、深度（深度越大，压力越大，密度越大）。</li>
+<li><strong>分布</strong>：表层海水密度由赤道向两极递增；赤道附近温度高、盐度较低，密度最小；副热带盐度高，密度较大；高纬低温，密度最大；深层海水密度大。</li>
+<li><strong>应用</strong>：密度跃层会影响潜艇航行和声呐探测；海水密度差异也会引起海水运动。</li>
+</ul>
+<h4>4. 海水运动</h4>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>形式</th>
+<th>成因</th>
+<th>主要特点与影响</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>波浪</td>
+<td>风力作用</td>
+<td>风浪、涌浪；波浪能可用于发电；巨浪威胁航行和海岸工程</td>
+</tr>
+<tr>
+<td>潮汐</td>
+<td>月球和太阳对海水的引力（主要是月球）</td>
+<td>一天两次涨落；农历初一、十五为大潮，初八、二十三为小潮；可用于潮汐发电、港口航运</td>
+</tr>
+<tr>
+<td>洋流</td>
+<td>盛行风、密度差异、补偿作用等</td>
+<td>海水常年比较稳定地沿一定方向大规模流动；影响气候、渔场、航行和污染扩散</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>洋流按性质分类</strong>：暖流（水温高于流经海区）、寒流（水温低于流经海区）。<br />
+<strong>按成因分类</strong>：风海流（盛行风推动）、密度流（盐度、温度差异引起）、补偿流（上升流、下降流）。</p>
+<ul>
+<li><strong>分布规律</strong>：中低纬海区，北半球大洋环流呈顺时针，南半球呈逆时针；北半球中高纬海区呈逆时针；南半球中高纬为西风漂流（寒流性质）；北印度洋季风环流夏季顺时针、冬季逆时针。</li>
+<li><strong>对气候</strong>：暖流增温增湿（如北大西洋暖流使西欧形成温带海洋性气候）；寒流降温减湿（如秘鲁寒流加剧南美西海岸荒漠化）。</li>
+<li><strong>对渔场</strong>：寒暖流交汇或上升流把深层营养盐带到表层，浮游生物繁盛，形成大渔场（北海道、纽芬兰、北海、秘鲁渔场）。</li>
+<li><strong>对航行</strong>：顺流航行速度快、省燃料；逆流相反；寒流可能带来冰山，威胁航行安全。</li>
+<li><strong>对污染</strong>：加快污染物扩散和净化，但也扩大污染范围。</li>
+</ul>
+<blockquote class="warning">
+<p><strong>【易错】</strong><br />
+① 海水温度随深度增加而降低，但1000 m以下变化很小，不是一直剧烈下降。<br />
+② 盐度最高不在赤道，而在副热带海区；赤道降水多，盐度略低。<br />
+③ 红海盐度高是因为蒸发强、降水少、无淡水注入、海域封闭，不是“纬度低”。<br />
+④ 寒流降温减湿，暖流增温增湿，方向不要记反。<br />
+⑤ 潮汐主要由月球引力引起，太阳引力次之；农历初一、十五为大潮，不是小潮。</p>
+</blockquote>
+<h3 id="sec-t9">主题9 常见的海洋灾害</h3>
+<h4>1. 风暴潮</h4>
+<ul>
+<li><strong>定义</strong>：强烈的大气扰动（台风、温带气旋等）使海面异常升高，海水漫溢上岸的现象。</li>
+<li><strong>台风风暴潮</strong>：由台风引起，多发生在夏秋季节，影响我国东南沿海，来势猛、强度大。</li>
+<li><strong>温带风暴潮</strong>：由温带气旋或冷锋引起，多发生在春秋季节，影响我国北方沿海，增水相对平缓但持续时间长。</li>
+<li><strong>危害</strong>：淹没农田和城镇，破坏海堤、港口、养殖设施；造成海水入侵、土壤盐渍化；危及人员安全。</li>
+<li><strong>防御</strong>：加强风暴潮监测预报；加固海堤、防潮闸；及时撤离低洼地区人员；合理布局沿海工程。</li>
+</ul>
+<h4>2. 赤潮</h4>
+<ul>
+<li><strong>定义</strong>：海水中氮、磷等营养物质富集，导致藻类等浮游生物爆发性增殖或高度聚集，使海水变色的生态异常现象。</li>
+<li><strong>成因</strong>：自然因素（水温高、光照强、海域封闭、水流缓慢）＋人为因素（工农业废水、生活污水、养殖废水排放，导致海水富营养化）。</li>
+<li><strong>危害</strong>：消耗水中溶解氧，造成鱼类窒息；部分藻类产生毒素，危害贝类和人；破坏海洋生态系统；影响渔业、养殖和旅游。</li>
+<li><strong>防治</strong>：控制氮磷排放，治理污水；科学养殖，控制养殖密度；加强监测预警；保护海洋生态。</li>
+</ul>
+<h4>3. 【上海】长江口咸潮与赤潮</h4>
+<ul>
+<li><strong>咸潮</strong>：冬季长江进入枯水期，径流量减少，海水沿河口上溯，河水变咸。上海长江口冬季易发生咸潮，影响陈行、青草沙等水源地取水。应对措施包括：加强咸潮监测，优化水库蓄淡避咸调度，寻找备用水源，节约用水。</li>
+<li><strong>赤潮</strong>：长江口及邻近海域营养盐丰富，夏季水温高、光照强，易发生赤潮。防治关键是控制长江流域氮磷排放，治理农业面源污染和城市生活污水。</li>
+<li><strong>风暴潮</strong>：上海地处长江口和杭州湾北岸，台风风暴潮是主要海洋灾害之一，需依靠海堤、防汛墙和预警系统防御。</li>
+</ul>
+<h4>4. 海洋灾害防御</h4>
+<ul>
+<li><strong>监测预警</strong>：海洋站、浮标、卫星、雷达组成监测网，及时发布风暴潮、赤潮预警。</li>
+<li><strong>工程措施</strong>：修建海堤、防潮闸、避风港，加固沿海设施。</li>
+<li><strong>生态措施</strong>：保护红树林、滨海湿地，恢复海岸带生态屏障。</li>
+<li><strong>管理措施</strong>：控制陆源污染，规范养殖，制定应急预案，开展防灾演练。</li>
+</ul>
+<blockquote class="warning">
+<p><strong>【易错】</strong><br />
+① 风暴潮是“海面异常升高”，不是“海浪大”；台风风暴潮多发生在夏秋，温带风暴潮多发生在春秋。<br />
+② 赤潮是浮游生物爆发性增殖，不一定是“海水变红”，颜色随藻种而异。<br />
+③ 赤潮的根因是海水富营养化，不能只答“水温高”。<br />
+④ 咸潮发生在河流枯水期，是海水入侵河口，不是“河水污染”。<br />
+⑤ 防御海洋灾害要区分监测、工程、生态、管理四类措施。</p>
+</blockquote>
+<h2 id="sec-unit4">第4单元 陆地环境</h2>
+<blockquote class="lead">
+<p><strong>本单元主线</strong>：陆地是自然地理要素集中作用的“舞台”。先看地貌怎样被内外力塑造，再看土壤和植被怎样在气候、地貌、时间共同作用下形成，最后认识地震、滑坡、泥石流等地质灾害。</p>
+</blockquote>
+<h3 id="sec-t10">主题10 主要地貌类型</h3>
+<h4>1. 地貌的成因与分类</h4>
+<ul>
+<li><strong>内力作用</strong>：地壳运动、岩浆活动、变质作用，使地表变得高低起伏，形成山地、高原、盆地、平原、丘陵等宏观地形。</li>
+<li><strong>外力作用</strong>：风化、侵蚀、搬运、堆积、固结成岩，使地表趋于平缓，形成流水地貌、喀斯特地貌、风成地貌、黄土地貌、冰川地貌、海岸地貌等。</li>
+<li><strong>基本判断</strong>：地貌是内外力共同作用的结果；看“形态”判断作用方式，看“位置”判断外力类型（流水、风、冰川、海浪）。</li>
+</ul>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>外力作用</th>
+<th>主要形式</th>
+<th>典型地貌</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>流水作用</td>
+<td>侵蚀、搬运、堆积</td>
+<td>峡谷、河曲、冲积扇、河漫滩、三角洲</td>
+</tr>
+<tr>
+<td>喀斯特作用</td>
+<td>流水溶蚀、淀积</td>
+<td>石林、峰林、溶洞、石钟乳、石笋</td>
+</tr>
+<tr>
+<td>风力作用</td>
+<td>风蚀、风积</td>
+<td>风蚀蘑菇、雅丹、沙丘、黄土堆积</td>
+</tr>
+<tr>
+<td>冰川作用</td>
+<td>刨蚀、堆积</td>
+<td>U形谷、冰斗、角峰、冰碛地貌</td>
+</tr>
+<tr>
+<td>海浪作用</td>
+<td>侵蚀、堆积</td>
+<td>海蚀崖、海蚀柱、沙滩、沙嘴</td>
+</tr>
+</tbody>
+</table></div>
+<h4>2. 流水地貌</h4>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>河段</th>
+<th>主要作用</th>
+<th>典型地貌</th>
+<th>形成原因</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>上游</td>
+<td>下蚀、溯源侵蚀为主</td>
+<td>V形谷、峡谷、瀑布</td>
+<td>落差大、流速快，向下切割河床，河谷深而窄</td>
+</tr>
+<tr>
+<td>中游</td>
+<td>侧蚀为主</td>
+<td>河曲、凹岸、凸岸</td>
+<td>凹岸流速快、侵蚀强；凸岸流速慢、泥沙堆积</td>
+</tr>
+<tr>
+<td>出山口</td>
+<td>堆积</td>
+<td>冲积扇、洪积扇</td>
+<td>河流出山口，坡度骤减，流速降低，泥沙呈扇形堆积</td>
+</tr>
+<tr>
+<td>下游</td>
+<td>堆积</td>
+<td>河漫滩、冲积平原</td>
+<td>地势平坦，流速慢，泥沙沉积，洪水泛滥形成河漫滩</td>
+</tr>
+<tr>
+<td>入海口</td>
+<td>堆积</td>
+<td>三角洲</td>
+<td>河流入海，流速减慢，泥沙受海水顶托沉积</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>凹岸与凸岸</strong>：凹岸侵蚀，河岸陡、水深，适合建港口；凸岸堆积，河岸缓、水浅，易形成滩地，适合聚落和农业。</li>
+<li><strong>三角洲的形成条件</strong>：泥沙来源丰富、入海口地势平缓、海水顶托作用强、潮流较弱。</li>
+</ul>
+<h4>3. 喀斯特地貌</h4>
+<ul>
+<li><strong>形成条件</strong>：有可溶性岩石（如石灰岩）；流水中含有 CO₂，形成碳酸，对石灰岩进行溶蚀；气候湿润，降水丰富；岩石裂隙发育。</li>
+<li><strong>化学过程</strong>：CaCO₃ ＋ CO₂ ＋ H₂O ⇌ Ca(HCO₃)₂。溶蚀时正反应为主，淀积时逆反应为主。</li>
+<li><strong>地表喀斯特</strong>：溶沟、石芽、石林、峰丛、峰林、孤峰、天坑、落水洞、喀斯特洼地。</li>
+<li><strong>地下喀斯特</strong>：溶洞、地下河、石钟乳（洞顶向下生长）、石笋（洞底向上生长）、石柱（石钟乳与石笋相连）。</li>
+<li><strong>分布</strong>：我国广西、贵州、云南等地最典型；上海地区石灰岩分布少，喀斯特地貌不发育。</li>
+<li><strong>影响</strong>：地表崎岖、土层薄、易石漠化；地下水漏失，地表缺水；溶洞、地下河给工程建设带来困难，也形成旅游资源。</li>
+</ul>
+<h4>4. 风成地貌</h4>
+<ul>
+<li><strong>风蚀地貌</strong>：风蚀蘑菇（下部被风沙磨蚀更强，上大下小）、风蚀柱、雅丹（垄脊与沟槽相间）、风蚀洼地、戈壁。</li>
+<li><strong>风积地貌</strong>：沙丘、黄土堆积。新月形沙丘的迎风坡较缓，背风坡较陡，风向由缓坡吹向陡坡。</li>
+<li><strong>分布</strong>：我国西北干旱、半干旱地区，如塔里木盆地、准噶尔盆地、河西走廊、黄土高原的黄土堆积。</li>
+<li><strong>危害与治理</strong>：风沙掩埋农田、道路，加剧荒漠化；治理措施包括植树种草、设置草方格沙障、合理利用水资源、控制过度放牧和垦荒。</li>
+</ul>
+<h4>5. 黄土地貌</h4>
+<ul>
+<li><strong>黄土来源</strong>：风力从西北干旱区搬运细颗粒物质，在黄土高原等地堆积形成。黄土颗粒细、疏松、垂直节理发育，具有湿陷性。</li>
+<li><strong>主要形态</strong>：塬（平坦的黄土台地）、梁（长条状高地）、峁（馒头状丘陵）；沟壑纵横是黄土地貌的典型特征。</li>
+<li><strong>水土流失原因</strong>：自然原因——黄土疏松、垂直节理发育、降水集中且多暴雨、植被覆盖率低、地形起伏大；人为原因——滥垦滥伐、过度放牧、开矿修路破坏地表。</li>
+<li><strong>治理措施</strong>：植树种草、退耕还林还草；打坝淤地、修筑梯田；小流域综合治理；控制放牧和开垦。</li>
+</ul>
+<blockquote class="warning">
+<p><strong>【易错】</strong><br />
+① 峡谷是流水侵蚀地貌，冲积扇、三角洲是流水堆积地貌，不能都归为“流水侵蚀”。<br />
+② 凹岸侵蚀、凸岸堆积；建港口选凹岸，建聚落、发展农业选凸岸。<br />
+③ 喀斯特地貌是流水溶蚀作用，不是风力侵蚀；石钟乳在洞顶，石笋在洞底。<br />
+④ 新月形沙丘迎风坡缓、背风坡陡，风向由缓坡吹向陡坡，判断方向时不要记反。<br />
+⑤ 黄土高原的黄土是风力堆积形成，但沟壑是流水侵蚀形成，成因要分开答。</p>
+</blockquote>
+<h3 id="sec-t11">主题11 土壤与植被</h3>
+<h4>1. 土壤的组成与质地</h4>
+<ul>
+<li><strong>组成</strong>：矿物质、有机质、水分和空气。矿物质来自成土母质，有机质主要来自生物残体和腐殖质。</li>
+<li><strong>理想体积比</strong>：矿物质约45%，有机质约5%，水分和空气各约20%—30%。</li>
+<li><strong>颜色</strong>：黑土有机质多、肥沃；红壤富含铁铝氧化物，呈酸性、黏重；紫色土由紫色砂页岩风化形成；黄土呈浅黄色。</li>
+</ul>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>质地</th>
+<th>颗粒组成</th>
+<th>透水性</th>
+<th>保水保肥性</th>
+<th>通气性</th>
+<th>适宜性</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>砂土</td>
+<td>砂粒多，颗粒粗</td>
+<td>强</td>
+<td>差</td>
+<td>好</td>
+<td>易漏水漏肥，适合耐旱作物</td>
+</tr>
+<tr>
+<td>壤土</td>
+<td>砂粒、粉粒、黏粒比例适中</td>
+<td>适中</td>
+<td>较好</td>
+<td>较好</td>
+<td>水、肥、气、热协调，最适宜农耕</td>
+</tr>
+<tr>
+<td>黏土</td>
+<td>黏粒多，颗粒细</td>
+<td>弱</td>
+<td>强</td>
+<td>差</td>
+<td>易积水、板结，需改良</td>
+</tr>
+</tbody>
+</table></div>
+<h4>2. 土壤剖面</h4>
+<pre><code class="language-text">地表
+│  有机层（O）：枯枝落叶等未分解有机物
+│  腐殖质层（A）：腐殖质积累，颜色深，肥力高
+│  淋溶层（E）：可溶性物质被向下淋洗，颜色较浅
+│  淀积层（B）：上层淋溶物质在此淀积，质地较紧实
+│  母质层（C）：风化碎屑物，成土母质
+│  母岩层（R）：未风化的基岩
+└────────
+</code></pre>
+<ul>
+<li>并非所有土壤剖面都发育完整；耕作土壤还有耕作层、犁底层等人为层次。</li>
+<li>淋溶作用强的湿润地区，淋溶层明显；干旱地区淋溶作用弱，钙质等易在表层或浅层积聚。</li>
+</ul>
+<h4>3. 土壤的形成因素</h4>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>因素</th>
+<th>作用</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>成土母质</td>
+<td>提供矿物质和养分，决定土壤的初始性状</td>
+</tr>
+<tr>
+<td>气候</td>
+<td>水热条件影响风化强度、有机质分解和淋溶作用；湿热地区风化强、淋溶强</td>
+</tr>
+<tr>
+<td>生物</td>
+<td>最关键、最活跃的因素；提供有机质，形成腐殖质，改善土壤结构</td>
+</tr>
+<tr>
+<td>地形</td>
+<td>影响水热再分配和物质迁移；坡度大易侵蚀，平地易沉积</td>
+</tr>
+<tr>
+<td>时间</td>
+<td>成土时间越长，土壤发育越成熟，层次越明显</td>
+</tr>
+<tr>
+<td>人类活动</td>
+<td>耕作、施肥、灌溉可改良土壤；过度开垦、污染、盐渍化会使土壤退化</td>
+</tr>
+</tbody>
+</table></div>
+<h4>4. 植被与环境</h4>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>植被类型</th>
+<th>对应气候</th>
+<th>主要特征</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>热带雨林</td>
+<td>热带雨林气候</td>
+<td>终年高温多雨，常绿，树种繁多，有板状根、藤本植物、附生植物</td>
+</tr>
+<tr>
+<td>常绿阔叶林</td>
+<td>亚热带季风气候</td>
+<td>终年常绿，叶片革质、有光泽，群落结构较复杂</td>
+</tr>
+<tr>
+<td>落叶阔叶林</td>
+<td>温带季风气候、温带海洋性气候</td>
+<td>夏季葱绿，冬季落叶，树种较单一</td>
+</tr>
+<tr>
+<td>针叶林</td>
+<td>亚寒带针叶林气候</td>
+<td>耐寒，叶呈针状，树种以松、杉、冷杉为主</td>
+</tr>
+<tr>
+<td>草原</td>
+<td>热带草原、温带草原气候</td>
+<td>草本植物为主，热带草原有干湿季，温带草原夏绿冬枯</td>
+</tr>
+<tr>
+<td>荒漠</td>
+<td>热带沙漠、温带大陆性气候</td>
+<td>植被稀疏，根系深、叶小或退化为刺，耐旱</td>
+</tr>
+<tr>
+<td>苔原</td>
+<td>苔原气候</td>
+<td>矮小、匍匐、耐寒，生长期短</td>
+</tr>
+<tr>
+<td>草甸</td>
+<td>湿润环境</td>
+<td>多年生草本为主，生长茂密</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>气候决定植被</strong>：热量和水分条件决定植被类型和分布；植被是气候的“镜子”。</li>
+<li><strong>植被改造环境</strong>：保持水土、涵养水源、调节气候、防风固沙、净化空气。</li>
+<li><strong>植被的指示作用</strong>：不同植被指示不同的气候、土壤和水分条件；植被退化往往反映环境退化。</li>
+<li><strong>垂直分异【拓展】</strong>：随着海拔升高，热量和水分条件变化，植被出现垂直带谱，类似从低纬到高纬的水平变化。</li>
+</ul>
+<h4>5. 【上海】土壤与植被</h4>
+<ul>
+<li><strong>土壤</strong>：上海地处长江三角洲，成土母质以长江冲积物为主，主要土壤类型有水稻土、灰潮土，滨海地区分布盐土。长期耕作使水稻土熟化程度高，但城市扩张导致大量耕地转为建设用地。</li>
+<li><strong>植被</strong>：上海属亚热带季风气候，天然植被为亚热带常绿阔叶林；由于城市化程度高，天然植被大多被人工绿地、农田和建设用地取代。</li>
+<li><strong>城市生态</strong>：城市绿地具有调节气候、净化空气、涵养水源、降低热岛效应等作用；滨海盐土需通过洗盐、排水、种植耐盐植物等方式改良。</li>
+</ul>
+<blockquote class="warning">
+<p><strong>【易错】</strong><br />
+① 土壤肥力高低主要看有机质含量，不是看矿物质多少；黑土肥沃是因为有机质多。<br />
+② 生物是土壤形成中最活跃的因素，不是气候；气候主要影响风化和淋溶。<br />
+③ 红壤贫瘠、酸性、黏重，不是“红色就肥沃”；黑土才是肥沃土壤。<br />
+④ 常绿阔叶林对应亚热带季风气候，落叶阔叶林对应温带季风气候，不要混淆。<br />
+⑤ 植被类型由气候决定，但局部还受地形、土壤、水分影响，不能只看纬度。</p>
+</blockquote>
+<h3 id="sec-t12">主题12 常见的地质灾害</h3>
+<h4>1. 地震</h4>
+<ul>
+<li><strong>基本要素</strong>：震源（地下岩层断裂处）、震中（震源在地面的垂直投影）、震源深度、震中距、震级、烈度。</li>
+<li><strong>震级</strong>：衡量地震释放能量大小的等级，一次地震只有一个震级。震级每增加1级，能量约增加32倍【拓展】。</li>
+<li><strong>烈度</strong>：地震对地表和建筑物的破坏程度，一次地震可以有多个烈度。烈度与震级、震源深度、震中距、地质构造、建筑物抗震性能等有关。</li>
+<li><strong>成因类型</strong>：构造地震（板块运动、断层错动，最主要）、火山地震、陷落地震、诱发地震（水库蓄水、采矿等）。</li>
+<li><strong>分布</strong>：环太平洋地震带、地中海—喜马拉雅地震带；我国台湾、西南、西北、华北等地区地震活动较强。上海地震烈度设防较高，但强震风险相对较低。</li>
+<li><strong>危害</strong>：房屋倒塌、人员伤亡、道路桥梁损坏；引发火灾、滑坡、泥石流、堰塞湖、海啸等次生灾害。</li>
+<li><strong>防御</strong>：加强监测预报；提高建筑物抗震设防标准；开展避震演练；储备应急物资；地震发生时“伏地、遮挡、手抓牢”，震后有序撤离。</li>
+</ul>
+<h4>2. 滑坡</h4>
+<ul>
+<li><strong>定义</strong>：斜坡上的岩体或土体，在重力作用下沿一定的滑动面整体下滑的现象。</li>
+<li><strong>形成条件</strong>：岩体或土体破碎、坡度较大、有软弱滑动面；降水（尤其暴雨）使岩土体增重、软化，是重要诱发因素；地震、人类开挖坡脚、坡顶加载、破坏植被等也会诱发。</li>
+<li><strong>危害</strong>：掩埋村庄、道路，堵塞河道形成堰塞湖，造成人员伤亡和财产损失。</li>
+<li><strong>防御</strong>：加强监测预警；修建挡墙、抗滑桩、排水沟；削坡减载、坡脚压重；植树种草；危险区避让搬迁。</li>
+</ul>
+<h4>3. 泥石流</h4>
+<ul>
+<li><strong>定义</strong>：山区沟谷中，由暴雨、冰雪融水等激发的，挟带大量泥沙、石块的特殊洪流。</li>
+<li><strong>形成条件</strong>：地形陡峻、沟谷发育；有大量松散堆积物；短时间内有充足水源（暴雨、冰雪融水、水库溃决）。</li>
+<li><strong>危害</strong>：冲毁城镇、村庄、道路、桥梁，堵塞河道，造成人员伤亡。</li>
+<li><strong>防御</strong>：植树造林、保持水土；修建拦挡坝、排导槽；加强监测预警；雨季避免在沟谷、陡坡下停留；危险区搬迁避让。</li>
+</ul>
+<h4>4. 地质灾害的防御</h4>
+<ul>
+<li><strong>监测预警</strong>：建立地质灾害监测网，重点监测隐患点，及时发布预警。</li>
+<li><strong>工程措施</strong>：护坡、挡墙、抗滑桩、排水沟、拦挡坝、排导槽。</li>
+<li><strong>生物措施</strong>：植树种草，恢复植被，减少水土流失。</li>
+<li><strong>管理措施</strong>：编制应急预案，开展防灾演练，划定危险区，控制不合理开挖和加载。</li>
+<li><strong>避让措施</strong>：危险区居民搬迁避让；灾害发生时迅速向垂直于泥石流方向的两侧高处逃生。</li>
+</ul>
+<blockquote class="warning">
+<p><strong>【易错】</strong><br />
+① 震级只有一个，烈度可以有多个；震级越大、震源越浅、震中距越小，烈度一般越大。<br />
+② 地震中最主要的类型是构造地震，不是火山地震。<br />
+③ 滑坡是“整体下滑”，泥石流是“挟带大量泥沙石块的洪流”，二者不同。<br />
+④ 泥石流逃生要垂直于沟谷方向向两侧高处跑，不能顺着沟谷往下跑。<br />
+⑤ 地质灾害防御要分监测、工程、生物、管理、避让，不能只写“加强监测”。</p>
+</blockquote>
+<h2 id="sec-synthesis">三、跨单元综合：把知识连成线</h2>
+<h3 id="sec-syn1">1. 用“要素—过程—影响”分析地理问题</h3>
+<p>地理综合题的基本思路是：先确定区域和尺度，再拆解自然与人文要素，接着还原过程，最后评价影响、提出措施。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>分析环节</th>
+<th>思考路径</th>
+<th>上海夏季暴雨洪涝示例</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>要素</td>
+<td>自然：气候、地形、水文、土壤、植被；人文：人口、城市、产业、交通、技术</td>
+<td>亚热带季风气候、梅雨和台风带来强降水；地势低平；河网密布；城市地面硬化；潮汐顶托</td>
+</tr>
+<tr>
+<td>过程</td>
+<td>水汽从哪里来→怎样输送→在哪里凝结降水→水怎样汇流、下渗、排泄</td>
+<td>海洋水汽输送→强降水→地表径流迅速增加→排水不畅、潮水顶托→积水成涝</td>
+</tr>
+<tr>
+<td>影响</td>
+<td>有利/不利；生态/经济/社会</td>
+<td>交通中断、农田受淹、财产损失；也可能补充水源、缓解高温</td>
+</tr>
+<tr>
+<td>措施</td>
+<td>工程、生物、管理、技术</td>
+<td>泵站排水、海绵城市、加固堤防、疏浚河道、预警转移</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="sec-syn2">2. 自然地理环境的整体性</h3>
+<p>自然地理环境由气候、地貌、水文、土壤、植被等要素组成，各要素相互联系、相互制约，一个要素变化会引起其他要素乃至整个环境的变化。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>区域</th>
+<th>要素组合</th>
+<th>相互作用与结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>长江三角洲</td>
+<td>亚热带季风气候＋流水堆积地貌＋河网密布＋水稻土＋常绿阔叶林</td>
+<td>降水丰富、地势低平→河网发育、泥沙堆积→形成三角洲和水稻土→农业发达、城市密集；城市化又改变水文、土壤和植被，带来内涝、热岛等问题</td>
+</tr>
+<tr>
+<td>黄土高原</td>
+<td>温带季风气候＋风力堆积黄土＋植被破坏</td>
+<td>黄土疏松、暴雨集中→流水侵蚀→沟壑纵横、水土流失→河流含沙量增大→下游泥沙淤积形成“地上河”</td>
+</tr>
+<tr>
+<td>喀斯特地区</td>
+<td>湿润气候＋石灰岩＋流水溶蚀</td>
+<td>溶蚀形成峰林、溶洞、地下河→地表崎岖、土层薄、地表缺水→易石漠化、工程难度大、旅游资源丰富</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>答题提醒</strong>：整体性题目不能只罗列要素，要写出“谁影响谁、通过什么过程、产生什么结果”。</p>
+<h3 id="sec-syn3">3. 自然灾害链与上海防灾</h3>
+<pre><code class="language-text">台风、暴雨
+   ├─→ 洪涝（城市内涝、农田受淹）
+   ├─→ 风暴潮（海水漫溢、海堤受损）
+   └─→ 滑坡、泥石流（山区）
+             └─→ 堰塞湖 → 溃决洪水
+
+地震
+   ├─→ 滑坡、泥石流
+   ├─→ 堰塞湖
+   └─→ 海啸（海底地震）
+
+赤潮
+   └─→ 鱼类死亡、生态破坏、贝类中毒
+</code></pre>
+<ul>
+<li><strong>上海主要灾害</strong>：台风、暴雨内涝、风暴潮、咸潮、地面沉降、高温热浪。</li>
+<li><strong>上海防灾体系</strong>：黄浦江防汛墙、苏州河河口水闸、沿海海堤；排水泵站和海绵城市建设；青草沙、陈行水库蓄淡避咸；控制地下水开采、人工回灌防治地面沉降；气象、海洋、防汛部门联动预警。</li>
+<li><strong>灾害链思维</strong>：一种灾害往往引发多种次生灾害，防御要“上游—中游—下游”“灾前—灾中—灾后”全链条考虑。</li>
+</ul>
+<h3 id="sec-syn4">4. 图表判读速查</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>图表类型</th>
+<th>判读要点</th>
+<th>常见易错</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>等高线图</td>
+<td>看数值递变、疏密、弯曲、闭合；山谷等高线向高处凸，山脊向低处凸；陡崖处等高线重合；鞍部位于两山峰之间</td>
+<td>把山谷、山脊判断反；忽略比例尺和指向标</td>
+</tr>
+<tr>
+<td>等压线图</td>
+<td>找高压中心、低压中心、高压脊、低压槽；画水平气压梯度力，再判断风向；等压线越密风越大</td>
+<td>近地面风与高空风混淆；南北半球偏转方向记反</td>
+</tr>
+<tr>
+<td>等温线图</td>
+<td>看数值递变判断南北半球；等温线向高纬凸出多为暖流或暖空气，向低纬凸出多为寒流或冷空气；海陆差异、地形影响</td>
+<td>只看弯曲不看数值；忽略季节</td>
+</tr>
+<tr>
+<td>等盐度线图</td>
+<td>河口附近盐度低，向外海递增；副热带海区盐度高；暖流经过盐度高，寒流低</td>
+<td>把赤道当成盐度最高处</td>
+</tr>
+<tr>
+<td>地层剖面图</td>
+<td>沉积岩下老上新；断层错断地层；褶皱判断背斜、向斜；岩浆侵入切割原有地层，侵入体较新</td>
+<td>忽略断层和侵入关系，直接按“下老上新”判断</td>
+</tr>
+<tr>
+<td>地貌景观图</td>
+<td>看形态判断外力：V形谷—流水侵蚀；峰林、溶洞—喀斯特；沙丘、风蚀蘑菇—风力；塬梁峁—黄土</td>
+<td>把风力堆积的黄土和流水侵蚀的沟壑混为一谈</td>
+</tr>
+<tr>
+<td>气候统计图</td>
+<td>看气温最高、最低月判断南北半球；看降水季节分配判断气候类型；结合海陆位置、纬度确认</td>
+<td>只凭气温判断，忽略降水</td>
+</tr>
+<tr>
+<td>统计图表</td>
+<td>先读坐标轴名称和单位，再看极值、变化趋势、转折点；比较不同曲线或柱状</td>
+<td>不看单位，把比例当绝对值</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="sec-syn5">5. 复盘清单</h3>
+<p>掌握后，应能独立完成以下任务：</p>
+<ul>
+<li class="task-item">画出天体系统层次图，说明地球存在生命的条件。</li>
+<li class="task-item">说明太阳辐射和太阳活动对地球的影响，区分光球层、色球层、日冕层的活动。</li>
+<li class="task-item">用地震波划分地球内部圈层，区分岩石圈与地壳、软流层的位置。</li>
+<li class="task-item">说出地球外部圈层的组成及相互关系。</li>
+<li class="task-item">按地质年代顺序说出主要生物演化事件和两次生物大灭绝。</li>
+<li class="task-item">说明大气的组成和垂直分层特征，解释各层与人类活动的关系。</li>
+<li class="task-item">用“太阳暖大地、大地暖大气、大气还大地”解释大气受热和保温作用。</li>
+<li class="task-item">画出热力环流，判断等压面弯曲和高低压，解释海陆风、山谷风、城市热岛环流。</li>
+<li class="task-item">判断高空风和近地面风的风向，比较风力大小。</li>
+<li class="task-item">分析台风、洪涝的成因、危害和防御措施。</li>
+<li class="task-item">说出水循环的环节、类型和地理意义。</li>
+<li class="task-item">分析修水库、植树造林、城市硬化、过度开采地下水对水循环的影响。</li>
+<li class="task-item">描述海水温度、盐度、密度的分布规律并解释原因。</li>
+<li class="task-item">说明波浪、潮汐、洋流的成因和对气候、渔场、航行、污染的影响。</li>
+<li class="task-item">分析风暴潮、赤潮的成因、危害和防治措施。</li>
+<li class="task-item">比较流水地貌、喀斯特地貌、风成地貌、黄土地貌的成因、分布和形态。</li>
+<li class="task-item">说明土壤的组成、剖面和形成因素，比较砂土、壤土、黏土的性质。</li>
+<li class="task-item">说出主要植被类型与气候的对应关系，说明植被的生态作用。</li>
+<li class="task-item">分析地震、滑坡、泥石流的成因、危害和防御措施。</li>
+<li class="task-item">用整体性原理分析长江三角洲、黄土高原或喀斯特地区的要素联系。</li>
+<li class="task-item">阅读等高线、等压线、等温线、等盐度线、地层剖面和地貌景观图并提取信息。</li>
+</ul>
+<h3 id="sec-syn6">6. 整理依据</h3>
+<ul>
+<li>中国地图出版社、中华地图学社《普通高中教科书·地理·必修 第一册》（2020年8月第1版，2023年6月第5次印刷），上海市中小学（幼儿园）课程改革委员会组织编写，段玉山主编，ISBN 978-7-5588-0257-7。教材电子版：<a href="https://r1-ndr.ykt.cbern.com.cn/edu_product/esp/assets/7a8797ab-dcee-4bb8-88f8-c6b67f0ac667.pkg/pdf.pdf" target="_blank" rel="noopener noreferrer">国家中小学智慧教育平台·地理必修第一册</a>。</li>
+<li>配套《地理图册 必修 第一册》（中国地图出版社、中华地图学社，2020年8月第1版，ISBN 978-7-5588-0261-4），用于核对主题划分和图表内容：<a href="https://r3-ndr.ykt.cbern.com.cn/edu_product/esp/assets_document/78746eeb-8487-4504-b10c-7e1385ad08a1.pkg/pdf.pdf" target="_blank" rel="noopener noreferrer">地理图册·必修第一册</a>。</li>
+<li>本框架按教材目录、正文、单元复习指导和实践活动整理；标有 <strong>【拓展】</strong> 的内容是为帮助理解和解题所作补充，标有 <strong>【上海】</strong> 的内容是结合本地情境的案例，学习时以学校教学要求和教材正文为准。</li>
+</ul>
+        </article>
+        <footer class="doc-footer">
+          <span>中图中华地图版 · 必修第一册</span>
+          <span>离线单文件 HTML · 目录与样式已内嵌</span>
+        </footer>
+      </div>
+    </main>
+  </div>
+  <a class="to-top" href="#top" aria-label="返回顶部" title="返回顶部">↑</a>
+</body>
+</html>
