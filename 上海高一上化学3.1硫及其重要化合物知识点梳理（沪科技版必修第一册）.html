@@ -1,0 +1,1823 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="沪科技版必修第一册 3.1 硫及其重要化合物知识点梳理：硫单质、二氧化硫、三氧化硫、硫酸、硫酸盐与 SO4^2- 检验，附鉴别除杂、实验装置、计算模型与 31 道习题答案速查。">
+  <meta name="source-note" content="依据 temp 目录 12 张课堂笔记照片（3.1 硫及其重要化合物 笔记，第 1—12 页）整理">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230c6d75'/%3E%3Ctext x='32' y='45' font-size='34' font-family='Microsoft YaHei,sans-serif' text-anchor='middle' fill='%23ffd99d'%3ES%3C/text%3E%3C/svg%3E">
+  <title>3.1 硫及其重要化合物 · 知识点梳理｜沪科技版必修第一册</title>
+  <style>
+
+:root {
+  --ink: #243744;
+  --ink-soft: #4c6270;
+  --heading: #123b4b;
+  --teal: #0c6d75;
+  --teal-bright: #2197a0;
+  --teal-pale: #eaf6f6;
+  --amber: #d98217;
+  --amber-pale: #fff7eb;
+  --line: #d8e4e9;
+  --paper: #ffffff;
+  --bg: #edf3f6;
+  --code-bg: #102a38;
+  --code-ink: #e9f5f7;
+  --shadow: 0 24px 70px rgba(21, 57, 76, 0.12);
+  --radius: 22px;
+}
+
+* { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 20px;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at 8% 4%, rgba(44, 151, 160, 0.17), transparent 30rem),
+    radial-gradient(circle at 96% 10%, rgba(235, 159, 65, 0.12), transparent 28rem),
+    var(--bg);
+  background-attachment: fixed;
+  font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC",
+    "Source Han Sans SC", "Segoe UI", system-ui, -apple-system, sans-serif;
+  font-size: 16px;
+  line-height: 1.86;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+a {
+  color: #0a6874;
+  text-decoration: none;
+  transition: color 0.15s ease, background-color 0.15s ease;
+}
+a:hover { color: #074b55; text-decoration: underline; }
+a:focus-visible, summary:focus-visible {
+  outline: 3px solid rgba(31, 143, 154, 0.42);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+.skip-link {
+  position: fixed;
+  top: -80px;
+  left: 18px;
+  z-index: 100;
+  padding: 10px 16px;
+  color: #fff;
+  background: #0d5964;
+  border-radius: 0 0 10px 10px;
+}
+.skip-link:focus { top: 0; }
+
+.layout {
+  display: grid;
+  grid-template-columns: 292px minmax(0, 1fr);
+  gap: 28px;
+  width: min(1540px, 100%);
+  margin: 0 auto;
+  padding: 26px;
+}
+
+/* ---------- Sidebar / contents ---------- */
+.sidebar {
+  position: sticky;
+  top: 26px;
+  align-self: start;
+  max-height: calc(100vh - 52px);
+  overflow: auto;
+  padding: 24px 18px 22px;
+  color: #e8f5f7;
+  background:
+    radial-gradient(circle at 100% 0%, rgba(66, 201, 196, 0.18), transparent 16rem),
+    linear-gradient(155deg, #123b50 0%, #0c4a54 58%, #0d5960 100%);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: var(--radius);
+  box-shadow: 0 20px 50px rgba(14, 53, 70, 0.23);
+  scrollbar-width: thin;
+  scrollbar-color: rgba(210, 240, 242, 0.33) transparent;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #fff;
+  text-decoration: none;
+}
+.brand:hover { color: #fff; text-decoration: none; }
+.brand-mark {
+  display: grid;
+  place-items: center;
+  flex: 0 0 48px;
+  width: 48px;
+  height: 48px;
+  color: #0c4650;
+  background: linear-gradient(145deg, #f7dfb1, #efb85f);
+  border-radius: 15px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.66);
+  font-size: 1.45rem;
+  font-weight: 800;
+  line-height: 1;
+}
+.brand-copy { display: flex; flex-direction: column; line-height: 1.45; }
+.brand-copy strong { color: #fff; font-size: 1.06rem; letter-spacing: 0.04em; }
+.brand-copy small { color: #a9d5d9; font-size: 0.77rem; letter-spacing: 0.08em; }
+
+.toc-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 26px 6px 10px;
+  color: #9ad3d6;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+}
+.toc-label::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: rgba(186, 228, 231, 0.2);
+}
+
+.toc ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.toc > ul > li { margin: 3px 0; }
+.toc > ul > li > a {
+  color: #f1fbfc;
+  font-size: 0.91rem;
+  font-weight: 650;
+}
+.toc ul ul {
+  margin: 2px 0 9px 9px;
+  padding-left: 9px;
+  border-left: 1px solid rgba(181, 226, 230, 0.19);
+}
+.toc ul ul li { margin: 0; }
+.toc ul ul a {
+  display: block;
+  padding: 4px 8px;
+  color: #b9dce0;
+  border-radius: 7px;
+  font-size: 0.82rem;
+  line-height: 1.55;
+}
+.toc a {
+  display: block;
+  padding: 5px 8px;
+  color: #d9eef1;
+  border-radius: 7px;
+  text-decoration: none;
+}
+.toc a:hover {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.1);
+  text-decoration: none;
+}
+
+.mobile-toc {
+  display: none;
+  margin: 0 0 14px;
+  color: var(--heading);
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(21, 57, 76, 0.07);
+}
+.mobile-toc summary {
+  padding: 13px 17px;
+  cursor: pointer;
+  font-weight: 700;
+  list-style-position: inside;
+}
+.mobile-toc .toc {
+  max-height: 56vh;
+  overflow: auto;
+  margin: 0;
+  padding: 4px 16px 17px;
+}
+.mobile-toc .toc ul ul a { color: #315868; }
+.mobile-toc .toc > ul > li > a { color: var(--heading); }
+.mobile-toc .toc ul ul { border-left-color: #c8dfe2; }
+
+/* ---------- Main sheet ---------- */
+.sheet {
+  position: relative;
+  min-width: 0;
+  overflow: hidden;
+  padding: 54px clamp(24px, 5vw, 72px) 48px;
+  background: var(--paper);
+  border: 1px solid rgba(208, 224, 231, 0.86);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+.sheet::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 6px;
+  background: linear-gradient(90deg, #0b5965, #2c9da5 46%, #e7aa4f);
+}
+
+article { min-width: 0; }
+
+article > h1 {
+  margin: 0.15em 0 0.68em;
+  color: #0f3445;
+  font-size: clamp(2rem, 4.3vw, 3.05rem);
+  font-weight: 800;
+  letter-spacing: 0.01em;
+  line-height: 1.28;
+}
+article > h1::after {
+  content: "";
+  display: block;
+  width: 78px;
+  height: 5px;
+  margin-top: 22px;
+  background: linear-gradient(90deg, #16818c, #e7a33e);
+  border-radius: 999px;
+}
+
+article h2 {
+  margin: 3.25rem 0 1.2rem;
+  padding-bottom: 0.52rem;
+  color: #0d5260;
+  border-bottom: 2px solid #b7d9de;
+  font-size: clamp(1.52rem, 2.3vw, 1.9rem);
+  font-weight: 750;
+  letter-spacing: 0.015em;
+  line-height: 1.42;
+  scroll-margin-top: 18px;
+}
+article h3 {
+  margin: 2.55rem 0 1rem;
+  padding-left: 0.8rem;
+  color: #124f5e;
+  border-left: 5px solid #24929c;
+  font-size: 1.38rem;
+  font-weight: 750;
+  line-height: 1.48;
+  scroll-margin-top: 18px;
+}
+article h4 {
+  margin: 2.08rem 0 0.72rem;
+  color: #1c5368;
+  font-size: 1.1rem;
+  font-weight: 750;
+  line-height: 1.55;
+  scroll-margin-top: 18px;
+}
+article p { margin: 0.85em 0; }
+article strong { color: #163b4c; font-weight: 750; }
+article hr {
+  margin: 2.3rem 0;
+  border: 0;
+  border-top: 1px solid var(--line);
+}
+
+article ul, article ol {
+  margin: 0.68em 0;
+  padding-left: 1.75em;
+}
+article li { margin: 0.32em 0; padding-left: 0.12em; }
+article li > ul, article li > ol { margin-top: 0.25em; margin-bottom: 0.25em; }
+article ul > li::marker { color: #14808b; }
+article ol > li::marker { color: #0f7380; font-weight: 700; }
+
+/* ---------- Callouts ---------- */
+blockquote {
+  margin: 1.45rem 0;
+  padding: 1.05rem 1.3rem;
+  color: #274d59;
+  background: #eff8f8;
+  border-left: 4px solid #3a9ca7;
+  border-radius: 0 13px 13px 0;
+}
+blockquote > p:first-child { margin-top: 0; }
+blockquote > p:last-child { margin-bottom: 0; }
+
+blockquote.lead {
+  background: linear-gradient(90deg, #edf7f8, #f7fbfc);
+  border-left-color: #208b96;
+  font-weight: 550;
+}
+blockquote.warning {
+  color: #593b17;
+  background: linear-gradient(100deg, #fff7ea, #fffaf3);
+  border-left-color: #dd851f;
+}
+blockquote.warning strong { color: #a5520a; }
+blockquote.aside {
+  color: #425c69;
+  background: #f4f8fa;
+  border-left-color: #769eac;
+  font-size: 0.95rem;
+}
+blockquote.meta {
+  margin: 0 0 1.8rem;
+  padding: 1.4rem 1.55rem;
+  color: #e7f5f7;
+  background:
+    radial-gradient(circle at 100% 0%, rgba(67, 193, 190, 0.24), transparent 17rem),
+    linear-gradient(135deg, #123b50, #0d6069);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-left: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 15px;
+  box-shadow: 0 12px 28px rgba(16, 63, 77, 0.17);
+}
+blockquote.meta strong { color: #ffd99d; }
+
+/* ---------- Code ---------- */
+code {
+  padding: 0.12em 0.4em;
+  color: #125a65;
+  background: #edf6f7;
+  border: 1px solid #d8e9eb;
+  border-radius: 5px;
+  font-family: "Cascadia Mono", Consolas, "SFMono-Regular", Menlo, "Microsoft YaHei", monospace;
+  font-size: 0.93em;
+  overflow-wrap: anywhere;
+}
+pre {
+  margin: 1.15rem 0 1.4rem;
+  padding: 1.15rem 1.35rem;
+  overflow-x: auto;
+  color: var(--code-ink);
+  background:
+    radial-gradient(circle at 100% 0%, rgba(46, 163, 166, 0.14), transparent 18rem),
+    var(--code-bg);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 14px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  font-size: 0.92rem;
+  line-height: 1.68;
+  tab-size: 4;
+}
+pre code {
+  padding: 0;
+  color: inherit;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  font-size: inherit;
+  overflow-wrap: normal;
+}
+
+/* ---------- Tables ---------- */
+.table-wrap {
+  margin: 1.15rem 0 1.55rem;
+  overflow-x: auto;
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  background: #fff;
+  scrollbar-width: thin;
+  scrollbar-color: #aacbd0 #eff5f6;
+}
+table {
+  width: 100%;
+  min-width: 620px;
+  border-collapse: collapse;
+  font-size: 0.94rem;
+  line-height: 1.7;
+}
+thead th {
+  padding: 0.74rem 0.9rem;
+  color: #fff;
+  background: #14515e;
+  border-right: 1px solid rgba(255, 255, 255, 0.14);
+  font-weight: 700;
+  letter-spacing: 0.025em;
+  text-align: left;
+  white-space: nowrap;
+}
+thead th:last-child { border-right: 0; }
+tbody td {
+  padding: 0.7rem 0.9rem;
+  vertical-align: top;
+  border-top: 1px solid #dce8ed;
+  border-right: 1px solid #e9f0f3;
+}
+tbody td:last-child { border-right: 0; }
+tbody tr:nth-child(even) { background: #f8fbfc; }
+tbody tr:hover { background: #eef8f9; }
+tbody td:first-child { color: #17475a; font-weight: 650; }
+td code { white-space: normal; }
+
+/* ---------- Review checklist ---------- */
+li.task-item {
+  position: relative;
+  margin: 0.48em 0;
+  padding-left: 1.85em;
+  list-style: none;
+}
+li.task-item::before {
+  content: "";
+  position: absolute;
+  top: 0.48em;
+  left: 0;
+  width: 1.05em;
+  height: 1.05em;
+  background: #fff;
+  border: 2px solid #29929c;
+  border-radius: 4px;
+  box-shadow: inset 0 0 0 2px #fff;
+}
+
+/* ---------- Footer / floating control ---------- */
+.doc-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px 20px;
+  margin-top: 3.2rem;
+  padding-top: 1.15rem;
+  color: #718692;
+  border-top: 1px solid var(--line);
+  font-size: 0.8rem;
+  line-height: 1.7;
+}
+.to-top {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 20;
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  color: #fff;
+  background: #0d6570;
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  border-radius: 50%;
+  box-shadow: 0 8px 24px rgba(15, 82, 94, 0.26);
+  font-size: 1.24rem;
+  line-height: 1;
+  text-decoration: none;
+}
+.to-top:hover {
+  color: #fff;
+  background: #0a515b;
+  text-decoration: none;
+  transform: translateY(-1px);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1120px) {
+  .layout {
+    display: block;
+    width: min(1080px, 100%);
+    padding: 16px;
+  }
+  .sidebar { display: none; }
+  .mobile-toc { display: block; }
+  .sheet { padding: 42px clamp(20px, 5vw, 52px) 40px; }
+  .to-top { right: 15px; bottom: 15px; width: 42px; height: 42px; }
+}
+
+@media (max-width: 600px) {
+  body { font-size: 15px; line-height: 1.82; }
+  .layout { padding: 10px; }
+  .sheet { padding: 34px 18px 32px; border-radius: 17px; }
+  article > h1 { font-size: 1.86rem; }
+  article h2 { font-size: 1.42rem; margin-top: 2.65rem; }
+  article h3 { font-size: 1.2rem; }
+  article h4 { font-size: 1.04rem; }
+  blockquote { padding: 0.92rem 1rem; }
+  blockquote.meta { padding: 1.1rem 1.1rem; }
+  pre { padding: 1rem; font-size: 0.84rem; }
+  table { font-size: 0.9rem; }
+  .mobile-toc { border-radius: 12px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  a, .to-top { transition: none; }
+}
+
+/* ---------- Print ---------- */
+@media print {
+  @page { size: A4; margin: 15mm 13mm; }
+  html { scroll-behavior: auto; }
+  body {
+    color: #172b35;
+    background: #fff;
+    font-family: "Microsoft YaHei", "SimSun", sans-serif;
+    font-size: 10.5pt;
+    line-height: 1.65;
+  }
+  .layout { display: block; width: auto; padding: 0; }
+  .sidebar, .mobile-toc, .to-top, .skip-link { display: none !important; }
+  .sheet {
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    overflow: visible;
+  }
+  .sheet::before { display: none; }
+  article > h1 { margin-top: 0; font-size: 23pt; }
+  article > h1::after { margin-top: 10px; height: 3px; }
+  article h2 { margin-top: 1.55em; font-size: 16pt; break-after: avoid; }
+  article h3 { margin-top: 1.35em; font-size: 13pt; break-after: avoid; }
+  article h4 { margin-top: 1.1em; font-size: 11pt; break-after: avoid; }
+  article p, article li { orphans: 3; widows: 3; }
+  article a { color: inherit; text-decoration: none; }
+  blockquote { padding: 0.65em 0.9em; break-inside: avoid; }
+  blockquote.meta { color: #172b35; background: #f0f6f7; border: 1px solid #b9d3d7; box-shadow: none; }
+  blockquote.meta strong { color: #174a59; }
+  blockquote.warning { background: #fff8ee; }
+  code { color: #164b55; background: #f2f6f7; }
+  pre {
+    overflow: visible;
+    color: #17323f;
+    background: #f3f7f8;
+    border: 1px solid #c9dce1;
+    box-shadow: none;
+    font-size: 8.5pt;
+    break-inside: avoid;
+  }
+  pre code { white-space: pre-wrap; overflow-wrap: anywhere; }
+  .table-wrap { overflow: visible; border-radius: 0; break-inside: auto; }
+  table { min-width: 0; font-size: 8.7pt; line-height: 1.55; }
+  thead { display: table-header-group; }
+  thead th { color: #17323f; background: #e7f1f3; border: 1px solid #bfd3d9; white-space: normal; }
+  tbody td { border-color: #d5e1e5; padding: 0.42em 0.5em; }
+  tbody tr:nth-child(even) { background: #f8fbfc; }
+  tbody tr:hover { background: inherit; }
+  tr { break-inside: avoid; }
+  .doc-footer { margin-top: 2em; }
+  .doc-footer, .to-top { display: none !important; }
+}
+
+  </style>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">跳到正文</a>
+  <div class="layout">
+    <aside class="sidebar">
+      <a class="brand" href="#top" aria-label="返回页面顶部">
+        <span class="brand-mark" aria-hidden="true">硫</span>
+        <span class="brand-copy"><strong>硫及其化合物</strong><small>沪科技版 · 必修第一册 3.1</small></span>
+      </a>
+      <div class="toc-label">目录</div>
+      <nav class="toc" aria-label="章节目录"><ul>
+<li><a href="#sec-一-知识地图">一、知识地图</a>
+<ul>
+<li><a href="#sec-1-1-价态与类别两条主线">1. 价态与类别两条主线</a></li>
+<li><a href="#sec-1-2-十二页笔记的内容分布">2. 十二页笔记的内容分布</a></li>
+</ul>
+</li>
+<li><a href="#sec-二-硫单质">二、硫单质（第 1 页）</a>
+<ul>
+<li><a href="#sec-2-1-存在与物理性质">1. 存在与物理性质</a></li>
+<li><a href="#sec-2-2-与金属非金属的反应">2. 与金属、非金属的反应</a></li>
+<li><a href="#sec-2-3-与热碱和黑火药">3. 与热碱、黑火药：硫的歧化</a></li>
+<li><a href="#sec-2-4-与氯气的氧化性比较">4. 与 Cl₂ 的氧化性比较</a></li>
+</ul>
+</li>
+<li><a href="#sec-三-二氧化硫">三、二氧化硫（第 2—6 页）</a>
+<ul>
+<li><a href="#sec-3-1-物理性质与制法">1. 物理性质与制法</a></li>
+<li><a href="#sec-3-2-酸性氧化物的通性">2. 酸性氧化物的通性</a></li>
+<li><a href="#sec-3-3-还原性">3. 还原性（＋4 → ＋6，最主要的性质）</a></li>
+<li><a href="#sec-3-4-氧化性">4. 氧化性（＋4 → 0）</a></li>
+<li><a href="#sec-3-5-漂白性">5. 漂白性</a></li>
+<li><a href="#sec-3-6-与二氧化碳的鉴别">6. SO₂ 与 CO₂ 的鉴别</a></li>
+</ul>
+</li>
+<li><a href="#sec-四-硫酸">四、硫酸：稀硫酸与浓硫酸（第 7—8、10—12 页）</a>
+<ul>
+<li><a href="#sec-4-1-稀硫酸的性质">1. 稀硫酸：电离与酸的通性</a></li>
+<li><a href="#sec-4-2-浓硫酸的物理性质与稀释">2. 浓硫酸的物理性质与稀释</a></li>
+<li><a href="#sec-4-3-浓硫酸的三大特性">3. 浓硫酸的三大特性</a></li>
+<li><a href="#sec-4-4-强氧化性的一张总表">4. 强氧化性：一张表看清“表现什么性质”</a></li>
+<li><a href="#sec-4-5-钝化">5. 钝化：常温下铁、铝“不反应”的真相</a></li>
+<li><a href="#sec-4-6-浓稀硫酸的对比">6. 浓、稀硫酸的氧化性对比</a></li>
+</ul>
+</li>
+<li><a href="#sec-五-硫酸盐与硫酸根检验">五、硫酸盐与 SO₄²⁻ 的检验（第 9 页）</a>
+<ul>
+<li><a href="#sec-5-1-常见硫酸盐">1. 常见硫酸盐及其用途</a></li>
+<li><a href="#sec-5-2-硫酸根离子的检验">2. SO₄²⁻ 的检验：先酸化，后沉淀</a></li>
+<li><a href="#sec-5-3-亚硫酸钠的变质">3. 亚硫酸钠在空气中变质</a></li>
+</ul>
+</li>
+<li><a href="#sec-六-四类方法模型">六、习题里的四类方法模型</a>
+<ul>
+<li><a href="#sec-6-1-性质判断题三步法">1. 性质判断题：三步定位法</a></li>
+<li><a href="#sec-6-2-鉴别与除杂">2. 鉴别与除杂</a></li>
+<li><a href="#sec-6-3-实验装置的顺序">3. 实验装置的顺序</a></li>
+<li><a href="#sec-6-4-定量计算模型">4. 定量计算模型</a></li>
+</ul>
+</li>
+<li><a href="#sec-七-易错点清单">七、易错点清单</a>
+</li>
+<li><a href="#sec-八-习题答案速查">八、习题答案速查</a>
+</li>
+<li><a href="#sec-九-复盘清单">九、复盘清单</a>
+</li>
+<li><a href="#sec-十-整理说明">十、整理说明</a>
+</li>
+</ul></nav>
+    </aside>
+    <main id="main-content">
+      <details class="mobile-toc"><summary>展开章节目录</summary>
+        <nav class="toc" aria-label="移动端章节目录"><ul>
+<li><a href="#sec-一-知识地图">一、知识地图</a>
+<ul>
+<li><a href="#sec-1-1-价态与类别两条主线">1. 价态与类别两条主线</a></li>
+<li><a href="#sec-1-2-十二页笔记的内容分布">2. 十二页笔记的内容分布</a></li>
+</ul>
+</li>
+<li><a href="#sec-二-硫单质">二、硫单质（第 1 页）</a>
+<ul>
+<li><a href="#sec-2-1-存在与物理性质">1. 存在与物理性质</a></li>
+<li><a href="#sec-2-2-与金属非金属的反应">2. 与金属、非金属的反应</a></li>
+<li><a href="#sec-2-3-与热碱和黑火药">3. 与热碱、黑火药：硫的歧化</a></li>
+<li><a href="#sec-2-4-与氯气的氧化性比较">4. 与 Cl₂ 的氧化性比较</a></li>
+</ul>
+</li>
+<li><a href="#sec-三-二氧化硫">三、二氧化硫（第 2—6 页）</a>
+<ul>
+<li><a href="#sec-3-1-物理性质与制法">1. 物理性质与制法</a></li>
+<li><a href="#sec-3-2-酸性氧化物的通性">2. 酸性氧化物的通性</a></li>
+<li><a href="#sec-3-3-还原性">3. 还原性（＋4 → ＋6，最主要的性质）</a></li>
+<li><a href="#sec-3-4-氧化性">4. 氧化性（＋4 → 0）</a></li>
+<li><a href="#sec-3-5-漂白性">5. 漂白性</a></li>
+<li><a href="#sec-3-6-与二氧化碳的鉴别">6. SO₂ 与 CO₂ 的鉴别</a></li>
+</ul>
+</li>
+<li><a href="#sec-四-硫酸">四、硫酸：稀硫酸与浓硫酸（第 7—8、10—12 页）</a>
+<ul>
+<li><a href="#sec-4-1-稀硫酸的性质">1. 稀硫酸：电离与酸的通性</a></li>
+<li><a href="#sec-4-2-浓硫酸的物理性质与稀释">2. 浓硫酸的物理性质与稀释</a></li>
+<li><a href="#sec-4-3-浓硫酸的三大特性">3. 浓硫酸的三大特性</a></li>
+<li><a href="#sec-4-4-强氧化性的一张总表">4. 强氧化性：一张表看清“表现什么性质”</a></li>
+<li><a href="#sec-4-5-钝化">5. 钝化：常温下铁、铝“不反应”的真相</a></li>
+<li><a href="#sec-4-6-浓稀硫酸的对比">6. 浓、稀硫酸的氧化性对比</a></li>
+</ul>
+</li>
+<li><a href="#sec-五-硫酸盐与硫酸根检验">五、硫酸盐与 SO₄²⁻ 的检验（第 9 页）</a>
+<ul>
+<li><a href="#sec-5-1-常见硫酸盐">1. 常见硫酸盐及其用途</a></li>
+<li><a href="#sec-5-2-硫酸根离子的检验">2. SO₄²⁻ 的检验：先酸化，后沉淀</a></li>
+<li><a href="#sec-5-3-亚硫酸钠的变质">3. 亚硫酸钠在空气中变质</a></li>
+</ul>
+</li>
+<li><a href="#sec-六-四类方法模型">六、习题里的四类方法模型</a>
+<ul>
+<li><a href="#sec-6-1-性质判断题三步法">1. 性质判断题：三步定位法</a></li>
+<li><a href="#sec-6-2-鉴别与除杂">2. 鉴别与除杂</a></li>
+<li><a href="#sec-6-3-实验装置的顺序">3. 实验装置的顺序</a></li>
+<li><a href="#sec-6-4-定量计算模型">4. 定量计算模型</a></li>
+</ul>
+</li>
+<li><a href="#sec-七-易错点清单">七、易错点清单</a>
+</li>
+<li><a href="#sec-八-习题答案速查">八、习题答案速查</a>
+</li>
+<li><a href="#sec-九-复盘清单">九、复盘清单</a>
+</li>
+<li><a href="#sec-十-整理说明">十、整理说明</a>
+</li>
+</ul></nav>
+      </details>
+      <div class="sheet">
+        <article>
+<h1 id="sec-硫及其重要化合物-知识点梳理">3.1 硫及其重要化合物 · 知识点梳理</h1>
+<blockquote class="meta">
+<p><strong>资料来源</strong>：temp 目录下 12 张课本习题笔记照片（《3.1 硫及其重要化合物 笔记》，共 12 页），本文档把 12 页中出现的填空、思考题、16＋15 道例题所涉及的化学知识点全部提取、归位、补全。<br />
+<strong>覆盖范围</strong>：硫单质 → 二氧化硫 → 三氧化硫 → 硫酸（稀、浓）→ 硫酸盐与 SO₄²⁻ 检验，外加“性质判断、鉴别除杂、实验装置、定量计算”四类方法模型。<br />
+<strong>使用说明</strong>：按“价态—类别”两条主线整理，每一节都标注了原笔记页码；标 <strong>【拓展】</strong> 的是帮助理解与解题的补充，标 <strong>【易错】</strong> 的是高频失分点；全部例题的答案集中在“八、习题答案速查”。</p>
+</blockquote>
+<p><strong>方程式书写约定</strong>：<code>—条件→</code> 表示条件写在箭头上（如 <code>—△→</code>、<code>—点燃→</code>）；<code>⇌</code> 表示可逆反应；<code>↑</code>、<code>↓</code> 分别表示气体、沉淀。条件、配平、状态符号缺一不可。</p>
+<blockquote class="lead">
+<p><strong>一句话主线</strong>：硫有 −2、0、＋4、＋6 四种常见价态，<strong>0 价与 ＋4 价都处在中间位置</strong>——所以硫单质既能被氧化又能被还原，SO₂ 既表现还原性又表现氧化性；浓硫酸中 ＋6 价硫“只能往下走”，因此只表现强氧化性。抓住价态，本节所有方程式都不需要死记。</p>
+</blockquote>
+<hr />
+<h2 id="sec-一-知识地图">一、知识地图</h2>
+<h3 id="sec-1-1-价态与类别两条主线">1. 价态与类别两条主线</h3>
+<p><strong>价态线</strong>：硫的四种常见价态构成一条“氧化还原阶梯”——向左（降价）要加还原剂，向右（升价）要加氧化剂。中间价态两头都能走，最高价只能往下走。</p>
+<div class="table-wrap"><table style="table-layout:fixed"><colgroup><col style="width:12%"><col style="width:34%"><col style="width:54%"></colgroup>
+<thead>
+<tr>
+<th>价态</th>
+<th>代表物质</th>
+<th>性质倾向</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>−2</td>
+<td>H₂S、Na₂S（硫化物）</td>
+<td>最低价，只表现<strong>还原性</strong>（可被氧化为 S、SO₂、SO₄²⁻）</td>
+</tr>
+<tr>
+<td>0</td>
+<td>S（硫黄，单质）</td>
+<td>中间价态，<strong>既表现氧化性又表现还原性</strong></td>
+</tr>
+<tr>
+<td>＋4</td>
+<td>SO₂、H₂SO₃、Na₂SO₃（亚硫酸盐）</td>
+<td>中间价态，既氧化又还原，<strong>以还原性为主</strong></td>
+</tr>
+<tr>
+<td>＋6</td>
+<td>SO₃、H₂SO₄、Na₂SO₄（硫酸盐）</td>
+<td>最高价，只表现<strong>氧化性</strong>（浓硫酸的强氧化性）</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>类别线</strong>：单质 S ─→ 氧化物 SO₂ / SO₃ ─→ 酸 H₂SO₃ / H₂SO₄ ─→ 盐 Na₂SO₃ / Na₂SO₄ / BaSO₄。两条线交叉使用：同一价态可以对应不同类别（SO₂ 与 H₂SO₃ 都是＋4 价），同一类别也可以对应不同价态（H₂SO₃ 中 S 为＋4，H₂SO₄ 中 S 为＋6）。</p>
+<p><strong>怎么用</strong>：判断“某物质表现什么性质”，先写出其中硫的价态——价态处于中间（0、＋4），就既可能被氧化也可能被还原；价态已到最高（＋6），就只可能得电子、表现氧化性。判断“能不能反应”，再看类别——酸性氧化物与碱反应，酸与金属、碱性氧化物、碱、盐反应。</p>
+<h3 id="sec-1-2-十二页笔记的内容分布">2. 十二页笔记的内容分布</h3>
+<div class="table-wrap"><table style="table-layout:fixed"><colgroup><col style="width:16%"><col style="width:36%"><col style="width:48%"></colgroup>
+<thead>
+<tr>
+<th>页码</th>
+<th>笔记内容</th>
+<th>对应知识点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>第 1 页</td>
+<td>3.1 硫及其重要化合物（硫、二氧化硫）开篇；硫单质物理性质、化学性质填空；例 1—例 3</td>
+<td>硫的存在形态、物理性质、与 Fe/Cu/Hg/H₂/O₂/热碱/黑火药的反应、与 Cl₂ 的氧化性比较</td>
+</tr>
+<tr>
+<td>第 2 页</td>
+<td>二氧化硫物理性质；与水、与碱反应；酸性氧化物定义；n(SO₂)∶n(NaOH) 与产物；除 HCl</td>
+<td>SO₂ 的溶解性、H₂SO₃ 的性质与电离、SO₂ 与碱反应的定量关系、气体除杂</td>
+</tr>
+<tr>
+<td>第 3 页</td>
+<td>SO₂ 的还原性（O₂、溴水、氯水、KMnO₄、H₂O₂）；氧化性；漂白性；漂白剂比较表；思考题</td>
+<td>＋4 价硫的还原性、SO₂ 与 H₂S 的归中反应、漂白原理三分法</td>
+</tr>
+<tr>
+<td>第 4 页</td>
+<td>鉴别 SO₂ 和 CO₂ 小结；SO₂ 的实验室制法与工业制法</td>
+<td>不能用石灰水鉴别的原因、四种鉴别方法、SO₂ 的制备</td>
+</tr>
+<tr>
+<td>第 5 页</td>
+<td>课堂例题 例 4—例 12（性质判断、鉴别、除杂）</td>
+<td>漂白性/还原性/酸性的辨析、除杂试剂选择、SO₂ 与 SO₃ 在 BaCl₂ 中的差异</td>
+</tr>
+<tr>
+<td>第 6 页</td>
+<td>例 13—例 16（四种溶液鉴别、混合气体检验、注射器实验、制备与性质探究装置）</td>
+<td>稀硫酸的四类现象、检验顺序、SO₂ 的实验室制法与尾气处理</td>
+</tr>
+<tr>
+<td>第 7 页</td>
+<td>3.1 硫及其重要化合物（浓硫酸、硫酸盐）开篇；稀硫酸性质；浓硫酸物理性质；吸水性与脱水性</td>
+<td>稀硫酸的电离与通性、浓硫酸的稀释、干燥剂的选择、炭化实验</td>
+</tr>
+<tr>
+<td>第 8 页</td>
+<td>浓硫酸的强氧化性：与铜、与木炭；氧化剂与还原剂之比；钝化；浓、稀硫酸氧化性差异</td>
+<td>Cu 与浓硫酸反应的双重性质、反应规律、钝化、产物检验</td>
+</tr>
+<tr>
+<td>第 9 页</td>
+<td>SO₄²⁻ 的鉴定；亚硫酸钠变质；常见硫酸盐用途表；重晶石、石膏、胆矾、明矾</td>
+<td>检验流程与干扰排除、常见硫酸盐的化学式与用途、明矾净水原理</td>
+</tr>
+<tr>
+<td>第 10—12 页</td>
+<td>例 1—例 15（浓硫酸的性质判断、SO₄²⁻ 检验方案、实验装置、定量计算）</td>
+<td>吸水/脱水/强氧化性的区分、检验方案的合理性、装置顺序、以物质的量为中心的计算</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="sec-二-硫单质">二、硫单质（第 1 页）</h2>
+<h3 id="sec-2-1-存在与物理性质">1. 存在与物理性质</h3>
+<ul>
+<li><strong>存在形态</strong>：自然界中硫既有<strong>游离态</strong>（火山口附近的硫黄、单质硫），也有<strong>化合态</strong>——硫化物（FeS₂ 黄铁矿、CuFeS₂ 黄铜矿、HgS 辰砂）和硫酸盐（CaSO₄·2H₂O 石膏、BaSO₄ 重晶石、Na₂SO₄ 芒硝）。<strong>“自然界中的硫都以化合态存在”是错误说法。</strong></li>
+<li><strong>物理性质</strong>：纯净的硫是<strong>淡黄色（黄色）固体</strong>，俗称<strong>硫黄</strong>；质脆，易研成粉末；<strong>不溶于水，微溶于酒精，易溶于二硫化碳（CS₂）</strong>。熔点较低，加热易熔化、汽化。</li>
+<li><strong>原子结构</strong>：S 的原子序数为 16，核外电子排布为 2、8、6，位于第三周期第 ⅥA 族，最外层 6 个电子，反应中易得 2 个电子显 −2 价；但也可失去电子或与氧化性更强的元素共用电子而显正价，因此<strong>硫既有氧化性又有还原性</strong>。</li>
+<li><strong>常见价态</strong>：−2（H₂S、Na₂S）、0（S）、＋4（SO₂、H₂SO₃、Na₂SO₃）、＋6（SO₃、H₂SO₄、Na₂SO₄）。</li>
+</ul>
+<h3 id="sec-2-2-与金属非金属的反应">2. 与金属、非金属的反应</h3>
+<div class="table-wrap"><table style="table-layout:fixed"><colgroup><col style="width:14%"><col style="width:28%"><col style="width:38%"><col style="width:20%"></colgroup>
+<thead>
+<tr>
+<th>反应对象</th>
+<th>化学方程式</th>
+<th>现象与价态变化</th>
+<th>S 表现的性质</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>与铁</td>
+<td>Fe + S —△→ FeS</td>
+<td>剧烈反应，生成黑色固体硫化亚铁；Fe 只被氧化到＋2 价</td>
+<td>氧化性（0 → −2）</td>
+</tr>
+<tr>
+<td>与铜</td>
+<td>2Cu + S —△→ Cu₂S</td>
+<td>生成黑色硫化亚铜；Cu 只被氧化到＋1 价</td>
+<td>氧化性（0 → −2）</td>
+</tr>
+<tr>
+<td>与汞</td>
+<td>Hg + S → HgS</td>
+<td><strong>常温下即可反应</strong>，生成红色（黑色）硫化汞；实验室洒落的汞用硫粉覆盖处理</td>
+<td>氧化性（0 → −2）</td>
+</tr>
+<tr>
+<td>与氢气</td>
+<td>H₂ + S —△→ H₂S</td>
+<td>生成臭鸡蛋气味的硫化氢气体，H₂S 有毒、水溶液显弱酸性</td>
+<td>氧化性（0 → −2）</td>
+</tr>
+<tr>
+<td>与氧气</td>
+<td>S + O₂ —点燃→ SO₂</td>
+<td>在空气中燃烧发<strong>淡蓝色</strong>火焰，在纯氧中发<strong>蓝紫色</strong>火焰；S 被氧化到＋4 价</td>
+<td>还原性（0 → ＋4）</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>规律</strong>：硫与变价金属反应时，只能把金属氧化到<strong>低价</strong>（Fe→＋2、Cu→＋1），说明硫的氧化性较弱；硫在氧气中燃烧只生成 SO₂，不能直接生成 SO₃。</p>
+<h3 id="sec-2-3-与热碱和黑火药">3. 与热碱、黑火药：硫的歧化</h3>
+<ul>
+<li><strong>与热碱溶液</strong>：<code>3S + 6NaOH —△→ 2Na₂S + Na₂SO₃ + 3H₂O</code>。硫的化合价由 0 同时变为 −2 和 ＋4，<strong>既被还原又被氧化</strong>，属于歧化反应。这也是试管内壁附着硫黄时可用<strong>热 NaOH 溶液</strong>洗涤的原因（化学方法）。</li>
+<li><strong>古代黑火药</strong>：<code>S + 2KNO₃ + 3C —点燃→ K₂S + N₂↑ + 3CO₂↑</code>。其中 <strong>KNO₃ 与 S 是氧化剂</strong>（N：＋5→0，S：0→−2），<strong>C 是还原剂</strong>（0→＋4）。</li>
+<li><strong>洗去硫黄的两种方法</strong>：用 <strong>CS₂ 溶解</strong>（物理变化，最常用）；用<strong>热 NaOH 溶液</strong>溶解（歧化，化学变化）。若为单选题，按教材取 <strong>CS₂</strong>。</li>
+</ul>
+<h3 id="sec-2-4-与氯气的氧化性比较">4. 与 Cl₂ 的氧化性比较</h3>
+<div class="table-wrap"><table style="table-layout:fixed"><colgroup><col style="width:16%"><col style="width:42%"><col style="width:42%"></colgroup>
+<thead>
+<tr>
+<th>比较项</th>
+<th>Cl₂</th>
+<th>S</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>与 Fe 反应</td>
+<td>2Fe + 3Cl₂ —点燃→ 2FeCl₃（Fe→＋3）</td>
+<td>Fe + S —△→ FeS（Fe→＋2）</td>
+</tr>
+<tr>
+<td>与 Cu 反应</td>
+<td>Cu + Cl₂ —点燃→ CuCl₂（Cu→＋2）</td>
+<td>2Cu + S —△→ Cu₂S（Cu→＋1）</td>
+</tr>
+<tr>
+<td>反应条件</td>
+<td>点燃即可，反应剧烈</td>
+<td>需加热，反应较缓和</td>
+</tr>
+<tr>
+<td>结论</td>
+<td colspan="2"><strong>氧化性 Cl₂ ＞ S；非金属性 Cl ＞ S</strong>（同周期从左到右非金属性增强）。判断依据：能否把变价金属氧化到高价、反应条件的难易。</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote class="aside">
+<p><strong>【拓展】</strong>用“氧化性强弱”可以解释很多现象：Cl₂ 能把 Fe 氧化到＋3，而 S 只能到＋2；Cl₂ 能把 SO₂ 氧化成 H₂SO₄，说明 Cl₂ 的氧化性大于 SO₂ 中 ＋6 价硫的“被氧化趋势”，所以 SO₂ 与 Cl₂ 混合会反应而双双失去漂白性（见第三节）。</p>
+</blockquote>
+<h2 id="sec-三-二氧化硫">三、二氧化硫（第 2—6 页）</h2>
+<h3 id="sec-3-1-物理性质与制法">1. 物理性质与制法</h3>
+<ul>
+<li><strong>物理性质</strong>：<strong>无色、有刺激性气味的有毒气体</strong>，密度<strong>大于</strong>空气（用向上排空气法收集），<strong>易溶于水</strong>（常温常压下 1 体积水约溶解 40 体积 SO₂），易液化。</li>
+<li><strong>溶于水</strong>：<code>SO₂ + H₂O ⇌ H₂SO₃</code>。亚硫酸是<strong>二元中强酸</strong>，酸性 <strong>H₂SO₃ ＞ H₂CO₃</strong>（所以 SO₂ 能通入 NaHCO₃ 溶液放出 CO₂），但不稳定，受热易分解：<code>H₂SO₃ ⇌ SO₂↑ + H₂O</code>。</li>
+<li><strong>亚硫酸的分步电离</strong>（注意用可逆号）：<br />
+<code>H₂SO₃ ⇌ H⁺ + HSO₃⁻</code>；<code>HSO₃⁻ ⇌ H⁺ + SO₃²⁻</code>。</li>
+<li><strong>实验室制法</strong>：<code>Na₂SO₃ + H₂SO₄(较浓) → Na₂SO₄ + SO₂↑ + H₂O</code>（用 70% 左右硫酸，不能用稀盐酸，否则带出 HCl 杂质）；也可用 <code>Cu + 2H₂SO₄(浓) —△→ CuSO₄ + SO₂↑ + 2H₂O</code>。</li>
+<li><strong>工业制法</strong>：<code>S + O₂ —点燃→ SO₂</code>；或煅烧黄铁矿 <code>4FeS₂ + 11O₂ —高温→ 2Fe₂O₃ + 8SO₂</code>。</li>
+<li><strong>SO₃</strong>：硫的＋6 价氧化物，酸性氧化物，与水剧烈反应 <code>SO₃ + H₂O → H₂SO₄</code>，与碱反应 <code>SO₃ + 2NaOH → Na₂SO₄ + H₂O</code>。工业上 <code>2SO₂ + O₂ ⇌（催化剂、加热）2SO₃</code>，用<strong>浓硫酸</strong>吸收 SO₃（不用水，防止形成酸雾）。</li>
+</ul>
+<h3 id="sec-3-2-酸性氧化物的通性">2. 酸性氧化物的通性</h3>
+<p><strong>酸性氧化物的定义</strong>：能与碱反应生成盐和水的氧化物（反应前后各元素化合价不变）。SO₂ 是酸性氧化物，具有酸性氧化物的通性。</p>
+<div class="table-wrap"><table style="table-layout:fixed"><colgroup><col style="width:22%"><col style="width:46%"><col style="width:32%"></colgroup>
+<thead>
+<tr>
+<th>试剂</th>
+<th>化学方程式</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ba(OH)₂ 溶液</td>
+<td>SO₂ + Ba(OH)₂ → BaSO₃↓ + H₂O</td>
+<td>生成白色沉淀亚硫酸钡</td>
+</tr>
+<tr>
+<td>澄清石灰水</td>
+<td>SO₂ + Ca(OH)₂ → CaSO₃↓ + H₂O</td>
+<td>与 CO₂ 的现象相同（都变浑浊），<strong>会干扰 CO₂ 的检验</strong></td>
+</tr>
+<tr>
+<td>NaOH 溶液（足量）</td>
+<td>SO₂ + 2NaOH → Na₂SO₃ + H₂O</td>
+<td>用于 SO₂ 尾气吸收</td>
+</tr>
+<tr>
+<td>NaOH 溶液（少量，SO₂ 过量）</td>
+<td>SO₂ + NaOH → NaHSO₃</td>
+<td>生成酸式盐</td>
+</tr>
+<tr>
+<td>离子方程式</td>
+<td>SO₂ + 2OH⁻ → SO₃²⁻ + H₂O（碱足量）；SO₂ + OH⁻ → HSO₃⁻（SO₂ 过量）</td>
+<td>书写时注意“少量/过量”决定产物</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>定量关系</strong>（第 2 页填空）：令 a ＝ n(SO₂)，b ＝ n(NaOH)。</p>
+<div class="table-wrap"><table style="table-layout:fixed"><colgroup><col style="width:26%"><col style="width:24%"><col style="width:50%"></colgroup>
+<thead>
+<tr>
+<th>n(SO₂) ∶ n(NaOH)</th>
+<th>产物</th>
+<th>判断依据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1 ∶ 2（NaOH 足量）</td>
+<td>Na₂SO₃</td>
+<td>SO₂ + 2NaOH → Na₂SO₃ + H₂O</td>
+</tr>
+<tr>
+<td>1 ∶ 1（SO₂ 足量）</td>
+<td>NaHSO₃</td>
+<td>SO₂ + NaOH → NaHSO₃</td>
+</tr>
+<tr>
+<td>介于 1∶2 与 1∶1 之间</td>
+<td>Na₂SO₃ 与 NaHSO₃ 的混合物</td>
+<td>先成 Na₂SO₃，过量的 SO₂ 再把它转化为 NaHSO₃</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>与指示剂</strong>：SO₂ 通入紫色石蕊试液，溶液<strong>只变红、不褪色</strong>——变红说明水溶液显酸性，不褪色说明 SO₂ <strong>不能漂白酸碱指示剂</strong>。</li>
+<li><strong>除杂应用</strong>：SO₂ 中混有 HCl，通过<strong>饱和 NaHSO₃ 溶液</strong>（HCl 与 NaHSO₃ 反应生成 SO₂，不引入新杂质）；与此类似，CO₂ 中混有 HCl 通过<strong>饱和 NaHCO₃ 溶液</strong>。</li>
+</ul>
+<h3 id="sec-3-3-还原性">3. 还原性（＋4 → ＋6，最主要的性质）</h3>
+<p>SO₂（包括 H₂SO₃）具有较强还原性，能与 O₂、卤素单质、KMnO₄、FeCl₃、HNO₃、H₂O₂ 等氧化剂反应。</p>
+<div class="table-wrap"><table style="table-layout:fixed"><colgroup><col style="width:18%"><col style="width:50%"><col style="width:32%"></colgroup>
+<thead>
+<tr>
+<th>氧化剂</th>
+<th>化学方程式</th>
+<th>现象</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>O₂</td>
+<td>2SO₂ + O₂ ⇌（催化剂、加热）2SO₃</td>
+<td>工业接触法制硫酸的关键一步</td>
+</tr>
+<tr>
+<td>溴水</td>
+<td>SO₂ + Br₂ + 2H₂O → H₂SO₄ + 2HBr</td>
+<td>橙色（黄色）溴水褪色</td>
+</tr>
+<tr>
+<td>氯水</td>
+<td>SO₂ + Cl₂ + 2H₂O → H₂SO₄ + 2HCl</td>
+<td>黄绿色氯水褪色</td>
+</tr>
+<tr>
+<td>酸性 KMnO₄ 溶液</td>
+<td>5SO₂ + 2KMnO₄ + 2H₂O → K₂SO₄ + 2MnSO₄ + 2H₂SO₄</td>
+<td>紫红色褪去；可用于鉴别或吸收 SO₂</td>
+</tr>
+<tr>
+<td>FeCl₃ 溶液</td>
+<td>SO₂ + 2FeCl₃ + 2H₂O → H₂SO₄ + 2FeCl₂ + 2HCl</td>
+<td>棕黄色变浅（Fe³⁺ 被还原为 Fe²⁺）</td>
+</tr>
+<tr>
+<td>H₂O₂</td>
+<td>SO₂ + H₂O₂ → H₂SO₄</td>
+<td>无明显现象，需再用 BaCl₂ 检验生成的 SO₄²⁻</td>
+</tr>
+<tr>
+<td>稀硝酸</td>
+<td>3SO₂ + 2HNO₃ + 2H₂O → 3H₂SO₄ + 2NO↑</td>
+<td>溶液酸性增强，有无色气体逸出后变红棕色</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>经典实验</strong>（第 3 页）：取 5 mL SO₂ 水溶液，先滴加 BaCl₂ 溶液——<strong>无明显现象</strong>（H₂SO₃ 酸性弱于盐酸，不能生成 BaSO₃ 沉淀）；再滴加 H₂O₂ 溶液，振荡静置后滴加稀盐酸——出现<strong>不溶于稀盐酸的白色沉淀</strong>，证明 SO₂ 被 H₂O₂ 氧化成了 SO₄²⁻（生成 BaSO₄）。</p>
+<h3 id="sec-3-4-氧化性">4. 氧化性（＋4 → 0）</h3>
+<ul>
+<li><strong>与 H₂S 反应（归中反应）</strong>：<code>SO₂ + 2H₂S → 3S↓ + 2H₂O</code>。</li>
+<li><strong>氧化还原分析</strong>：氧化剂是 <strong>SO₂</strong>（S：＋4→0，得 4e⁻）；还原剂是 <strong>H₂S</strong>（S：−2→0，2 个 H₂S 共失 4e⁻）；<strong>氧化产物与还原产物都是 S</strong>。</li>
+<li><strong>现象</strong>：溶液（或集气瓶内壁）出现<strong>淡黄色浑浊/淡黄色固体</strong>，并有水生成。</li>
+<li><strong>结论</strong>：SO₂ 中硫为＋4 价，处于中间价态，<strong>既有氧化性又有还原性，通常以还原性为主</strong>（遇强氧化剂被氧化，遇 H₂S 等强还原剂才表现氧化性）。</li>
+</ul>
+<h3 id="sec-3-5-漂白性">5. 漂白性</h3>
+<ul>
+<li><strong>实验现象</strong>：向品红溶液中通入 SO₂，红色<strong>褪去</strong>；将褪色后的溶液<strong>加热煮沸</strong>，红色<strong>重新出现</strong>。</li>
+<li><strong>漂白原理</strong>：SO₂ 与某些有色物质（如品红）<strong>化合</strong>生成<strong>不稳定的无色物质</strong>；这些无色物质受热易分解，重新放出有色物质，所以红色恢复。因此 SO₂ 的漂白是<strong>暂时性、可逆</strong>的，并且<strong>有选择性</strong>（不能漂白酸碱指示剂）。</li>
+<li><strong>“褪色”未必是漂白</strong>：使品红褪色 → 漂白性；使酸性 KMnO₄、溴水褪色 → 还原性；使含酚酞的 NaOH 溶液红色消失 → SO₂ 溶于水显酸性，中和了 OH⁻。</li>
+</ul>
+<div class="table-wrap"><table style="table-layout:fixed"><colgroup><col style="width:24%"><col style="width:26%"><col style="width:24%"><col style="width:26%"></colgroup>
+<thead>
+<tr>
+<th>物质</th>
+<th>漂白原理</th>
+<th>实质（变化类型）</th>
+<th>效果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>HClO、O₃、H₂O₂、84 消毒液（NaClO）</td>
+<td>将有色物质<strong>氧化</strong>为无色物质</td>
+<td>氧化还原反应（化学变化）</td>
+<td>永久性，一般不复色</td>
+</tr>
+<tr>
+<td>SO₂</td>
+<td>与有色物质<strong>化合</strong>生成不稳定的无色物质</td>
+<td>化合反应（化学变化）</td>
+<td>暂时性，加热复色，有选择性</td>
+</tr>
+<tr>
+<td>活性炭</td>
+<td>把有色物质的分子<strong>吸附</strong>在其表面</td>
+<td>物理吸附（物理变化）</td>
+<td>暂时性，可脱附</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote class="warning">
+<p><strong>【思考】SO₂ 和 Cl₂ 都有漂白性，原理相同吗？分别通入紫色石蕊溶液现象相同吗？</strong><br />
+原理<strong>不相同</strong>：SO₂ 是化合型（可逆），Cl₂ 是氧化型（HClO 破坏色素，不可逆）。<br />
+现象<strong>不相同</strong>：SO₂ 通入紫色石蕊只<strong>变红</strong>（酸性，不漂白指示剂）；Cl₂ 通入紫色石蕊<strong>先变红后褪色</strong>（HClO 漂白）。<br />
+另外，等物质的量的 SO₂ 与 Cl₂ 混合后通入品红溶液：<code>SO₂ + Cl₂ + 2H₂O → H₂SO₄ + 2HCl</code>，两者都耗尽，<strong>品红不褪色</strong>。</p>
+</blockquote>
+<h3 id="sec-3-6-与二氧化碳的鉴别">6. SO₂ 与 CO₂ 的鉴别</h3>
+<p><strong>两者都能使澄清石灰水变浑浊</strong>：SO₂ 生成 CaSO₃（<code>SO₂ + Ca(OH)₂ → CaSO₃↓ + H₂O</code>），CO₂ 生成 CaCO₃（<code>CO₂ + Ca(OH)₂ → CaCO₃↓ + H₂O</code>）；气体过量时沉淀又都消失（分别生成可溶的 Ca(HSO₃)₂ 和 Ca(HCO₃)₂）。<strong>所以不能用澄清石灰水鉴别二者。</strong></p>
+<div class="table-wrap"><table style="table-layout:fixed"><colgroup><col style="width:22%"><col style="width:26%"><col style="width:20%"><col style="width:32%"></colgroup>
+<thead>
+<tr>
+<th>方法</th>
+<th>SO₂</th>
+<th>CO₂</th>
+<th>能否鉴别</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>闻气味</td>
+<td>有刺激性气味</td>
+<td>无味</td>
+<td>能（物理方法）</td>
+</tr>
+<tr>
+<td>品红溶液</td>
+<td>褪色</td>
+<td>不褪色</td>
+<td>能（最常用）</td>
+</tr>
+<tr>
+<td>酸性 KMnO₄ 溶液</td>
+<td>紫红色褪去</td>
+<td>无明显现象</td>
+<td>能</td>
+</tr>
+<tr>
+<td>溴水</td>
+<td>褪色</td>
+<td>无明显现象</td>
+<td>能</td>
+</tr>
+<tr>
+<td>澄清石灰水</td>
+<td>变浑浊，过量后澄清</td>
+<td>变浑浊，过量后澄清</td>
+<td><strong>不能</strong></td>
+</tr>
+<tr>
+<td>紫色石蕊溶液</td>
+<td>变红</td>
+<td>变红</td>
+<td><strong>不能</strong></td>
+</tr>
+<tr>
+<td>BaCl₂ 或 Ba(NO₃)₂ 溶液</td>
+<td>无沉淀（H₂SO₃ 酸性弱于盐酸）</td>
+<td>无沉淀</td>
+<td><strong>不能</strong>（SO₃ 才有 BaSO₄ 沉淀）</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>检验混合气体中“既有 SO₂ 又有 CO₂”的经典顺序</strong>：品红溶液（验证 SO₂）→ 足量酸性 KMnO₄ 溶液（除去 SO₂）→ 品红溶液（确认 SO₂ 已除尽）→ 澄清石灰水（验证 CO₂）。只有“第三个品红不褪色、石灰水变浑浊”才能说明原气体中确有 CO₂。</p>
+<h2 id="sec-四-硫酸">四、硫酸：稀硫酸与浓硫酸（第 7—8、10—12 页）</h2>
+<h3 id="sec-4-1-稀硫酸的性质">1. 稀硫酸：电离与酸的通性</h3>
+<ul>
+<li><strong>电离方程式</strong>：<code>H₂SO₄ → 2H⁺ + SO₄²⁻</code>（强酸，完全电离，用等号）。</li>
+<li>稀硫酸中起氧化作用的是 <strong>H⁺</strong>，只能氧化活泼金属（如 Zn、Fe）放出 H₂，<strong>不能氧化 Cu</strong>。</li>
+</ul>
+<div class="table-wrap"><table style="table-layout:fixed"><colgroup><col style="width:20%"><col style="width:52%"><col style="width:28%"></colgroup>
+<thead>
+<tr>
+<th>酸的通性</th>
+<th>化学方程式</th>
+<th>关键点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>与活泼金属反应</td>
+<td>Zn + H₂SO₄ → ZnSO₄ + H₂↑</td>
+<td>表现氧化性的是 H⁺，还原产物是 H₂</td>
+</tr>
+<tr>
+<td>与金属氧化物反应</td>
+<td>CuO + H₂SO₄ → CuSO₄ + H₂O</td>
+<td>黑色固体溶解，溶液变蓝</td>
+</tr>
+<tr>
+<td>与碱反应</td>
+<td>H₂SO₄ + 2NaOH → Na₂SO₄ + 2H₂O；H₂SO₄ + Ba(OH)₂ → BaSO₄↓ + 2H₂O</td>
+<td>中和反应；后者同时生成沉淀</td>
+</tr>
+<tr>
+<td>与某些盐反应</td>
+<td>H₂SO₄ + BaCl₂ → BaSO₄↓ + 2HCl；H₂SO₄ + Na₂CO₃ → Na₂SO₄ + H₂O + CO₂↑</td>
+<td>强酸制弱酸、生成沉淀</td>
+</tr>
+<tr>
+<td>使指示剂变色</td>
+<td>紫色石蕊变红</td>
+<td>—</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="sec-4-2-浓硫酸的物理性质与稀释">2. 浓硫酸的物理性质与稀释</h3>
+<ul>
+<li><strong>物理性质</strong>：通常纯硫酸是一种<strong>无色、黏稠的油状液体</strong>，<strong>难挥发</strong>，沸点高（338 ℃），可与水<strong>以任意比互溶</strong>，溶于水时<strong>放出大量热</strong>。市售浓硫酸的质量分数有 <strong>92.5%</strong> 和 <strong>98%</strong> 两种（98% 者密度约 1.84 g·cm⁻³）。</li>
+<li><strong>稀释</strong>：把<strong>浓硫酸沿烧杯内壁缓缓注入水中</strong>，并用<strong>玻璃棒不断搅拌</strong>；<strong>切不可把水倒入浓硫酸中</strong>（水密度小、浮在上层，局部放热会使液体飞溅）。</li>
+<li><strong>安全处理</strong>：浓硫酸溅到皮肤上，先用干布迅速拭去，再用大量水冲洗，最后涂上 3%～5% 的 NaHCO₃ 溶液并就医。</li>
+</ul>
+<h3 id="sec-4-3-浓硫酸的三大特性">3. 浓硫酸的三大特性</h3>
+<div class="table-wrap"><table style="table-layout:fixed"><colgroup><col style="width:12%"><col style="width:34%"><col style="width:54%"></colgroup>
+<thead>
+<tr>
+<th>特性</th>
+<th>含义（本质）</th>
+<th>典型现象与用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>吸水性</td>
+<td>吸收<strong>现成的水</strong>：游离水、结晶水、空气中的水蒸气</td>
+<td>作干燥剂，可干燥 H₂、O₂、N₂、CO₂、SO₂、Cl₂、HCl、CH₄ 等不与它反应的气体；<strong>不能干燥 NH₃（碱性）、H₂S/HBr/HI（还原性）</strong>；蓝色 CuSO₄·5H₂O 遇浓硫酸变白；敞口放置质量增大、浓度降低，用后须拧紧瓶盖</td>
+</tr>
+<tr>
+<td>脱水性</td>
+<td>按 <strong>H∶O ＝ 2∶1</strong> 的比例从有机物中<strong>夺取氢、氧元素</strong>（原来没有现成的水）</td>
+<td>蔗糖中加浓硫酸：变黑、体积膨胀、形成疏松多孔的“<strong>黑面包</strong>”，并闻到刺激性气味；纸张、棉花、木屑炭化</td>
+</tr>
+<tr>
+<td>强氧化性</td>
+<td>＋6 价硫得电子被还原为 SO₂，<strong>一般不放出 H₂</strong></td>
+<td>与 Cu、C 等反应需加热；常温下使 Fe、Al <strong>钝化</strong>；能氧化 H₂S、HI 等还原性物质</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>蔗糖脱水实验的现象与解释</strong>：蔗糖先变黑（脱水性，生成碳），随后体积膨胀成疏松的“黑面包”，并有刺激性气味气体产生——因为生成的碳又被浓硫酸氧化：<code>C + 2H₂SO₄(浓) —△→ CO₂↑ + 2SO₂↑ + 2H₂O</code>。所以该实验<strong>同时体现脱水性和强氧化性</strong>。</p>
+<h3 id="sec-4-4-强氧化性的一张总表">4. 强氧化性：一张表看清“表现什么性质”</h3>
+<div class="table-wrap"><table style="table-layout:fixed"><colgroup><col style="width:14%"><col style="width:58%"><col style="width:28%"></colgroup>
+<thead>
+<tr>
+<th>反应物</th>
+<th>化学方程式</th>
+<th>浓硫酸表现的性质</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cu（加热）</td>
+<td>Cu + 2H₂SO₄(浓) —△→ CuSO₄ + SO₂↑ + 2H₂O</td>
+<td><strong>强氧化性 ＋ 酸性</strong></td>
+</tr>
+<tr>
+<td>C（加热）</td>
+<td>C + 2H₂SO₄(浓) —△→ CO₂↑ + 2SO₂↑ + 2H₂O</td>
+<td>只表现<strong>强氧化性</strong></td>
+</tr>
+<tr>
+<td>S（加热）</td>
+<td>S + 2H₂SO₄(浓) —△→ 3SO₂↑ + 2H₂O</td>
+<td>只表现<strong>强氧化性</strong></td>
+</tr>
+<tr>
+<td>H₂S</td>
+<td>H₂S + H₂SO₄(浓) → S↓ + SO₂↑ + 2H₂O</td>
+<td>只表现<strong>强氧化性</strong></td>
+</tr>
+<tr>
+<td>FeO（加热）</td>
+<td>2FeO + 4H₂SO₄(浓) —△→ Fe₂(SO₄)₃ + SO₂↑ + 4H₂O</td>
+<td><strong>强氧化性 ＋ 酸性</strong>（Fe²⁺ 被氧化为 Fe³⁺）</td>
+</tr>
+<tr>
+<td>Na₂S</td>
+<td>Na₂S + 2H₂SO₄(浓) → Na₂SO₄ + S↓ + SO₂↑ + 2H₂O</td>
+<td><strong>强氧化性 ＋ 酸性</strong>（生成 Na₂SO₄）</td>
+</tr>
+<tr>
+<td>CuO</td>
+<td>CuO + H₂SO₄ → CuSO₄ + H₂O</td>
+<td>只表现<strong>酸性</strong></td>
+</tr>
+<tr>
+<td>NH₃</td>
+<td>2NH₃ + H₂SO₄ → (NH₄)₂SO₄</td>
+<td>只表现<strong>酸性</strong></td>
+</tr>
+<tr>
+<td>CuSO₄·5H₂O</td>
+<td>蓝色晶体变白色粉末（吸收结晶水）</td>
+<td>只表现<strong>吸水性</strong></td>
+</tr>
+<tr>
+<td>蔗糖、纸、棉</td>
+<td>变黑、炭化</td>
+<td>表现<strong>脱水性</strong>（碳继续被氧化时兼有强氧化性）</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Cu 与浓硫酸反应的三个必答点</strong>（第 8 页问题）：<br />
+① 表现的性质：<strong>既表现强氧化性，又表现酸性</strong>（生成 SO₂ 是氧化性，生成 CuSO₄ 是酸性）。<br />
+② 氧化剂与还原剂的物质的量之比：<strong>1∶1</strong>（2 mol H₂SO₄ 中只有 1 mol 被还原）。<br />
+③ 反应规律：<code>浓 H₂SO₄ + 金属 → 高价金属硫酸盐 + SO₂↑ + H₂O</code>（不生成 H₂）。<br />
+现象：铜片逐渐溶解，溶液变蓝；有刺激性气味气体产生；气体通入品红溶液使其褪色，加热后又恢复红色。</p>
+<h3 id="sec-4-5-钝化">5. 钝化：常温下铁、铝“不反应”的真相</h3>
+<ul>
+<li>常温下，浓硫酸使铁、铝表面生成一层<strong>致密的氧化膜</strong>，阻止内部金属继续反应，这种现象叫<strong>钝化</strong>。</li>
+<li>钝化是<strong>化学变化</strong>，不是“不反应”；<strong>加热</strong>时氧化膜被破坏，铁、铝仍能与浓硫酸反应。</li>
+<li>因此<strong>冷的浓硫酸可以用铁制、铝制容器盛装</strong>；但储存浓硫酸的铁罐口常出现严重腐蚀——罐口吸收空气中的水分使硫酸变稀，稀硫酸与铁发生置换反应（体现<strong>吸水性与酸性</strong>）。</li>
+</ul>
+<h3 id="sec-4-6-浓稀硫酸的对比">6. 浓、稀硫酸的氧化性对比</h3>
+<div class="table-wrap"><table style="table-layout:fixed"><colgroup><col style="width:18%"><col style="width:38%"><col style="width:44%"></colgroup>
+<thead>
+<tr>
+<th>比较项</th>
+<th>稀硫酸</th>
+<th>浓硫酸</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>起氧化作用的微粒</td>
+<td>H⁺</td>
+<td>＋6 价硫（H₂SO₄ 分子）</td>
+</tr>
+<tr>
+<td>还原产物</td>
+<td>H₂</td>
+<td>SO₂</td>
+</tr>
+<tr>
+<td>与 Cu</td>
+<td>不反应</td>
+<td>加热反应，生成 CuSO₄、SO₂、H₂O</td>
+</tr>
+<tr>
+<td>与 Fe、Al</td>
+<td>常温置换放出 H₂</td>
+<td>常温钝化，加热才反应</td>
+</tr>
+<tr>
+<td>氧化性强弱</td>
+<td>弱（只能氧化活泼金属）</td>
+<td>强（能氧化 Cu、C、S 等）</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote class="warning">
+<p><strong>【易错】“浓硫酸过量”不等于“能完全反应”。</strong>Cu 与浓硫酸反应过程中硫酸不断被消耗、生成水，浓度逐渐变小；<strong>变稀后稀硫酸与 Cu 不再反应</strong>，反应自行停止。所以：<br />
+① 含 0.04 mol H₂SO₄ 的浓硫酸与足量铜反应，收集到的 SO₂ <strong>小于</strong> 448 mL（标准状况，理论值 0.02 mol×22.4 L·mol⁻¹）；<br />
+② 5 mL 18 mol·L⁻¹（0.09 mol）浓硫酸与足量铜充分反应，被还原的硫酸<strong>小于</strong> 0.045 mol；<br />
+③ 0.2 mol 浓硫酸<strong>不能</strong>把 6.4 g（0.1 mol）铜完全溶解，因为反应到一定程度硫酸已变稀。</p>
+</blockquote>
+<h2 id="sec-五-硫酸盐与硫酸根检验">五、硫酸盐与 SO₄²⁻ 的检验（第 9 页）</h2>
+<h3 id="sec-5-1-常见硫酸盐">1. 常见硫酸盐及其用途</h3>
+<div class="table-wrap"><table style="table-layout:fixed"><colgroup><col style="width:14%"><col style="width:26%"><col style="width:60%"></colgroup>
+<thead>
+<tr>
+<th>名称</th>
+<th>化学式</th>
+<th>主要用途与要点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>重晶石</td>
+<td>BaSO₄</td>
+<td>白色颜料；医疗上作胃肠造影的“<strong>钡餐</strong>”。原因是 BaSO₄ <strong>既不溶于水也不溶于酸</strong>，Ba²⁺ 不被人体吸收，故无毒（Ba²⁺ 本身有毒，可溶性钡盐有毒）</td>
+</tr>
+<tr>
+<td>石膏</td>
+<td>CaSO₄·2H₂O</td>
+<td>医学、工业、建筑材料；加热到 150 ℃ 失去<strong>部分</strong>结晶水变为熟石膏：<code>2CaSO₄·2H₂O —150℃→ 2CaSO₄·H₂O + 3H₂O</code>，熟石膏加水又凝固，用于石膏绷带、模型</td>
+</tr>
+<tr>
+<td>胆矾（蓝矾）</td>
+<td>CuSO₄·5H₂O</td>
+<td>蓝色晶体；媒染剂、杀虫剂、消毒剂、饲料添加剂、镀铜电解液。加热失水得<strong>白色</strong>无水 CuSO₄ 粉末，无水 CuSO₄ 遇水变蓝，可用于<strong>检验水</strong></td>
+</tr>
+<tr>
+<td>明矾</td>
+<td>KAl(SO₄)₂·12H₂O</td>
+<td>净水剂、灭火剂、膨化剂、药物。净水原理：Al³⁺ 水解生成 Al(OH)₃ 胶体，胶体粒子吸附水中悬浮杂质而沉降</td>
+</tr>
+<tr>
+<td>波尔多液</td>
+<td>CuSO₄ 溶液 ＋ Ca(OH)₂ 乳浊液</td>
+<td>杀菌剂（果树、蔬菜防病），由胆矾与生石灰配制</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="sec-5-2-硫酸根离子的检验">2. SO₄²⁻ 的检验：先酸化，后沉淀</h3>
+<p><strong>标准步骤</strong>：① 取少量待检液于试管中；② 滴加<strong>足量稀盐酸</strong>酸化，无沉淀、无气体产生（排除 CO₃²⁻、SO₃²⁻）；③ 再滴加 <strong>BaCl₂ 溶液</strong>，若生成<strong>不溶于稀盐酸的白色沉淀</strong>，则证明溶液中含有 SO₄²⁻。</p>
+<p><code>Ba²⁺ + SO₄²⁻ → BaSO₄↓</code></p>
+<ul>
+<li><strong>为什么先加稀盐酸</strong>：排除 CO₃²⁻、SO₃²⁻ 的干扰（BaCO₃、BaSO₃ 都是白色沉淀，但能溶于盐酸，而 BaSO₄ 不溶于盐酸）。</li>
+<li><strong>为什么不能先加 BaCl₂ 再加盐酸</strong>：若溶液中有 Ag⁺，会生成不溶于酸的白色 AgCl 沉淀，被误判为 BaSO₄。</li>
+<li><strong>为什么不用稀硝酸酸化，也不用“盐酸＋Ba(NO₃)₂”</strong>：酸性条件下的 NO₃⁻ 有强氧化性，会把 SO₃²⁻ 氧化为 SO₄²⁻，<strong>把本来不含 SO₄²⁻ 的样品判成“含有”</strong>（第 9 页提示“硝酸能将亚硫酸盐氧化为硫酸盐”）。</li>
+<li><strong>SO₃²⁻ 与 SO₄²⁻ 共存的检验</strong>：先加足量稀盐酸，若产生有刺激性气味的气体（SO₂，能使品红褪色）说明有 SO₃²⁻；再滴加 BaCl₂ 溶液，若仍有白色沉淀，说明原溶液中也含 SO₄²⁻。</li>
+</ul>
+<h3 id="sec-5-3-亚硫酸钠的变质">3. 亚硫酸钠在空气中变质</h3>
+<ul>
+<li><strong>变质反应</strong>：<code>2Na₂SO₃ + O₂ → 2Na₂SO₄</code>（＋4 价硫被空气中的氧气氧化为＋6 价）。</li>
+<li><strong>检验是否变质</strong>：取样品溶于水，先加<strong>足量稀盐酸</strong>——若还有气泡（刺激性气味）说明未完全变质；再滴加 <strong>BaCl₂ 溶液</strong>，若产生<strong>白色沉淀</strong>，说明样品中已生成 SO₄²⁻，即已（部分或全部）变质。</li>
+<li><strong>【易错】</strong>不能只加 BaCl₂ 就下结论：Na₂SO₃ 与 BaCl₂ 也会生成白色 BaSO₃ 沉淀，必须用盐酸区分（BaSO₃ 溶于盐酸，BaSO₄ 不溶）。</li>
+</ul>
+<h2 id="sec-六-四类方法模型">六、习题里的四类方法模型</h2>
+<h3 id="sec-6-1-性质判断题三步法">1. 性质判断题：三步定位法</h3>
+<p>笔记中大量选择题都在问“表现了什么性质”，可按三步走：<strong>①判断是否氧化还原反应 → ②看硫的化合价怎么变 → ③落到“氧化性/还原性/酸性/吸水性/脱水性”中的一个或几个</strong>。价态降低（＋6→＋4、＋4→0）表现氧化性；价态升高（0→＋4、＋4→＋6）表现还原性；价态不变、生成盐和水则表现酸性。</p>
+<div class="table-wrap"><table style="table-layout:fixed"><colgroup><col style="width:30%"><col style="width:30%"><col style="width:40%"></colgroup>
+<thead>
+<tr>
+<th>看到的现象</th>
+<th>说明的性质</th>
+<th>典型实例</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>品红溶液褪色，加热后恢复红色</td>
+<td>SO₂ 的<strong>漂白性</strong>（可逆）</td>
+<td>SO₂ 通入品红</td>
+</tr>
+<tr>
+<td>酸性 KMnO₄ 或溴水褪色</td>
+<td>SO₂ 的<strong>还原性</strong></td>
+<td>5SO₂ + 2KMnO₄ + 2H₂O → …</td>
+</tr>
+<tr>
+<td>紫色石蕊只变红、不褪色</td>
+<td><strong>酸性</strong>（不是漂白性）</td>
+<td>SO₂ 水溶液</td>
+</tr>
+<tr>
+<td>紫色石蕊先变红后褪色</td>
+<td>Cl₂（HClO）的<strong>漂白性</strong></td>
+<td>氯水滴在石蕊试纸上</td>
+</tr>
+<tr>
+<td>含酚酞的 NaOH 溶液红色消失</td>
+<td>SO₂ 溶于水显酸性，<strong>中和 OH⁻</strong></td>
+<td>不是漂白，也不是还原</td>
+</tr>
+<tr>
+<td>蔗糖变黑、膨胀成“黑面包”</td>
+<td>浓硫酸的<strong>脱水性</strong>（碳继续被氧化时兼强氧化性）</td>
+<td>C + 2H₂SO₄(浓) —△→ …</td>
+</tr>
+<tr>
+<td>蓝色 CuSO₄·5H₂O 变白色</td>
+<td>浓硫酸的<strong>吸水性</strong></td>
+<td>吸收结晶水</td>
+</tr>
+<tr>
+<td>铁、铝常温下“不反应”</td>
+<td>浓硫酸的<strong>强氧化性</strong>（钝化）</td>
+<td>致密氧化膜</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="sec-6-2-鉴别与除杂">2. 鉴别与除杂</h3>
+<div class="table-wrap"><table style="table-layout:fixed"><colgroup><col style="width:20%"><col style="width:20%"><col style="width:36%"><col style="width:24%"></colgroup>
+<thead>
+<tr>
+<th>任务</th>
+<th>可选试剂</th>
+<th>现象 / 依据</th>
+<th>不能用什么，为什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>鉴别 SO₂ 与 CO₂</td>
+<td>品红溶液、酸性 KMnO₄、溴水（或闻气味）</td>
+<td>SO₂ 使它们褪色（有刺激性气味），CO₂ 不能</td>
+<td>不能用澄清石灰水（两者都变浑浊又都澄清）、不能用石蕊</td>
+</tr>
+<tr>
+<td>鉴别 Na₂S、Na₂SO₃、Na₂SO₄、BaCl₂ 四种溶液</td>
+<td><strong>稀硫酸</strong></td>
+<td>Na₂S：产生臭鸡蛋气味气体（H₂S）；Na₂SO₃：产生刺激性气味气体（SO₂）；Na₂SO₄：无明显现象；BaCl₂：产生白色沉淀（BaSO₄）</td>
+<td>盐酸、Na₂CO₃、Na₂SO₄ 溶液都不能一次区分四者</td>
+</tr>
+<tr>
+<td>除去 CO₂ 中的 SO₂</td>
+<td>酸性 KMnO₄ 溶液、溴水</td>
+<td>把 SO₂ 氧化为 SO₄²⁻ 而吸收，不产生新气体</td>
+<td>不能用石灰水（连 CO₂ 一起吸收）；不宜用稀硝酸（会生成 NO 混入）</td>
+</tr>
+<tr>
+<td>除去 SO₂ 中的 HCl</td>
+<td>饱和 NaHSO₃ 溶液</td>
+<td>HCl 与 NaHSO₃ 反应放出 SO₂，不引入新杂质</td>
+<td>不能用 NaOH（把 SO₂ 也吸收）、不能用水（SO₂ 易溶）</td>
+</tr>
+<tr>
+<td>洗涤试管内壁附着的硫黄</td>
+<td>CS₂（溶解）或热 NaOH 溶液（歧化）</td>
+<td>3S + 6NaOH —△→ 2Na₂S + Na₂SO₃ + 3H₂O</td>
+<td>不能用水（硫不溶于水）</td>
+</tr>
+<tr>
+<td>处理洒落的汞</td>
+<td>硫粉覆盖</td>
+<td>Hg + S → HgS（常温）</td>
+<td>—</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="sec-6-3-实验装置的顺序">3. 实验装置的顺序</h3>
+<div class="table-wrap"><table style="table-layout:fixed"><colgroup><col style="width:24%"><col style="width:38%"><col style="width:38%"></colgroup>
+<thead>
+<tr>
+<th>实验目的</th>
+<th>连接顺序</th>
+<th>为什么这样排</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>检验混合气体中既有 SO₂ 又有 CO₂</td>
+<td>品红 → 足量酸性 KMnO₄ → 品红 → 澄清石灰水</td>
+<td>先证明 SO₂ 存在 → 再除尽 SO₂ → 用第二个品红确认已除尽 → 最后石灰水变浑浊才证明有 CO₂</td>
+</tr>
+<tr>
+<td>检验浓硫酸与木炭反应的产物（H₂O、SO₂、CO₂）</td>
+<td>无水 CuSO₄（Ⅰ）→ 品红 → 酸性 KMnO₄ → 品红 → 澄清石灰水</td>
+<td>必须<strong>先检验水</strong>，否则气体经过水溶液会带出水蒸气，无法说明原产物中有水</td>
+</tr>
+<tr>
+<td>探究 SO₂ 与品红作用的可逆性</td>
+<td>品红溶液 → 通 SO₂ 至褪色 → 加热</td>
+<td>加热后恢复红色，说明生成的无色物质不稳定</td>
+</tr>
+<tr>
+<td>SO₂ 的制备与性质检验</td>
+<td>Na₂SO₃ 固体 ＋ 较浓 H₂SO₄（分液漏斗）→ 品红 → 酸性 KMnO₄ → 尾气处理</td>
+<td>品红褪色说明漂白性，KMnO₄ 褪色说明还原性，NaOH 吸收多余 SO₂ 防污染</td>
+</tr>
+<tr>
+<td>Cu 与浓硫酸反应</td>
+<td>加热试管 → 品红溶液（验 SO₂）→ 浸碱棉花（尾气）</td>
+<td>SO₂ 有毒，必须处理尾气；反应后把试管中溶液倒入水中，溶液显蓝色可证明生成 Cu²⁺</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>尾气处理</strong>：<code>SO₂ + 2NaOH → Na₂SO₃ + H₂O</code>（也可用 <code>SO₂ + Ca(OH)₂ → CaSO₃↓ + H₂O</code>）。<strong>SO₂ 的收集</strong>用向上排空气法（密度大于空气）。</p>
+<h3 id="sec-6-4-定量计算模型">4. 定量计算模型</h3>
+<ul>
+<li><strong>基础公式</strong>：<code>n = m/M</code>；<code>c = n/V(溶液)</code>；标准状况下 <code>V = n × 22.4 L·mol⁻¹</code>。</li>
+<li><strong>核心计量关系</strong>（Cu 与浓硫酸）：<code>Cu + 2H₂SO₄(浓) —△→ CuSO₄ + SO₂↑ + 2H₂O</code><br />
+n(Cu) ∶ n(H₂SO₄ 总量) ＝ 1∶2；n(Cu) ∶ n(<strong>被还原</strong>的 H₂SO₄) ＝ 1∶1；n(SO₂) ＝ n(Cu)。</li>
+<li><strong>例题数据链</strong>：3.2 g Cu ＝ 0.05 mol → 被还原的硫酸 0.05 mol，起酸作用的硫酸 0.05 mol，SO₂ 0.05 mol（标准状况 1.12 L）。</li>
+<li><strong>另一类陷阱</strong>：5 mL×18 mol·L⁻¹ ＝ 0.09 mol 浓硫酸，理论最多 0.045 mol 被还原、消耗 0.045 mol Cu（2.88 g），<strong>实际都更少</strong>——因为硫酸变稀后反应停止。</li>
+</ul>
+<div class="table-wrap"><table style="table-layout:fixed"><colgroup><col style="width:16%"><col style="width:36%"><col style="width:48%"></colgroup>
+<thead>
+<tr>
+<th>已知</th>
+<th>可求</th>
+<th>算法</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>m(Cu)</td>
+<td>n(Cu)、n(被还原 H₂SO₄)、V(SO₂)</td>
+<td>n(Cu)=m/64；被还原的 H₂SO₄ 与 Cu 等物质的量；V=n×22.4 L·mol⁻¹</td>
+</tr>
+<tr>
+<td>c、V(浓硫酸)</td>
+<td>n(H₂SO₄ 总量) → 理论最大 n(SO₂)</td>
+<td>n=c×V；n(SO₂) 最多为总量的一半，实际更小</td>
+</tr>
+<tr>
+<td>n(SO₂)、n(NaOH)</td>
+<td>产物成分</td>
+<td>比值 1∶2 得正盐，1∶1 得酸式盐，介于两者为混合物</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="sec-七-易错点清单">七、易错点清单</h2>
+<blockquote class="warning">
+<p><strong>【易错 ①】硫的存在形态</strong>：自然界中硫<strong>既有游离态也有化合态</strong>，“全部以化合态存在”错误。<br />
+<strong>【易错 ②】硫与变价金属</strong>：S 的氧化性弱，只能把 Fe 氧化为＋2（FeS）、Cu 氧化为＋1（Cu₂S），不能生成 FeCl₃ 式的＋3 价；只有 Cl₂ 才能把 Fe 氧化到＋3。<br />
+<strong>【易错 ③】两种“褪色”</strong>：使品红褪色是<strong>漂白性</strong>；使酸性 KMnO₄、溴水褪色是<strong>还原性</strong>；使含酚酞的 NaOH 褪色是<strong>酸性</strong>。三者常被混为一谈。<br />
+<strong>【易错 ④】SO₂ 与石蕊</strong>：SO₂ 只能使紫色石蕊<strong>变红</strong>，不能使其褪色——SO₂ 不漂白酸碱指示剂。<br />
+<strong>【易错 ⑤】SO₂ 与 Cl₂ 混合</strong>：等物质的量混合后发生 <code>SO₂ + Cl₂ + 2H₂O → H₂SO₄ + 2HCl</code>，两者都失去漂白作用，品红<strong>不褪色</strong>；“混合后漂白性增强”是错误认识。</p>
+</blockquote>
+<blockquote class="warning">
+<p><strong>【易错 ⑥】浓硫酸的吸水性与脱水性</strong>：吸水是吸收<strong>现成的水</strong>（含结晶水），脱水是按 H∶O＝2∶1 <strong>从有机物中夺取</strong>氢氧元素。蓝色 CuSO₄·5H₂O 变白是吸水性，不是脱水性。<br />
+<strong>【易错 ⑦】浓硫酸与 Cu 反应中“一半被还原”</strong>：2 mol H₂SO₄ 中只有 1 mol 被还原为 SO₂，另 1 mol 起酸的作用生成 CuSO₄；氧化剂∶还原剂＝1∶1。<br />
+<strong>【易错 ⑧】浓硫酸“过量”不能保证反应完全</strong>：反应中硫酸变稀，稀硫酸与 Cu 不反应，SO₂ 的产量、溶解铜的质量都<strong>小于</strong>理论值。<br />
+<strong>【易错 ⑨】SO₄²⁻ 检验的顺序</strong>：必须“先加足量稀盐酸，无沉淀后再加 BaCl₂”；先加 BaCl₂ 会被 AgCl 干扰，用硝酸酸化会把 SO₃²⁻ 氧化成 SO₄²⁻ 而误判。<br />
+<strong>【易错 ⑩】BaSO₃ 与 BaSO₄</strong>：两者都是白色沉淀，但 BaSO₃ <strong>溶于盐酸</strong>，BaSO₄ 不溶；判断 Na₂SO₃ 是否变质必须用盐酸区分。<br />
+<strong>【易错 ⑪】SO₂ 与 SO₃ 通入 BaCl₂</strong>：只有 SO₃（先生成 H₂SO₄）能产生 BaSO₄ 沉淀；SO₂ 不能，因为 H₂SO₃ 酸性弱于盐酸。</p>
+</blockquote>
+<h2 id="sec-八-习题答案速查">八、习题答案速查</h2>
+<p>下表按原笔记顺序给出全部 31 道例题的答案与考点，便于对照订正；有争议或可多解的地方已注明。</p>
+<h4 id="sec-8-1-第一组">1. 第一组（第 1、5、6 页）</h4>
+<div class="table-wrap"><table style="table-layout:fixed"><colgroup><col style="width:8%"><col style="width:6%"><col style="width:18%"><col style="width:68%"></colgroup>
+<thead>
+<tr>
+<th>题号</th>
+<th>页</th>
+<th>答案</th>
+<th>关键点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>例 1</td>
+<td>1</td>
+<td>D</td>
+<td>硫易溶于 CS₂；用热 NaOH 溶液也可（歧化），单选题按教材取 CS₂</td>
+</tr>
+<tr>
+<td>例 2</td>
+<td>1</td>
+<td>A</td>
+<td>自然界中硫有游离态（硫黄），A 错；B、C、D 均正确</td>
+</tr>
+<tr>
+<td>例 3</td>
+<td>1</td>
+<td>硫粉</td>
+<td>Hg + S → HgS，常温即可，把汞转化为难挥发的 HgS</td>
+</tr>
+<tr>
+<td>例 4</td>
+<td>5</td>
+<td>A</td>
+<td>活性炭靠吸附（物理变化）；Cl₂、漂白粉、SO₂ 均为化学变化</td>
+</tr>
+<tr>
+<td>例 5</td>
+<td>5</td>
+<td>B</td>
+<td>A 中 KMnO₄ 褪色说明还原性；C 中 SO₂ 与 NaOH 反应只是无明显现象；D 中石蕊只变红，不能得出“没有漂白性”</td>
+</tr>
+<tr>
+<td>例 6</td>
+<td>5</td>
+<td>C</td>
+<td>SO₂ 溶于水生成 H₂SO₃，中和 OH⁻ 使酚酞褪色，不是漂白</td>
+</tr>
+<tr>
+<td>例 7</td>
+<td>5</td>
+<td>C</td>
+<td>A 混淆氧化型与化合型漂白；B 是还原性；D 中 SO₂ 与 Cl₂ 恰好反应，不褪色</td>
+</tr>
+<tr>
+<td>例 8</td>
+<td>5</td>
+<td>C（③④）</td>
+<td>KMnO₄ 溶液、溴水把 SO₂ 氧化而除去；石灰水也吸收 CO₂，①⑤⑥不可</td>
+</tr>
+<tr>
+<td>例 9</td>
+<td>5</td>
+<td>B</td>
+<td>SO₂ 本身不电离，是<strong>非电解质</strong>（H₂SO₃ 才是电解质）</td>
+</tr>
+<tr>
+<td>例 10</td>
+<td>5</td>
+<td>C（D 亦可）</td>
+<td>KMnO₄、品红都能鉴别；A 是物理方法、B 不能鉴别</td>
+</tr>
+<tr>
+<td>例 11</td>
+<td>5</td>
+<td>C</td>
+<td>使品红褪色体现漂白性，不是还原性</td>
+</tr>
+<tr>
+<td>例 12</td>
+<td>5</td>
+<td>D</td>
+<td>SO₃ + H₂O → H₂SO₄，再生成 BaSO₄ 沉淀；SO₂ 不与 BaCl₂ 反应</td>
+</tr>
+<tr>
+<td>例 13</td>
+<td>6</td>
+<td>A</td>
+<td>稀硫酸：Na₂S 放 H₂S（臭鸡蛋味）、Na₂SO₃ 放 SO₂（刺激性）、Na₂SO₄ 无现象、BaCl₂ 生成白色沉淀</td>
+</tr>
+<tr>
+<td>例 14</td>
+<td>6</td>
+<td>B 除 SO₂；C 检验 SO₂ 是否除尽</td>
+<td>现象：C 中品红不褪色、D 中石灰水变浑浊，才能证明有 CO₂；B 也可换溴水等强氧化性溶液</td>
+</tr>
+<tr>
+<td>例 15</td>
+<td>6</td>
+<td>D</td>
+<td>A 石蕊只变红不褪色；B 中 KMnO₄ 褪色是还原性；C 中 SO₂ 不能氧化 I⁻</td>
+</tr>
+<tr>
+<td>例 16</td>
+<td>6</td>
+<td>见下</td>
+<td>(1) 制 SO₂：Na₂SO₃ + H₂SO₄ → Na₂SO₄ + SO₂↑ + H₂O；(2) B 品红褪色→漂白性，C 酸性 KMnO₄ 褪色→还原性；(3) 加热褪色后的品红溶液，恢复红色；(4) NaOH 溶液吸收尾气</td>
+</tr>
+</tbody>
+</table></div>
+<h4 id="sec-8-2-第二组">2. 第二组（第 10—12 页）</h4>
+<div class="table-wrap"><table style="table-layout:fixed"><colgroup><col style="width:8%"><col style="width:6%"><col style="width:24%"><col style="width:62%"></colgroup>
+<thead>
+<tr>
+<th>题号</th>
+<th>页</th>
+<th>答案</th>
+<th>关键点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>例 1</td>
+<td>10</td>
+<td>B</td>
+<td>a 为稀硫酸：水分挥发，质量减小；b 为浓硫酸：吸收空气中的水，质量增大</td>
+</tr>
+<tr>
+<td>例 2</td>
+<td>10</td>
+<td>只强氧化性：C；只酸性：D</td>
+<td>红热木炭被氧化为 CO₂；CuO 只发生复分解；A 吸水性、B 脱水性</td>
+</tr>
+<tr>
+<td>例 3</td>
+<td>10</td>
+<td>A（③④）</td>
+<td>Cu 生成 CuSO₄＋SO₂；FeO 中 Fe²⁺ 被氧化为 Fe³⁺ 且生成 Fe₂(SO₄)₃；其余只表现一种性质</td>
+</tr>
+<tr>
+<td>例 4</td>
+<td>10</td>
+<td>B</td>
+<td>Na₂S + 2H₂SO₄(浓) → Na₂SO₄ + S↓ + SO₂↑ + 2H₂O，既有盐又有氧化还原产物</td>
+</tr>
+<tr>
+<td>例 5</td>
+<td>10</td>
+<td>B</td>
+<td>熟石膏是 2CaSO₄·H₂O；CaSO₄·2H₂O 是石膏</td>
+</tr>
+<tr>
+<td>例 6</td>
+<td>10</td>
+<td>B</td>
+<td>先足量盐酸无沉淀、再加 BaCl₂ 生成白色沉淀；A 受 AgCl 干扰，C、D 中 NO₃⁻ 在酸性下会氧化 SO₃²⁻</td>
+</tr>
+<tr>
+<td>例 7</td>
+<td>10</td>
+<td>A</td>
+<td>罐口吸水使浓硫酸变稀，稀硫酸与铁反应 → 吸水性＋酸性</td>
+</tr>
+<tr>
+<td>例 8</td>
+<td>11</td>
+<td>D</td>
+<td>稀盐酸→变红；98% 硫酸→脱水炭化变黑；新制氯水→先变红后褪色（白色）</td>
+</tr>
+<tr>
+<td>例 9</td>
+<td>11</td>
+<td>C、D</td>
+<td>Ba²⁺ 有毒（BaSO₄ 不溶才可作钡餐）；含铝盐不得过量添加；FeSO₄ 可制补血剂；波尔多液由 CuSO₄ 与石灰乳配制</td>
+</tr>
+<tr>
+<td>例 10</td>
+<td>11</td>
+<td>D</td>
+<td>按 Ⅰ→Ⅱ→Ⅲ→Ⅳ 仍能检验 CO₂（Ⅱ已除尽 SO₂），只是不能检验 H₂O，故 D 的说法错误</td>
+</tr>
+<tr>
+<td>例 11</td>
+<td>11</td>
+<td>D</td>
+<td>0.04 mol 硫酸不能完全反应，SO₂ 体积小于 448 mL；其余三项均正确</td>
+</tr>
+<tr>
+<td>例 12</td>
+<td>11</td>
+<td>D</td>
+<td>硫酸变稀后反应停止，被还原的硫酸小于 0.045 mol，消耗铜小于 2.88 g</td>
+</tr>
+<tr>
+<td>例 13</td>
+<td>12</td>
+<td>见右</td>
+<td>(1) 强氧化性和酸性；(2) 酸性；(3) 吸水性；(4) 吸水性；(5) 脱水性和强氧化性</td>
+</tr>
+<tr>
+<td>例 14</td>
+<td>12</td>
+<td>见右</td>
+<td>(1) 乙中品红溶液褪色（加热后恢复红色）；(2) Cu + 2H₂SO₄(浓) —△→ CuSO₄ + SO₂↑ + 2H₂O，强氧化性和酸性；(3) SO₂ + 2NaOH → Na₂SO₃ + H₂O；(4) 被还原的硫酸 0.05 mol，起酸作用的硫酸 0.05 mol；(5) 不能，硫酸变稀后与 Cu 不再反应</td>
+</tr>
+<tr>
+<td>例 15</td>
+<td>12</td>
+<td>见右</td>
+<td>(1) A 中白色粉末变蓝，证明产物中有 H₂O；(2) B 中品红溶液褪色，证明有 SO₂；(3) C 中酸性 KMnO₄ 除去 SO₂、D 中澄清石灰水检验 CO₂（变浑浊）</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="sec-九-复盘清单">九、复盘清单</h2>
+<p>把下面每一条都能独立说清、写对，3.1 的知识点就过关了：</p>
+<ul>
+<li class="task-item">说出硫的四种常见价态，并各举两种代表物质。</li>
+<li class="task-item">默写硫与 Fe、Cu、Hg、H₂、O₂、热 NaOH 的反应，标出硫的化合价变化与表现的性质。</li>
+<li class="task-item">写出黑火药的方程式，指出氧化剂、还原剂。</li>
+<li class="task-item">用与 Fe、Cu 反应的事实比较 Cl₂ 与 S 的氧化性强弱，并说明判断依据。</li>
+<li class="task-item">说出 SO₂ 的色、味、毒性、密度、溶解性，写出实验室制法和工业制法。</li>
+<li class="task-item">写出 SO₂ 与 H₂O、Ba(OH)₂、Ca(OH)₂、NaOH（少量/足量）的反应，说明 n 比与产物的关系。</li>
+<li class="task-item">写全 SO₂ 表现还原性的五个方程式（O₂、溴水、氯水、KMnO₄、H₂O₂），会判断氧化剂与还原剂。</li>
+<li class="task-item">写出 SO₂ 与 H₂S 的反应，指出氧化产物、还原产物和现象。</li>
+<li class="task-item">讲清 SO₂ 漂白的原理、可逆性与选择性，并与 HClO、活性炭对比。</li>
+<li class="task-item">说出四种鉴别 SO₂ 与 CO₂ 的方法，并解释为什么不能用石灰水。</li>
+<li class="task-item">写全稀硫酸的五条通性方程式；写对电离方程式。</li>
+<li class="task-item">区分浓硫酸的吸水性、脱水性、强氧化性，各举两个实例。</li>
+<li class="task-item">写出 Cu、C 与浓硫酸的反应，判断“被还原的硫酸”与“起酸作用的硫酸”各多少。</li>
+<li class="task-item">解释钝化的本质，说明为什么铁罐可以盛冷浓硫酸却会在罐口被腐蚀。</li>
+<li class="task-item">说出重晶石、石膏、熟石膏、胆矾、明矾、波尔多液的成分与用途。</li>
+<li class="task-item">规范描述 SO₄²⁻ 的检验步骤，说明先加盐酸的原因和两种错误方案。</li>
+<li class="task-item">设计“检验 SO₂ 中是否含 CO₂”“检验浓硫酸与碳反应产物”的装置顺序，并说明理由。</li>
+<li class="task-item">完成 Cu 与浓硫酸的定量计算，并说明为什么实际产量小于理论值。</li>
+</ul>
+<h2 id="sec-十-整理说明">十、整理说明</h2>
+<ul>
+<li><strong>内容来源</strong>：temp 目录下 12 张照片（《3.1 硫及其重要化合物 笔记》第 1—12 页）。原笔记是“填空＋例题”的课堂学案，本文档按教材顺序把空缺补全，并把散落在例题中的知识点归入对应小节。</li>
+<li><strong>教材依据</strong>：沪科技版（上海科学技术出版社）《普通高中教科书·化学·必修第一册》第 3 章 3.1 节“硫及其重要化合物”。</li>
+<li><strong>答案说明</strong>：第八节的答案是按教材与上海高考常见评分口径给出的参考；例 1（洗涤硫黄）、例 10（鉴别 SO₂ 与 CO₂）在原题中存在“多个方法都成立”的情况，已在表中注明，考试时以题目单选/多选要求为准。</li>
+<li><strong>页面样式</strong>：沿用《上海高一上化学知识框架（沪科技版必修第一册）.html》的版式——左侧目录、信息框、分节表格、易错框、复盘清单，支持 A4 打印（浏览器打印时自动隐藏目录与回到顶部按钮）。</li>
+</ul>
+
+        </article>
+        <footer class="doc-footer">
+          <span>资料来源：temp 目录 12 张《3.1 硫及其重要化合物 笔记》照片</span>
+          <span>离线单文件 HTML · 目录与样式已内嵌 · 支持 A4 打印</span>
+        </footer>
+      </div>
+    </main>
+  </div>
+  <a class="to-top" href="#top" aria-label="返回顶部" title="返回顶部">↑</a>
+</body>
+</html>
