@@ -1,0 +1,1673 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="沪教版必修第二册（第五—八章）知识点梳理：曲线运动、万有引力与航天、机械能守恒定律、近代物理初步，含公式速查、模型模板、易错点与复盘清单。">
+  <meta name="source-markdown" content="上海高一物理下学期知识点整理.txt">
+  <title>上海高一物理下学期知识点梳理｜沪教版必修第二册</title>
+  <style>
+
+:root {
+  --ink: #243744;
+  --ink-soft: #4c6270;
+  --heading: #123b4b;
+  --teal: #0c6d75;
+  --teal-bright: #2197a0;
+  --teal-pale: #eaf6f6;
+  --amber: #d98217;
+  --amber-pale: #fff7eb;
+  --line: #d8e4e9;
+  --paper: #ffffff;
+  --bg: #edf3f6;
+  --code-bg: #102a38;
+  --code-ink: #e9f5f7;
+  --shadow: 0 24px 70px rgba(21, 57, 76, 0.12);
+  --radius: 22px;
+}
+
+* { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 20px;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at 8% 4%, rgba(44, 151, 160, 0.17), transparent 30rem),
+    radial-gradient(circle at 96% 10%, rgba(235, 159, 65, 0.12), transparent 28rem),
+    var(--bg);
+  background-attachment: fixed;
+  font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC",
+    "Source Han Sans SC", "Segoe UI", system-ui, -apple-system, sans-serif;
+  font-size: 16px;
+  line-height: 1.86;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+a {
+  color: #0a6874;
+  text-decoration: none;
+  transition: color 0.15s ease, background-color 0.15s ease;
+}
+a:hover { color: #074b55; text-decoration: underline; }
+a:focus-visible, summary:focus-visible {
+  outline: 3px solid rgba(31, 143, 154, 0.42);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+.skip-link {
+  position: fixed;
+  top: -80px;
+  left: 18px;
+  z-index: 100;
+  padding: 10px 16px;
+  color: #fff;
+  background: #0d5964;
+  border-radius: 0 0 10px 10px;
+}
+.skip-link:focus { top: 0; }
+
+.layout {
+  display: grid;
+  grid-template-columns: 292px minmax(0, 1fr);
+  gap: 28px;
+  width: min(1540px, 100%);
+  margin: 0 auto;
+  padding: 26px;
+}
+
+/* ---------- Sidebar / contents ---------- */
+.sidebar {
+  position: sticky;
+  top: 26px;
+  align-self: start;
+  max-height: calc(100vh - 52px);
+  overflow: auto;
+  padding: 24px 18px 22px;
+  color: #e8f5f7;
+  background:
+    radial-gradient(circle at 100% 0%, rgba(66, 201, 196, 0.18), transparent 16rem),
+    linear-gradient(155deg, #123b50 0%, #0c4a54 58%, #0d5960 100%);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: var(--radius);
+  box-shadow: 0 20px 50px rgba(14, 53, 70, 0.23);
+  scrollbar-width: thin;
+  scrollbar-color: rgba(210, 240, 242, 0.33) transparent;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #fff;
+  text-decoration: none;
+}
+.brand:hover { color: #fff; text-decoration: none; }
+.brand-mark {
+  display: grid;
+  place-items: center;
+  flex: 0 0 48px;
+  width: 48px;
+  height: 48px;
+  color: #0c4650;
+  background: linear-gradient(145deg, #f7dfb1, #efb85f);
+  border-radius: 15px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.66);
+  font-size: 1.45rem;
+  font-weight: 800;
+  line-height: 1;
+}
+.brand-copy { display: flex; flex-direction: column; line-height: 1.45; }
+.brand-copy strong { color: #fff; font-size: 1.06rem; letter-spacing: 0.04em; }
+.brand-copy small { color: #a9d5d9; font-size: 0.77rem; letter-spacing: 0.08em; }
+
+.toc-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 26px 6px 10px;
+  color: #9ad3d6;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+}
+.toc-label::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: rgba(186, 228, 231, 0.2);
+}
+
+.toc ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.toc > ul > li { margin: 3px 0; }
+.toc > ul > li > a {
+  color: #f1fbfc;
+  font-size: 0.91rem;
+  font-weight: 650;
+}
+.toc ul ul {
+  margin: 2px 0 9px 9px;
+  padding-left: 9px;
+  border-left: 1px solid rgba(181, 226, 230, 0.19);
+}
+.toc ul ul li { margin: 0; }
+.toc ul ul a {
+  display: block;
+  padding: 4px 8px;
+  color: #b9dce0;
+  border-radius: 7px;
+  font-size: 0.82rem;
+  line-height: 1.55;
+}
+.toc a {
+  display: block;
+  padding: 5px 8px;
+  color: #d9eef1;
+  border-radius: 7px;
+  text-decoration: none;
+}
+.toc a:hover {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.1);
+  text-decoration: none;
+}
+
+.mobile-toc {
+  display: none;
+  margin: 0 0 14px;
+  color: var(--heading);
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(21, 57, 76, 0.07);
+}
+.mobile-toc summary {
+  padding: 13px 17px;
+  cursor: pointer;
+  font-weight: 700;
+  list-style-position: inside;
+}
+.mobile-toc .toc {
+  max-height: 56vh;
+  overflow: auto;
+  margin: 0;
+  padding: 4px 16px 17px;
+}
+.mobile-toc .toc ul ul a { color: #315868; }
+.mobile-toc .toc > ul > li > a { color: var(--heading); }
+.mobile-toc .toc ul ul { border-left-color: #c8dfe2; }
+
+/* ---------- Main sheet ---------- */
+.sheet {
+  position: relative;
+  min-width: 0;
+  overflow: hidden;
+  padding: 54px clamp(24px, 5vw, 72px) 48px;
+  background: var(--paper);
+  border: 1px solid rgba(208, 224, 231, 0.86);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+.sheet::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 6px;
+  background: linear-gradient(90deg, #0b5965, #2c9da5 46%, #e7aa4f);
+}
+
+article { min-width: 0; }
+
+article > h1 {
+  margin: 0.15em 0 0.68em;
+  color: #0f3445;
+  font-size: clamp(2rem, 4.3vw, 3.05rem);
+  font-weight: 800;
+  letter-spacing: 0.01em;
+  line-height: 1.28;
+}
+article > h1::after {
+  content: "";
+  display: block;
+  width: 78px;
+  height: 5px;
+  margin-top: 22px;
+  background: linear-gradient(90deg, #16818c, #e7a33e);
+  border-radius: 999px;
+}
+
+article h2 {
+  margin: 3.25rem 0 1.2rem;
+  padding-bottom: 0.52rem;
+  color: #0d5260;
+  border-bottom: 2px solid #b7d9de;
+  font-size: clamp(1.52rem, 2.3vw, 1.9rem);
+  font-weight: 750;
+  letter-spacing: 0.015em;
+  line-height: 1.42;
+  scroll-margin-top: 18px;
+}
+article h3 {
+  margin: 2.55rem 0 1rem;
+  padding-left: 0.8rem;
+  color: #124f5e;
+  border-left: 5px solid #24929c;
+  font-size: 1.38rem;
+  font-weight: 750;
+  line-height: 1.48;
+  scroll-margin-top: 18px;
+}
+article h4 {
+  margin: 2.08rem 0 0.72rem;
+  color: #1c5368;
+  font-size: 1.1rem;
+  font-weight: 750;
+  line-height: 1.55;
+  scroll-margin-top: 18px;
+}
+article p { margin: 0.85em 0; }
+article strong { color: #163b4c; font-weight: 750; }
+article hr {
+  margin: 2.3rem 0;
+  border: 0;
+  border-top: 1px solid var(--line);
+}
+
+article ul, article ol {
+  margin: 0.68em 0;
+  padding-left: 1.75em;
+}
+article li { margin: 0.32em 0; padding-left: 0.12em; }
+article li > ul, article li > ol { margin-top: 0.25em; margin-bottom: 0.25em; }
+article ul > li::marker { color: #14808b; }
+article ol > li::marker { color: #0f7380; font-weight: 700; }
+
+/* ---------- Callouts ---------- */
+blockquote {
+  margin: 1.45rem 0;
+  padding: 1.05rem 1.3rem;
+  color: #274d59;
+  background: #eff8f8;
+  border-left: 4px solid #3a9ca7;
+  border-radius: 0 13px 13px 0;
+}
+blockquote > p:first-child { margin-top: 0; }
+blockquote > p:last-child { margin-bottom: 0; }
+
+blockquote.lead {
+  background: linear-gradient(90deg, #edf7f8, #f7fbfc);
+  border-left-color: #208b96;
+  font-weight: 550;
+}
+blockquote.warning {
+  color: #593b17;
+  background: linear-gradient(100deg, #fff7ea, #fffaf3);
+  border-left-color: #dd851f;
+}
+blockquote.warning strong { color: #a5520a; }
+blockquote.aside {
+  color: #425c69;
+  background: #f4f8fa;
+  border-left-color: #769eac;
+  font-size: 0.95rem;
+}
+blockquote.meta {
+  margin: 0 0 1.8rem;
+  padding: 1.4rem 1.55rem;
+  color: #e7f5f7;
+  background:
+    radial-gradient(circle at 100% 0%, rgba(67, 193, 190, 0.24), transparent 17rem),
+    linear-gradient(135deg, #123b50, #0d6069);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-left: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 15px;
+  box-shadow: 0 12px 28px rgba(16, 63, 77, 0.17);
+}
+blockquote.meta strong { color: #ffd99d; }
+
+/* ---------- Code ---------- */
+code {
+  padding: 0.12em 0.4em;
+  color: #125a65;
+  background: #edf6f7;
+  border: 1px solid #d8e9eb;
+  border-radius: 5px;
+  font-family: "Cascadia Mono", Consolas, "SFMono-Regular", Menlo, "Microsoft YaHei", monospace;
+  font-size: 0.93em;
+  overflow-wrap: anywhere;
+}
+pre {
+  margin: 1.15rem 0 1.4rem;
+  padding: 1.15rem 1.35rem;
+  overflow-x: auto;
+  color: var(--code-ink);
+  background:
+    radial-gradient(circle at 100% 0%, rgba(46, 163, 166, 0.14), transparent 18rem),
+    var(--code-bg);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 14px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  font-size: 0.92rem;
+  line-height: 1.68;
+  tab-size: 4;
+}
+pre code {
+  padding: 0;
+  color: inherit;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  font-size: inherit;
+  overflow-wrap: normal;
+}
+
+/* ---------- Tables ---------- */
+.table-wrap {
+  margin: 1.15rem 0 1.55rem;
+  overflow-x: auto;
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  background: #fff;
+  scrollbar-width: thin;
+  scrollbar-color: #aacbd0 #eff5f6;
+}
+table {
+  width: 100%;
+  min-width: 620px;
+  border-collapse: collapse;
+  font-size: 0.94rem;
+  line-height: 1.7;
+}
+thead th {
+  padding: 0.74rem 0.9rem;
+  color: #fff;
+  background: #14515e;
+  border-right: 1px solid rgba(255, 255, 255, 0.14);
+  font-weight: 700;
+  letter-spacing: 0.025em;
+  text-align: left;
+  white-space: nowrap;
+}
+thead th:last-child { border-right: 0; }
+tbody td {
+  padding: 0.7rem 0.9rem;
+  vertical-align: top;
+  border-top: 1px solid #dce8ed;
+  border-right: 1px solid #e9f0f3;
+}
+tbody td:last-child { border-right: 0; }
+tbody tr:nth-child(even) { background: #f8fbfc; }
+tbody tr:hover { background: #eef8f9; }
+tbody td:first-child { color: #17475a; font-weight: 650; }
+td code { white-space: normal; }
+
+/* ---------- Review checklist ---------- */
+li.task-item {
+  position: relative;
+  margin: 0.48em 0;
+  padding-left: 1.85em;
+  list-style: none;
+}
+li.task-item::before {
+  content: "";
+  position: absolute;
+  top: 0.48em;
+  left: 0;
+  width: 1.05em;
+  height: 1.05em;
+  background: #fff;
+  border: 2px solid #29929c;
+  border-radius: 4px;
+  box-shadow: inset 0 0 0 2px #fff;
+}
+
+/* ---------- Footer / floating control ---------- */
+.doc-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px 20px;
+  margin-top: 3.2rem;
+  padding-top: 1.15rem;
+  color: #718692;
+  border-top: 1px solid var(--line);
+  font-size: 0.8rem;
+  line-height: 1.7;
+}
+.to-top {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 20;
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  color: #fff;
+  background: #0d6570;
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  border-radius: 50%;
+  box-shadow: 0 8px 24px rgba(15, 82, 94, 0.26);
+  font-size: 1.24rem;
+  line-height: 1;
+  text-decoration: none;
+}
+.to-top:hover {
+  color: #fff;
+  background: #0a515b;
+  text-decoration: none;
+  transform: translateY(-1px);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1120px) {
+  .layout {
+    display: block;
+    width: min(1080px, 100%);
+    padding: 16px;
+  }
+  .sidebar { display: none; }
+  .mobile-toc { display: block; }
+  .sheet { padding: 42px clamp(20px, 5vw, 52px) 40px; }
+  .to-top { right: 15px; bottom: 15px; width: 42px; height: 42px; }
+}
+
+@media (max-width: 600px) {
+  body { font-size: 15px; line-height: 1.82; }
+  .layout { padding: 10px; }
+  .sheet { padding: 34px 18px 32px; border-radius: 17px; }
+  article > h1 { font-size: 1.86rem; }
+  article h2 { font-size: 1.42rem; margin-top: 2.65rem; }
+  article h3 { font-size: 1.2rem; }
+  article h4 { font-size: 1.04rem; }
+  blockquote { padding: 0.92rem 1rem; }
+  blockquote.meta { padding: 1.1rem 1.1rem; }
+  pre { padding: 1rem; font-size: 0.84rem; }
+  table { font-size: 0.9rem; }
+  .mobile-toc { border-radius: 12px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  a, .to-top { transition: none; }
+}
+
+/* ---------- Print ---------- */
+@media print {
+  @page { size: A4; margin: 15mm 13mm; }
+  html { scroll-behavior: auto; }
+  body {
+    color: #172b35;
+    background: #fff;
+    font-family: "Microsoft YaHei", "SimSun", sans-serif;
+    font-size: 10.5pt;
+    line-height: 1.65;
+  }
+  .layout { display: block; width: auto; padding: 0; }
+  .sidebar, .mobile-toc, .to-top, .skip-link { display: none !important; }
+  .sheet {
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    overflow: visible;
+  }
+  .sheet::before { display: none; }
+  article > h1 { margin-top: 0; font-size: 23pt; }
+  article > h1::after { margin-top: 10px; height: 3px; }
+  article h2 { margin-top: 1.55em; font-size: 16pt; break-after: avoid; }
+  article h3 { margin-top: 1.35em; font-size: 13pt; break-after: avoid; }
+  article h4 { margin-top: 1.1em; font-size: 11pt; break-after: avoid; }
+  article p, article li { orphans: 3; widows: 3; }
+  article a { color: inherit; text-decoration: none; }
+  blockquote { padding: 0.65em 0.9em; break-inside: avoid; }
+  blockquote.meta { color: #172b35; background: #f0f6f7; border: 1px solid #b9d3d7; box-shadow: none; }
+  blockquote.meta strong { color: #174a59; }
+  blockquote.warning { background: #fff8ee; }
+  code { color: #164b55; background: #f2f6f7; }
+  pre {
+    overflow: visible;
+    color: #17323f;
+    background: #f3f7f8;
+    border: 1px solid #c9dce1;
+    box-shadow: none;
+    font-size: 8.5pt;
+    break-inside: avoid;
+  }
+  pre code { white-space: pre-wrap; overflow-wrap: anywhere; }
+  .table-wrap { overflow: visible; border-radius: 0; break-inside: auto; }
+  table { min-width: 0; font-size: 8.7pt; line-height: 1.55; }
+  thead { display: table-header-group; }
+  thead th { color: #17323f; background: #e7f1f3; border: 1px solid #bfd3d9; white-space: normal; }
+  tbody td { border-color: #d5e1e5; padding: 0.42em 0.5em; }
+  tbody tr:nth-child(even) { background: #f8fbfc; }
+  tbody tr:hover { background: inherit; }
+  tr { break-inside: avoid; }
+  .doc-footer { margin-top: 2em; }
+  .doc-footer, .to-top { display: none !important; }
+}
+
+  </style>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d6570'/%3E%3Ctext x='32' y='46' font-size='34' text-anchor='middle' fill='%23ffffff' font-family='Georgia,serif'%3E%CF%86%3C/text%3E%3C/svg%3E">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">跳到正文</a>
+  <div class="layout">
+    <aside class="sidebar">
+      <a class="brand" href="#top" aria-label="返回页面顶部">
+        <span class="brand-mark" aria-hidden="true">物</span>
+        <span class="brand-copy"><strong>物理知识点梳理</strong><small>沪教版 · 必修第二册</small></span>
+      </a>
+      <div class="toc-label">目录</div>
+      <nav class="toc" aria-label="章节目录"><ul>
+<li><a href="#p-map">一、学习地图</a>
+<ul>
+<li><a href="#p-map-1">1. 四章之间的关系</a></li>
+<li><a href="#p-map-2">2. 章节—考点—要求对照</a></li>
+<li><a href="#p-map-3">3. 复习顺序建议</a></li>
+</ul>
+</li>
+<li><a href="#p-ch5">二、第五章 曲线运动</a>
+<ul>
+<li><a href="#p-ch5-1">1. 曲线运动的特征与条件</a></li>
+<li><a href="#p-ch5-2">2. 运动的合成与分解</a></li>
+<li><a href="#p-ch5-3">3. 平抛运动（C 级重点）</a></li>
+<li><a href="#p-ch5-4">4. 匀速圆周运动的描述</a></li>
+<li><a href="#p-ch5-5">5. 向心加速度与向心力</a></li>
+<li><a href="#p-ch5-6">6. 圆周运动的临界与极值问题（难点）</a></li>
+<li><a href="#p-ch5-7">7. 离心运动</a></li>
+</ul>
+</li>
+<li><a href="#p-ch6">三、第六章 万有引力与航天</a>
+<ul>
+<li><a href="#p-ch6-1">1. 开普勒行星运动定律（A 级，识记）</a></li>
+<li><a href="#p-ch6-2">2. 万有引力定律</a></li>
+<li><a href="#p-ch6-3">3. 天体运动的两条基本思路【必背】</a></li>
+<li><a href="#p-ch6-4">4. 求中心天体的质量与密度（C 级计算）</a></li>
+<li><a href="#p-ch6-5">5. 卫星参量随轨道半径的变化（C 级）</a></li>
+<li><a href="#p-ch6-6">6. 三种宇宙速度与同步卫星</a></li>
+<li><a href="#p-ch6-7">7. 卫星变轨与超重、失重</a></li>
+</ul>
+</li>
+<li><a href="#p-ch7">四、第七章 机械能守恒定律</a>
+<ul>
+<li><a href="#p-ch7-1">1. 功</a></li>
+<li><a href="#p-ch7-2">2. 功率</a></li>
+<li><a href="#p-ch7-3">3. 动能与动能定理（C 级，全章核心）</a></li>
+<li><a href="#p-ch7-4">4. 势能</a></li>
+<li><a href="#p-ch7-5">5. 机械能守恒定律（C 级综合）</a></li>
+<li><a href="#p-ch7-6">6. 实验：验证机械能守恒定律</a></li>
+<li><a href="#p-ch7-7">7. 功能关系总表（复习必备）</a></li>
+</ul>
+</li>
+<li><a href="#p-ch8">五、第八章 近代物理初步</a>
+<ul>
+<li><a href="#p-ch8-1">1. 经典力学的局限性</a></li>
+<li><a href="#p-ch8-2">2. 狭义相对论的两条基本原理</a></li>
+<li><a href="#p-ch8-3">3. 三个相对论效应</a></li>
+<li><a href="#p-ch8-4">4. 经典时空观与相对论时空观</a></li>
+<li><a href="#p-ch8-5">5. 宇宙演化常识</a></li>
+</ul>
+</li>
+<li><a href="#p-formula">六、公式速查</a>
+<ul>
+<li><a href="#p-formula-1">1. 运动学与平抛</a></li>
+<li><a href="#p-formula-2">2. 圆周运动</a></li>
+<li><a href="#p-formula-3">3. 万有引力与航天</a></li>
+<li><a href="#p-formula-4">4. 功与能</a></li>
+<li><a href="#p-formula-5">5. 相对论</a></li>
+</ul>
+</li>
+<li><a href="#p-models">七、典型模型与解题模板</a>
+<ul>
+<li><a href="#p-models-1">模板1　平抛（三步走）</a></li>
+<li><a href="#p-models-2">模板2　竖直面内的圆周运动（四步）</a></li>
+<li><a href="#p-models-3">模板3　求天体质量与密度（两条思路）</a></li>
+<li><a href="#p-models-4">模板4　卫星参量比较（一句话 + 一张表）</a></li>
+<li><a href="#p-models-5">模板5　机车启动（三式定全程）</a></li>
+<li><a href="#p-models-6">模板6　多过程问题（动能定理五步）</a></li>
+<li><a href="#p-models-7">模板7　机械能是否守恒（三问）</a></li>
+</ul>
+</li>
+<li><a href="#p-errors">八、易错点清单</a>
+</li>
+<li><a href="#p-review">九、复盘清单</a>
+</li>
+<li><a href="#p-src">十、整理说明</a>
+</li>
+</ul></nav>
+    </aside>
+    <main id="main-content">
+      <details class="mobile-toc"><summary>展开章节目录</summary><nav class="toc" aria-label="移动端章节目录"><ul>
+<li><a href="#p-map">一、学习地图</a>
+<ul>
+<li><a href="#p-map-1">1. 四章之间的关系</a></li>
+<li><a href="#p-map-2">2. 章节—考点—要求对照</a></li>
+<li><a href="#p-map-3">3. 复习顺序建议</a></li>
+</ul>
+</li>
+<li><a href="#p-ch5">二、第五章 曲线运动</a>
+<ul>
+<li><a href="#p-ch5-1">1. 曲线运动的特征与条件</a></li>
+<li><a href="#p-ch5-2">2. 运动的合成与分解</a></li>
+<li><a href="#p-ch5-3">3. 平抛运动（C 级重点）</a></li>
+<li><a href="#p-ch5-4">4. 匀速圆周运动的描述</a></li>
+<li><a href="#p-ch5-5">5. 向心加速度与向心力</a></li>
+<li><a href="#p-ch5-6">6. 圆周运动的临界与极值问题（难点）</a></li>
+<li><a href="#p-ch5-7">7. 离心运动</a></li>
+</ul>
+</li>
+<li><a href="#p-ch6">三、第六章 万有引力与航天</a>
+<ul>
+<li><a href="#p-ch6-1">1. 开普勒行星运动定律（A 级，识记）</a></li>
+<li><a href="#p-ch6-2">2. 万有引力定律</a></li>
+<li><a href="#p-ch6-3">3. 天体运动的两条基本思路【必背】</a></li>
+<li><a href="#p-ch6-4">4. 求中心天体的质量与密度（C 级计算）</a></li>
+<li><a href="#p-ch6-5">5. 卫星参量随轨道半径的变化（C 级）</a></li>
+<li><a href="#p-ch6-6">6. 三种宇宙速度与同步卫星</a></li>
+<li><a href="#p-ch6-7">7. 卫星变轨与超重、失重</a></li>
+</ul>
+</li>
+<li><a href="#p-ch7">四、第七章 机械能守恒定律</a>
+<ul>
+<li><a href="#p-ch7-1">1. 功</a></li>
+<li><a href="#p-ch7-2">2. 功率</a></li>
+<li><a href="#p-ch7-3">3. 动能与动能定理（C 级，全章核心）</a></li>
+<li><a href="#p-ch7-4">4. 势能</a></li>
+<li><a href="#p-ch7-5">5. 机械能守恒定律（C 级综合）</a></li>
+<li><a href="#p-ch7-6">6. 实验：验证机械能守恒定律</a></li>
+<li><a href="#p-ch7-7">7. 功能关系总表（复习必备）</a></li>
+</ul>
+</li>
+<li><a href="#p-ch8">五、第八章 近代物理初步</a>
+<ul>
+<li><a href="#p-ch8-1">1. 经典力学的局限性</a></li>
+<li><a href="#p-ch8-2">2. 狭义相对论的两条基本原理</a></li>
+<li><a href="#p-ch8-3">3. 三个相对论效应</a></li>
+<li><a href="#p-ch8-4">4. 经典时空观与相对论时空观</a></li>
+<li><a href="#p-ch8-5">5. 宇宙演化常识</a></li>
+</ul>
+</li>
+<li><a href="#p-formula">六、公式速查</a>
+<ul>
+<li><a href="#p-formula-1">1. 运动学与平抛</a></li>
+<li><a href="#p-formula-2">2. 圆周运动</a></li>
+<li><a href="#p-formula-3">3. 万有引力与航天</a></li>
+<li><a href="#p-formula-4">4. 功与能</a></li>
+<li><a href="#p-formula-5">5. 相对论</a></li>
+</ul>
+</li>
+<li><a href="#p-models">七、典型模型与解题模板</a>
+<ul>
+<li><a href="#p-models-1">模板1　平抛（三步走）</a></li>
+<li><a href="#p-models-2">模板2　竖直面内的圆周运动（四步）</a></li>
+<li><a href="#p-models-3">模板3　求天体质量与密度（两条思路）</a></li>
+<li><a href="#p-models-4">模板4　卫星参量比较（一句话 + 一张表）</a></li>
+<li><a href="#p-models-5">模板5　机车启动（三式定全程）</a></li>
+<li><a href="#p-models-6">模板6　多过程问题（动能定理五步）</a></li>
+<li><a href="#p-models-7">模板7　机械能是否守恒（三问）</a></li>
+</ul>
+</li>
+<li><a href="#p-errors">八、易错点清单</a>
+</li>
+<li><a href="#p-review">九、复盘清单</a>
+</li>
+<li><a href="#p-src">十、整理说明</a>
+</li>
+</ul></nav></details>
+      <div class="sheet">
+        <article>
+<h1 id="p-top">上海高一物理下学期知识点梳理</h1>
+<blockquote class="meta">
+<p><strong>适用教材</strong>：上海现行沪教版新教材《普通高中教科书·物理·必修第二册》，高一下学期学习<strong>第五章 曲线运动</strong>、<strong>第六章 万有引力与航天</strong>、<strong>第七章 机械能守恒定律</strong>、<strong>第八章 近代物理初步</strong>。个别学校进度较快，会提前接触必修第三册（静电场）开头。<br />
+<strong>覆盖范围</strong>：四章的全部概念、规律、公式、模型与实验。本页在原始纲要的基础上补全了公式推导、适用条件、受力分析、图像描述、典型模型、例题与答案，可直接用于期末复习与周考自查。<br />
+<strong>使用说明</strong>：按“章 → 知识块 → 规律/公式 → 模型”整理。标 <strong>【必背】</strong> 的是必须会写会用的内容；标 <strong>【拓展】</strong> 的是帮助理解、不属教材正文必学的补充；标 <strong>【易错】</strong> 的是高频失分点；章标题后的 <strong>A / B / C</strong> 表示学业要求层级：A 为了解识记，B 为理解，C 为综合应用（计算与综合题的主要来源）。</p>
+</blockquote>
+<p><strong>符号与单位约定</strong>：<code>v</code> 速度、<code>a</code> 加速度、<code>F</code> 力、<code>W</code> 功、<code>P</code> 功率、<code>E</code> 能量、<code>T</code> 周期、<code>r</code> 轨道半径、<code>R</code> 天体半径、<code>h</code> 高度、<code>g</code> 取 <code>9.8 m/s²</code>（部分题目取 <code>10 m/s²</code>，以题目给定为准）。公式中“<code>^</code>”表示乘方，如 <code>t = √(2h/g)</code>。</p>
+<blockquote class="lead">
+<p><strong>一句话主线</strong>：第五章解决“运动可以怎样弯”——把曲线运动分解成两个直线运动（平抛），或把圆周运动的“方向变化”量化成向心加速度；第六章把这条思路搬到天上——<strong>万有引力提供向心力</strong>，于是能算天体质量、卫星速度与周期；第七章换成<strong>能量视角</strong>——不管过程多复杂、力是不是变力，只看“功”和“能量变化”，动能定理与机械能守恒是万能钥匙；第八章把目光放到“极快”和“极大”的尺度上，说明经典力学的适用范围。四条线的关系是：<strong>受力 → 运动 → 能量 → 适用范围</strong>。</p>
+</blockquote>
+<hr />
+
+<h2 id="p-map">一、学习地图</h2>
+
+<h3 id="p-map-1">1. 四章之间的关系</h3>
+<pre><code class="language-text">第5章 曲线运动
+  曲线运动条件 → 运动的合成与分解 → 平抛运动 → 圆周运动（描述、向心力、临界）
+        │ 用“分解”和“向心”两把刀，把弯曲运动变成熟悉的直线运动
+        ▼
+第6章 万有引力与航天
+  开普勒三定律 → 万有引力定律 → 天体质量与密度 → 卫星参量、宇宙速度、变轨
+        │ 圆周运动规律 + 万有引力 = 天体运动的全部计算
+        ▼
+第7章 机械能守恒定律
+  功 → 功率 → 动能定理 → 势能 → 机械能守恒 → 功能关系
+        │ 换一个视角：不追过程，只看“功与能量变化”
+        ▼
+第8章 近代物理初步
+  经典力学的局限 → 狭义相对论两条原理与三个效应 → 两种时空观 → 宇宙演化
+          回答“这套力学在什么范围内成立”
+</code></pre>
+<p><strong>两条解题主线</strong>（做题前先判断用哪条）：<br />
+① <strong>力与运动</strong>：受力分析 → 求合力 → <code>F = ma</code> → 运动学公式（或分解、向心公式）。适用于求加速度、时间、速度、轨道参量。<br />
+② <strong>功与能</strong>：找初末状态 → 数清各力做功 → <code>W<sub>总</sub> = ΔE<sub>k</sub></code> 或 <code>E₁ = E₂</code>。适用于变力、多过程、只关心速度与高度的问题。<br />
+经验：题目出现“变力”“多段过程”“只问速度或高度”时优先走能量；出现“求加速度”“求时间”“求某时刻受力”时走力与运动。</p>
+
+<h3 id="p-map-2">2. 章节—考点—要求对照</h3>
+<div class="table-wrap"><table style="table-layout:fixed">
+<colgroup><col style="width:12%"><col style="width:24%"><col style="width:32%"><col style="width:32%"></colgroup>
+<thead>
+<tr><th>章</th><th>核心考点</th><th>必须会做的事</th><th>常见题型</th></tr>
+</thead>
+<tbody>
+<tr>
+<td>第5章<br />曲线运动</td>
+<td>曲线运动条件、运动合成分解、平抛、圆周运动描述、向心力、临界问题</td>
+<td>判断合力方向与轨迹凹侧；平抛用“水平匀速 + 竖直自由落体”两组公式；写出 <code>v、ω、T、a、F</code> 的换算；判断绳/杆模型最高点临界条件</td>
+<td>平抛落点与射程、斜面平抛、传动装置线速度与角速度、竖直面圆周临界、拱桥压力</td>
+</tr>
+<tr>
+<td>第6章<br />万有引力与航天</td>
+<td>开普勒三定律（A）、万有引力定律（B）、天体质量与密度（C）、卫星参量（C）、宇宙速度与变轨</td>
+<td>用“万有引力 = 向心力”列方程；用“黄金代换” <code>GM = gR²</code> 替换未知量；判断 <code>r</code> 变大时 <code>v、ω、T、a</code> 的变化</td>
+<td>求中心天体质量或密度、比较不同轨道卫星、同步卫星高度、变轨与能量、双星（拓展）</td>
+</tr>
+<tr>
+<td>第7章<br />机械能守恒</td>
+<td>功与功率（C）、机车启动（C）、动能定理（C）、势能、机械能守恒（C）、功能关系、实验</td>
+<td>判断正负功；用 <code>P = Fv</code> 分析两种启动；用动能定理处理多过程；判断机械能是否守恒；算摩擦生热</td>
+<td>机车启动图像与最大速度、多过程动能定理、传送带与滑块、机械能守恒综合、纸带实验</td>
+</tr>
+<tr>
+<td>第8章<br />近代物理初步</td>
+<td>经典力学局限（A）、光速不变原理（A）、时间膨胀与长度收缩（A）、质能方程（A）、宇宙演化（A）</td>
+<td>说出经典力学的适用范围；用 <code>Δt = Δt₀/√(1−v²/c²)</code> 做定性判断；说明 <code>E = mc²</code> 的含义</td>
+<td>选择题为主：判断“哪种情况需要用相对论”、比较运动参考系中的时间与长度</td>
+</tr>
+</tbody>
+</table></div>
+
+<h3 id="p-map-3">3. 复习顺序建议</h3>
+<ol>
+<li><strong>先立骨架</strong>：把第五章的“分解法”和“向心法”练熟——平抛只考分解，圆周只考“合力指向圆心”。这两块占分最多。</li>
+<li><strong>再套天体</strong>：第六章本质是“圆周运动 + 万有引力”，公式只有 <code>GmM/r² = mv²/r = mω²r = m(2π/T)²r</code> 一条，配合 <code>GM = gR²</code> 一个代换。</li>
+<li><strong>然后攻能量</strong>：第七章题型最多，但内核只有两句——<code>W<sub>总</sub> = ΔE<sub>k</sub></code>（动能定理）与“只有重力/弹力做功则机械能守恒”。机车启动是唯一需要记“两段过程”的模型。</li>
+<li><strong>最后背近代物理</strong>：第八章全是 A 级识记，用一张对照表（经典 vs 相对论）就能拿满分。</li>
+</ol>
+<blockquote class="aside">
+<p><strong>时间分配建议</strong>：曲线运动约 35%，万有引力约 25%，机械能约 32%，近代物理约 8%。若只剩一周，优先做三件事：① 平抛与斜面平抛；② 竖直面圆周的绳/杆临界；③ 动能定理处理多过程（含摩擦生热）。</p>
+</blockquote>
+
+<h2 id="p-ch5">二、第五章 曲线运动</h2>
+
+<h3 id="p-ch5-1">1. 曲线运动的特征与条件</h3>
+<p><strong>1）速度方向。</strong>质点在某一点的速度方向，沿曲线在该点的<strong>切线方向</strong>。因此曲线运动中速度方向时刻在变。</p>
+<p><strong>2）两个必然结论【必背】。</strong></p>
+<ul>
+<li>曲线运动<strong>一定是变速运动</strong>（方向变即速度变）；</li>
+<li>曲线运动<strong>一定有加速度</strong>（速度变化即有加速度），但加速度可以恒定——此时叫<strong>匀变速曲线运动</strong>（平抛就是典型，<code>a = g</code> 恒定）。</li>
+</ul>
+<p><strong>3）做曲线运动的条件。</strong>物体所受<strong>合外力（加速度）方向与速度方向不在同一直线上</strong>。这是唯一条件，与力的大小无关。</p>
+<p><strong>4）轨迹与方向的关系。</strong>合力指向轨迹的<strong>凹侧</strong>；轨迹总夹在“速度方向”与“合力方向”之间。做题时可用这条快速判断：画出速度切线，再看合力偏向哪边，轨迹就弯向哪边。</p>
+<div class="table-wrap"><table style="table-layout:fixed">
+<colgroup><col style="width:30%"><col style="width:34%"><col style="width:36%"></colgroup>
+<thead>
+<tr><th>合力与速度的夹角</th><th>速率变化</th><th>典型实例</th></tr>
+</thead>
+<tbody>
+<tr><td>锐角</td><td>速率<strong>增大</strong></td><td>斜向上加速的抛体上升初段、加速弯道</td></tr>
+<tr><td>直角（始终垂直）</td><td>速率<strong>不变</strong>，只改变方向</td><td>匀速圆周运动</td></tr>
+<tr><td>钝角</td><td>速率<strong>减小</strong></td><td>斜向上抛体接近最高点、减速弯道</td></tr>
+</tbody>
+</table></div>
+<blockquote class="warning">
+<p><strong>【易错】</strong>“曲线运动一定是变速运动”不等于“一定是变加速运动”。平抛的速度大小和方向都在变，但加速度恒为 <code>g</code>，属于匀变速曲线运动；匀速圆周运动才是变加速运动（加速度方向不断变）。</p>
+</blockquote>
+
+<h3 id="p-ch5-2">2. 运动的合成与分解</h3>
+<p><strong>1）合运动与分运动的三性【必背】。</strong></p>
+<ul>
+<li><strong>等时性</strong>：合运动与各分运动同时开始、同时结束，<strong>时间相同</strong>——这是列方程最常用的一条。</li>
+<li><strong>独立性</strong>：各分运动互不影响（水平方向的匀速与竖直方向的自由落体各自独立）。</li>
+<li><strong>等效性</strong>：合运动的效果等于各分运动效果的总和。</li>
+</ul>
+<p><strong>2）运算法则。</strong>位移、速度、加速度都是矢量，合成都遵循<strong>平行四边形定则</strong>（两分运动共线时退化为代数加减）。</p>
+<p><strong>3）合运动性质的判断。</strong>看合加速度与合速度是否共线：</p>
+<div class="table-wrap"><table style="table-layout:fixed">
+<colgroup><col style="width:44%"><col style="width:56%"></colgroup>
+<thead>
+<tr><th>两个分运动</th><th>合运动</th></tr>
+</thead>
+<tbody>
+<tr><td>两个匀速直线运动</td><td>仍是匀速直线运动（合加速度为 0）</td></tr>
+<tr><td>一个匀速 + 一个匀变速（两者不共线）</td><td>匀变速<strong>曲线</strong>运动（如平抛：水平匀速 + 竖直匀加速）</td></tr>
+<tr><td>两个初速为 0 的匀加速（共线）</td><td>匀加速直线运动</td></tr>
+<tr><td>两个匀变速（合加速度与合速度共线）</td><td>匀变速直线运动；不共线则为匀变速曲线运动</td></tr>
+</tbody>
+</table></div>
+
+<p><strong>4）两个经典模型。</strong></p>
+<p><strong>（1）小船渡河。</strong>设河宽 <code>d</code>，船在静水中速度 <code>v<sub>船</sub></code>，水流速度 <code>v<sub>水</sub></code>。</p>
+<div class="table-wrap"><table style="table-layout:fixed">
+<colgroup><col style="width:26%"><col style="width:36%"><col style="width:38%"></colgroup>
+<thead>
+<tr><th>目标</th><th>条件</th><th>结果</th></tr>
+</thead>
+<tbody>
+<tr><td>渡河时间最短</td><td>船头<strong>垂直河岸</strong></td><td><code>t<sub>min</sub> = d/v<sub>船</sub></code>（与水流无关）；此时被冲向下游 <code>x = v<sub>水</sub>·t</code></td></tr>
+<tr><td>位移最短（<code>v<sub>船</sub> &gt; v<sub>水</sub></code>）</td><td>合速度垂直河岸，船头偏向上游</td><td>位移 <code>= d</code>；<code>t = d/√(v<sub>船</sub>² − v<sub>水</sub>²)</code>；船头与河岸夹角 <code>cosθ = v<sub>水</sub>/v<sub>船</sub></code></td></tr>
+<tr><td>位移最短（<code>v<sub>船</sub> &lt; v<sub>水</sub></code>）</td><td>合速度与河岸夹角最大</td><td><code>s<sub>min</sub> = d·v<sub>水</sub>/v<sub>船</sub></code>（无法垂直过河，一定被冲向下游）</td></tr>
+</tbody>
+</table></div>
+<p><strong>（2）绳（杆）牵连模型。</strong>用绳拉船、绳跨滑轮拉物体时，<strong>沿绳方向的速度分量相等</strong>。设绳与船运动方向的夹角为 <code>θ</code>，则 <code>v<sub>船</sub>·cosθ = v<sub>绳</sub></code>，即 <code>v<sub>船</sub> = v<sub>绳</sub>/cosθ</code>。切记不能直接把绳速当船速。</p>
+<p><strong>例1</strong>　河宽 60 m，水流速度 4 m/s，船在静水中速度 3 m/s。求渡河最短时间，以及以最短时间渡河时的位移大小。</p>
+<blockquote class="aside">
+<p><strong>解</strong>：最短时间需船头垂直河岸：<code>t = d/v<sub>船</sub> = 60/3 = 20 s</code>。<br />
+此时沿河岸被冲下 <code>x = v<sub>水</sub>t = 4 × 20 = 80 m</code>，位移 <code>s = √(60² + 80²) = 100 m</code>。<br />
+<strong>补充</strong>：因 <code>v<sub>船</sub> &lt; v<sub>水</sub></code>，最短位移为 <code>d·v<sub>水</sub>/v<sub>船</sub> = 80 m</code>，无法垂直到达正对岸。</p>
+</blockquote>
+
+<h3 id="p-ch5-3">3. 平抛运动（C 级重点）</h3>
+<p><strong>1）条件与性质。</strong>初速度<strong>沿水平方向</strong>，且<strong>只受重力</strong>（忽略空气阻力）。加速度恒为 <code>g</code>，是匀变速曲线运动。</p>
+<p><strong>2）分解思路【必背】。</strong>以抛出点为原点、初速度方向为 x 轴、竖直向下为 y 轴：</p>
+<div class="table-wrap"><table style="table-layout:fixed">
+<colgroup><col style="width:22%"><col style="width:39%"><col style="width:39%"></colgroup>
+<thead>
+<tr><th>方向</th><th>运动性质</th><th>公式</th></tr>
+</thead>
+<tbody>
+<tr><td>水平方向</td><td>匀速直线运动</td><td><code>v<sub>x</sub> = v₀</code>，<code>x = v₀t</code></td></tr>
+<tr><td>竖直方向</td><td>自由落体运动</td><td><code>v<sub>y</sub> = gt</code>，<code>y = (1/2)gt²</code></td></tr>
+<tr><td>合速度</td><td>—</td><td><code>v = √(v₀² + v<sub>y</sub>²)</code>，<code>tanθ = v<sub>y</sub>/v₀ = gt/v₀</code>（θ 为速度与水平方向夹角）</td></tr>
+<tr><td>合位移</td><td>—</td><td><code>s = √(x² + y²)</code>，<code>tanα = y/x = gt/(2v₀)</code>（α 为位移与水平方向夹角）</td></tr>
+</tbody>
+</table></div>
+
+<p><strong>3）三个必背结论。</strong></p>
+<ul>
+<li><strong>飞行时间只由高度决定</strong>：<code>t = √(2h/g)</code>，与初速度无关。</li>
+<li><strong>水平射程由高度与初速度共同决定</strong>：<code>x = v₀·√(2h/g)</code>。</li>
+<li><strong>速度偏角与位移偏角的关系</strong>：<code>tanθ = 2tanα</code>，即速度方向与水平方向夹角的正切，是位移偏角正切的<strong>两倍</strong>。</li>
+<li>（推论）<strong>速度的反向延长线交于水平位移的中点</strong>——证明题与作图题的常用依据。</li>
+</ul>
+<blockquote class="aside">
+<p><strong>推导 <code>tanθ = 2tanα</code></strong>：<code>tanθ = v<sub>y</sub>/v₀ = gt/v₀</code>；<code>tanα = y/x = (½gt²)/(v₀t) = gt/(2v₀)</code>。两式一比，立刻得到 <code>tanθ = 2tanα</code>。把这个推导记住，比背结论更抗忘。</p>
+</blockquote>
+
+<p><strong>4）斜面平抛的两类模型（高频）。</strong></p>
+<div class="table-wrap"><table style="table-layout:fixed">
+<colgroup><col style="width:24%"><col style="width:38%"><col style="width:38%"></colgroup>
+<thead>
+<tr><th>题型</th><th>突破口</th><th>方程</th></tr>
+</thead>
+<tbody>
+<tr><td>落到斜面上</td><td><strong>位移方向沿斜面</strong>，位移偏角等于斜面倾角 <code>θ</code></td><td><code>tanθ = y/x = gt/(2v₀)</code> → <code>t = 2v₀tanθ/g</code></td></tr>
+<tr><td>垂直打到斜面上</td><td><strong>速度方向垂直斜面</strong>，速度与水平夹角为 <code>90° − θ</code></td><td><code>tan(90° − θ) = v<sub>y</sub>/v₀</code> → <code>t = v₀/(g·tanθ)</code></td></tr>
+</tbody>
+</table></div>
+<p><strong>5）实验：描绘平抛轨迹。</strong>用频闪照片或平抛实验仪：水平方向相邻点间距应<strong>相等</strong>（匀速），竖直方向相邻点间距之差为<strong>恒量</strong> <code>Δy = gT²</code>（匀加速）。由 <code>Δy</code> 求 <code>T</code>，再由 <code>v₀ = Δx/T</code> 求初速度。</p>
+
+<p><strong>例2</strong>　从 20 m 高的平台以 15 m/s 水平抛出一小球（<code>g</code> 取 10 m/s²），求落地时间、水平射程、落地速度大小与方向。</p>
+<blockquote class="aside">
+<p><strong>解</strong>：<code>t = √(2h/g) = √(2×20/10) = 2 s</code>；<code>x = v₀t = 30 m</code>；<br />
+<code>v<sub>y</sub> = gt = 20 m/s</code>，<code>v = √(15² + 20²) = 25 m/s</code>；<code>tanθ = 20/15 = 4/3</code>，即速度与水平方向夹角约 53°。</p>
+</blockquote>
+<p><strong>例3</strong>　从倾角 37° 的斜面顶端水平抛出小球，初速度 10 m/s，小球落在斜面上（<code>g</code> 取 10 m/s²，<code>tan37° = 0.75</code>），求飞行时间。</p>
+<blockquote class="aside">
+<p><strong>解</strong>：落到斜面时位移偏角等于斜面倾角：<code>tan37° = y/x = (½·10·t²)/(10t) = 0.5t</code>，故 <code>0.5t = 0.75</code>，<code>t = 1.5 s</code>。<br />
+<strong>要点</strong>：这类题<strong>不要</strong>去算水平位移与竖直位移的具体数值，直接用“位移方向沿斜面”列比例最快。</p>
+</blockquote>
+
+<h3 id="p-ch5-4">4. 匀速圆周运动的描述</h3>
+<p><strong>1）五个描述量【必背】。</strong></p>
+<div class="table-wrap"><table style="table-layout:fixed">
+<colgroup><col style="width:20%"><col style="width:40%"><col style="width:40%"></colgroup>
+<thead>
+<tr><th>物理量</th><th>定义式</th><th>说明</th></tr>
+</thead>
+<tbody>
+<tr><td>线速度 <code>v</code></td><td><code>v = 2πr/T = ωr</code></td><td>矢量，方向沿<strong>切线</strong>；描述运动快慢</td></tr>
+<tr><td>角速度 <code>ω</code></td><td><code>ω = 2π/T</code></td><td>单位 rad/s；描述转动快慢</td></tr>
+<tr><td>周期 <code>T</code></td><td>转一圈所用时间</td><td>单位 s</td></tr>
+<tr><td>频率 <code>f</code></td><td><code>f = 1/T</code></td><td>单位 Hz；转速 <code>n</code> 与 <code>f</code> 数值相同（单位 r/s 或 r/min，注意换算）</td></tr>
+<tr><td>向心加速度 <code>a</code></td><td><code>a = v²/r = ω²r = 4π²r/T²</code></td><td>方向始终指向圆心</td></tr>
+</tbody>
+</table></div>
+<p><strong>2）核心关系。</strong><code>v = ωr</code> 是连接“线量”与“角量”的桥；<code>ω = 2πn</code>（<code>n</code> 单位为 r/s）。三个向心加速度公式按“已知哪个量”选用：给 <code>v</code> 用 <code>v²/r</code>，给 <code>ω</code> 用 <code>ω²r</code>，给 <code>T</code> 用 <code>4π²r/T²</code>。</p>
+
+<p><strong>3）传动模型（必考，两句话记住）。</strong></p>
+<div class="table-wrap"><table style="table-layout:fixed">
+<colgroup><col style="width:26%"><col style="width:34%"><col style="width:40%"></colgroup>
+<thead>
+<tr><th>连接方式</th><th>相同量</th><th>推论</th></tr>
+</thead>
+<tbody>
+<tr><td>同轴转动（同一转盘、同轴两轮）</td><td><code>ω</code> 相同、<code>T</code> 相同</td><td><code>v ∝ r</code>：半径大的边缘线速度大</td></tr>
+<tr><td>皮带 / 链条 / 齿轮传动</td><td>边缘点 <code>v</code> 相同</td><td><code>ω ∝ 1/r</code>：半径大的角速度小、周期长</td></tr>
+</tbody>
+</table></div>
+<p><strong>4）运动性质。</strong>匀速圆周运动的“匀速”指<strong>速率不变</strong>，速度方向时刻改变，所以它是<strong>变速运动</strong>；加速度大小不变但方向时刻指向圆心，所以是<strong>变加速运动</strong>，<strong>不是</strong>匀变速运动。</p>
+<p><strong>例4</strong>　皮带传动装置中，大轮半径是小轮的 2 倍（<code>r<sub>A</sub> = 2r<sub>B</sub></code>），求两轮边缘点的线速度之比、角速度之比与周期之比。</p>
+<blockquote class="aside">
+<p><strong>解</strong>：皮带传动边缘 <code>v</code> 相同，故 <code>v<sub>A</sub> : v<sub>B</sub> = 1 : 1</code>。<br />
+由 <code>ω = v/r</code> 得 <code>ω<sub>A</sub> : ω<sub>B</sub> = r<sub>B</sub> : r<sub>A</sub> = 1 : 2</code>；由 <code>T = 2π/ω</code> 得 <code>T<sub>A</sub> : T<sub>B</sub> = 2 : 1</code>。</p>
+</blockquote>
+
+<h3 id="p-ch5-5">5. 向心加速度与向心力</h3>
+<p><strong>1）向心加速度【必背】。</strong></p>
+<pre><code class="language-text">a = v²/r = ω²r = 4π²r/T²      方向：始终指向圆心
+</code></pre>
+<p>它只改变速度的<strong>方向</strong>，不改变速度的大小（速率）。所以“匀速圆周运动”中加速度不为零，但速率不变。</p>
+<p><strong>2）向心力。</strong></p>
+<pre><code class="language-text">F = m·v²/r = m·ω²r = m·4π²r/T²
+</code></pre>
+<blockquote class="warning">
+<p><strong>【易错】向心力是“效果力”，不是“额外的力”。</strong>它由实际的某个力、某几个力的合力或某个力的分力提供。受力分析时<strong>绝不能</strong>在重力、弹力、摩擦力之外再画一个“向心力”，否则必然多力、算错。<br />
+正确写法：先做受力分析，再写“指向圆心的合力 = <code>mv²/r</code>”。</p>
+</blockquote>
+<p><strong>3）四类实例的受力分析。</strong></p>
+<div class="table-wrap"><table style="table-layout:fixed">
+<colgroup><col style="width:26%"><col style="width:38%"><col style="width:36%"></colgroup>
+<thead>
+<tr><th>情境</th><th>谁提供向心力</th><th>方程</th></tr>
+</thead>
+<tbody>
+<tr><td>转盘上的物体随盘转动</td><td><strong>静摩擦力</strong></td><td><code>f = mω²r</code>，<code>f<sub>max</sub> = μmg</code></td></tr>
+<tr><td>圆锥摆（绳系小球在水平面内转动）</td><td>绳拉力与重力的<strong>合力</strong></td><td><code>mg·tanθ = mω²r</code>，<code>r = L·sinθ</code></td></tr>
+<tr><td>光滑圆锥筒内壁水平圆周</td><td>重力与支持力的<strong>合力</strong></td><td>合力沿水平指向轴线；<code>ω</code> 越大，球沿壁上滑、<code>r</code> 越大</td></tr>
+<tr><td>火车转弯（外轨略高于内轨）</td><td>重力与支持力的合力（设计速度时）</td><td><code>mg·tanθ = mv₀²/r</code>，<code>v₀ = √(gr·tanθ)</code></td></tr>
+</tbody>
+</table></div>
+<p><strong>圆锥摆结论</strong>：<code>mg·tanθ = mω²(L·sinθ)</code> → <code>ω = √(g/(L·cosθ))</code>，故 <code>T = 2π√(L·cosθ/g)</code>。摆角越大，周期越长；与摆球质量无关。</p>
+
+<h3 id="p-ch5-6">6. 圆周运动的临界与极值问题（难点）</h3>
+<p><strong>1）水平面内的临界（静摩擦型）。</strong>物体随转盘转动，静摩擦力提供向心力，随 <code>ω</code> 增大 <code>f</code> 增大，直到 <code>f = μmg</code>：</p>
+<pre><code class="language-text">μmg = m·ω<sub>max</sub>²·r   →   ω<sub>max</sub> = √(μg/r)      v<sub>max</sub> = √(μgr)
+</code></pre>
+<p>超过这个值物体开始相对盘滑动（做离心运动）。</p>
+
+<p><strong>2）竖直面内的圆周运动（绳模型 vs 杆模型）。</strong></p>
+<div class="table-wrap"><table style="table-layout:fixed">
+<colgroup><col style="width:20%"><col style="width:40%"><col style="width:40%"></colgroup>
+<thead>
+<tr><th>项目</th><th>绳（内轨道）模型</th><th>杆（管、双轨道）模型</th></tr>
+</thead>
+<tbody>
+<tr><td>最高点最小速度</td><td><code>v<sub>min</sub> = √(gr)</code>（重力恰好提供向心力，绳/轨道对球无作用力）</td><td><code>v<sub>min</sub> = 0</code>（杆可提供向上支持力托住小球）</td></tr>
+<tr><td>最高点受力</td><td>只能是<strong>拉力</strong>（或轨道向下的压力）：<code>mg + F<sub>T</sub> = mv²/r</code></td><td><code>v &gt; √(gr)</code>：杆对球为<strong>拉力</strong>；<code>v &lt; √(gr)</code>：杆对球为<strong>支持力</strong>；<code>v = √(gr)</code>：杆的作用力为 0</td></tr>
+<tr><td>能否通过最高点</td><td><code>v ≥ √(gr)</code> 才能通过，否则中途脱离轨道</td><td>只要 <code>v &gt; 0</code> 就能通过</td></tr>
+<tr><td>最低点</td><td colspan="2">两种模型相同：<code>F<sub>T</sub> − mg = mv²/r</code>，绳/杆均为拉力</td></tr>
+</tbody>
+</table></div>
+<blockquote class="aside">
+<p><strong>怎么快速区分</strong>：看最高点“能不能被托住”。绳只能拉、轨道只能压，所以最高点必须靠重力“够用”；杆能拉也能顶，所以速度可以为 0。<strong>题目出现“轻杆”“轻管”“双轨道”就是杆模型，“轻绳”“圆轨道内侧”就是绳模型。</strong></p>
+</blockquote>
+
+<p><strong>3）拱桥与凹形桥（超重、失重）。</strong></p>
+<pre><code class="language-text">凸形桥最高点：mg − N = mv²/r   →   N = mg − mv²/r   （速度越大，压力越小）
+凹形桥最低点：N − mg = mv²/r   →   N = mg + mv²/r   （速度越大，压力越大）
+</code></pre>
+<p>当 <code>v = √(gr)</code> 时凸形桥最高点 <code>N = 0</code>，即<strong>完全失重</strong>；再快汽车就会“飞离”桥面。</p>
+
+<p><strong>例5</strong>　长 <code>L = 0.5 m</code> 的轻绳一端固定，另一端系 <code>m = 0.2 kg</code> 的小球，在竖直面内做圆周运动（<code>g</code> 取 10 m/s²）。求小球恰能通过最高点的速度，以及此时绳的拉力。</p>
+<blockquote class="aside">
+<p><strong>解</strong>：恰能通过最高点意味着绳的拉力为 0，重力提供向心力：<code>mg = mv<sub>min</sub>²/L</code>，得 <code>v<sub>min</sub> = √(gL) = √(10 × 0.5) = √5 ≈ 2.24 m/s</code>，此时拉力 <code>F<sub>T</sub> = 0</code>。</p>
+</blockquote>
+<p><strong>例6</strong>　上题若改用长 0.5 m 的<strong>轻杆</strong>，小球在最高点速度为 1 m/s，求杆对球的作用力大小与方向。</p>
+<blockquote class="aside">
+<p><strong>解</strong>：先算临界值 <code>√(gL) ≈ 2.24 m/s</code>，实际速度 1 m/s 小于它，故杆对球的作用力为<strong>支持力</strong>（向上）。<br />
+由 <code>mg − N = mv²/L</code> 得 <code>N = m(g − v²/L) = 0.2 × (10 − 1/0.5) = 0.2 × 8 = 1.6 N</code>，方向竖直向上。<br />
+<strong>要点</strong>：先判断杆是“拉”还是“顶”，再决定方程里用 <code>mg + F</code> 还是 <code>mg − N</code>。盲目套 <code>mg + F = mv²/r</code> 会算出负数。</p>
+</blockquote>
+
+<h3 id="p-ch5-7">7. 离心运动</h3>
+<p><strong>1）本质。</strong>做圆周运动的物体，当<strong>提供的向心力突然消失或不足以提供所需的向心力</strong>（<code>F<sub>供</sub> &lt; mv²/r</code>）时，物体将逐渐远离圆心，这种运动叫离心运动。</p>
+<div class="table-wrap"><table style="table-layout:fixed">
+<colgroup><col style="width:34%"><col style="width:66%"></colgroup>
+<thead>
+<tr><th>合外力情况</th><th>运动表现</th></tr>
+</thead>
+<tbody>
+<tr><td><code>F = 0</code></td><td>沿切线方向做匀速直线运动</td></tr>
+<tr><td><code>0 &lt; F &lt; mv²/r</code></td><td>沿曲线远离圆心（离心运动）</td></tr>
+<tr><td><code>F = mv²/r</code></td><td>做圆周运动</td></tr>
+<tr><td><code>F &gt; mv²/r</code></td><td>向圆心靠近（近心运动）</td></tr>
+</tbody>
+</table></div>
+<p><strong>2）应用与防止。</strong>应用：离心机分离血液成分、洗衣机脱水、离心式水泵。防止：汽车转弯限速、砂轮转速限制、转盘上的物体要放稳。</p>
+
+<h2 id="p-ch6">三、第六章 万有引力与航天</h2>
+
+<h3 id="p-ch6-1">1. 开普勒行星运动定律（A 级，识记）</h3>
+<div class="table-wrap"><table style="table-layout:fixed">
+<colgroup><col style="width:20%"><col style="width:52%"><col style="width:28%"></colgroup>
+<thead>
+<tr><th>定律</th><th>内容</th><th>推论</th></tr>
+</thead>
+<tbody>
+<tr><td>第一定律<br />（轨道定律）</td><td>所有行星绕太阳运动的轨道都是<strong>椭圆</strong>，太阳处在椭圆的一个<strong>焦点</strong>上</td><td>行星到太阳的距离不断变化，近日点最近、远日点最远</td></tr>
+<tr><td>第二定律<br />（面积定律）</td><td>对同一个行星，它与太阳的连线在<strong>相等时间内扫过相等的面积</strong></td><td><strong>近日点速率大、远日点速率小</strong>（离太阳近就跑得快）</td></tr>
+<tr><td>第三定律<br />（周期定律）</td><td>所有行星轨道<strong>半长轴的三次方</strong>与<strong>公转周期的二次方</strong>之比为常量：<code>a³/T² = k</code></td><td><code>k</code> 只与<strong>中心天体质量</strong>有关；绕不同中心天体的系统 <code>k</code> 不同</td></tr>
+</tbody>
+</table></div>
+<blockquote class="warning">
+<p><strong>【易错】</strong><code>a³/T² = k</code> 中的 <code>k</code> 只由中心天体决定，与行星本身无关。所以“地球绕太阳”与“月球绕地球”的 <code>k</code> <strong>不相等</strong>；同一中心天体的不同卫星，<code>k</code> 才相同。</p>
+</blockquote>
+
+<h3 id="p-ch6-2">2. 万有引力定律</h3>
+<p><strong>1）内容。</strong>自然界中任何两个物体都相互吸引，引力的方向在它们的连线上，大小与两物体质量的乘积成正比，与它们之间距离的二次方成反比。</p>
+<pre><code class="language-text">F = G·m₁·m₂/r²        引力常量 G = 6.67 × 10⁻¹¹ N·m²/kg²
+</code></pre>
+<p><strong>2）适用条件。</strong>适用于<strong>质点</strong>之间的相互作用；对<strong>均匀球体</strong>，<code>r</code> 取两球<strong>球心间距离</strong>（不是表面距离）。</p>
+<p><strong>3）引力常量。</strong><code>G</code> 由英国物理学家<strong>卡文迪许</strong>用<strong>扭秤实验</strong>最先较准确地测出，被称为“称量地球质量的人”。<code>G</code> 的测定使万有引力定律从“比例关系”变成“可计算的定律”。</p>
+<p><strong>4）与重力的关系。</strong>在地球表面（忽略自转）：重力近似等于万有引力，<code>mg = GmM/R²</code>，即</p>
+<pre><code class="language-text">g = GM/R²        或        GM = gR²      （黄金代换）
+</code></pre>
+
+<h3 id="p-ch6-3">3. 天体运动的两条基本思路【必背】</h3>
+<p><strong>思路一：万有引力提供向心力</strong>（适用于卫星、行星绕中心天体做圆周运动）</p>
+<pre><code class="language-text">G·M·m/r² = m·v²/r = m·ω²·r = m·(2π/T)²·r = m·a
+</code></pre>
+<p>由此可分别解出 <code>v、ω、T、a</code> 四个量，见下面 6.5 的“卫星参量表”。</p>
+<p><strong>思路二：黄金代换</strong>（适用于“已知星球表面重力加速度”或“求星球质量”）</p>
+<pre><code class="language-text">GM = gR²      （R 为星球半径，g 为星球表面重力加速度）
+</code></pre>
+<p>作用是<strong>把未知的 <code>GM</code> 换成可测的 <code>gR²</code></strong>，从而避开 <code>G</code> 与 <code>M</code> 的具体数值。</p>
+<blockquote class="aside">
+<p><strong>为什么叫“黄金”</strong>：高考与期末考试中，凡是给出“星球表面重力加速度 <code>g</code>”又要求速度、周期、质量的题，几乎都要用这条代换。看到 <code>g</code> 与 <code>R</code> 就条件反射写出 <code>GM = gR²</code>。</p>
+</blockquote>
+
+<h3 id="p-ch6-4">4. 求中心天体的质量与密度（C 级计算）</h3>
+<p><strong>1）求质量。</strong>已知环绕天体（卫星）的轨道半径 <code>r</code> 与周期 <code>T</code>：</p>
+<pre><code class="language-text">G·M·m/r² = m·(2π/T)²·r   →   M = 4π²·r³/(G·T²)
+</code></pre>
+<p>注意：只能求出<strong>中心天体</strong>的质量，求不出环绕天体的质量（它被约掉了）。</p>
+<p><strong>2）求密度。</strong>中心天体为球体，体积 <code>V = (4/3)πR³</code>：</p>
+<pre><code class="language-text">ρ = M/V = 3π·r³/(G·T²·R³)
+若卫星是近地卫星（r ≈ R）：ρ = 3π/(G·T²)      ——只需要周期就能求密度
+</code></pre>
+<p><strong>3）另一条路径。</strong>若已知星球表面 <code>g</code> 与半径 <code>R</code>：由 <code>GM = gR²</code> 得 <code>M = gR²/G</code>，<code>ρ = 3g/(4πGR)</code>。</p>
+<p><strong>例7</strong>　已知地球半径 <code>R = 6.4 × 10⁶ m</code>，表面重力加速度 <code>g = 9.8 m/s²</code>，求第一宇宙速度。</p>
+<blockquote class="aside">
+<p><strong>解</strong>：近地卫星 <code>mg = mv²/R</code>，得 <code>v = √(gR) = √(9.8 × 6.4 × 10⁶) ≈ 7.9 × 10³ m/s = 7.9 km/s</code>。</p>
+</blockquote>
+
+<h3 id="p-ch6-5">5. 卫星参量随轨道半径的变化（C 级）</h3>
+<div class="table-wrap"><table style="table-layout:fixed">
+<colgroup><col style="width:22%"><col style="width:34%"><col style="width:44%"></colgroup>
+<thead>
+<tr><th>参量</th><th>表达式</th><th>随 <code>r</code> 增大</th></tr>
+</thead>
+<tbody>
+<tr><td>线速度</td><td><code>v = √(GM/r)</code></td><td>减小（<code>v ∝ 1/√r</code>）</td></tr>
+<tr><td>角速度</td><td><code>ω = √(GM/r³)</code></td><td>减小（<code>ω ∝ 1/r^{3/2}</code>）</td></tr>
+<tr><td>周期</td><td><code>T = 2π√(r³/GM)</code></td><td><strong>增大</strong>（<code>T ∝ r^{3/2}</code>）</td></tr>
+<tr><td>向心加速度</td><td><code>a = GM/r²</code></td><td>减小（<code>a ∝ 1/r²</code>）</td></tr>
+</tbody>
+</table></div>
+<p><strong>一句话口诀：高轨低速大周期</strong>——轨道越高，速度越小、角速度越小、加速度越小，而周期越大。</p>
+<blockquote class="warning">
+<p><strong>【易错】“高轨低速”与“发射更难”不矛盾。</strong>轨道越高，<strong>稳定运行时的速度越小</strong>，但<strong>发射时需要的能量越大</strong>（要克服更多引力做功）。前者说的是“在轨速度”，后者说的是“发射速度”，两者不是一回事。</p>
+</blockquote>
+<p><strong>例8</strong>　某卫星的轨道半径是近地卫星轨道半径的 4 倍，求它的线速度与周期分别是近地卫星的多少倍。</p>
+<blockquote class="aside">
+<p><strong>解</strong>：<code>v ∝ 1/√r</code>，故 <code>v = v₁/√4 = v₁/2</code>；<code>T ∝ r^{3/2}</code>，故 <code>T = T₁ × 4^{3/2} = 8T₁</code>。</p>
+</blockquote>
+
+<h3 id="p-ch6-6">6. 三种宇宙速度与同步卫星</h3>
+<p><strong>1）三种宇宙速度【必背】。</strong></p>
+<div class="table-wrap"><table style="table-layout:fixed">
+<colgroup><col style="width:22%"><col style="width:18%"><col style="width:60%"></colgroup>
+<thead>
+<tr><th>名称</th><th>数值</th><th>含义</th></tr>
+</thead>
+<tbody>
+<tr><td>第一宇宙速度</td><td>7.9 km/s</td><td>近地卫星的环绕速度；也是把物体送入近地轨道所需的<strong>最小发射速度</strong>；同时是圆轨道的<strong>最大环绕速度</strong></td></tr>
+<tr><td>第二宇宙速度</td><td>11.2 km/s</td><td>挣脱<strong>地球</strong>引力束缚、成为人造行星的最小发射速度</td></tr>
+<tr><td>第三宇宙速度</td><td>16.7 km/s</td><td>挣脱<strong>太阳</strong>引力束缚、飞出太阳系的最小发射速度</td></tr>
+</tbody>
+</table></div>
+<p><strong>2）地球同步卫星（通信卫星）的五个“一定”。</strong></p>
+<ul>
+<li><strong>周期一定</strong>：与地球自转周期相同，<code>T = 24 h</code>；</li>
+<li><strong>角速度一定</strong>：<code>ω = 2π/T</code>，与地球自转同步；</li>
+<li><strong>高度一定</strong>：由 <code>GM = (2π/T)²r³</code> 得 <code>r</code> 唯一，离地高度约 <code>3.6 × 10⁴ km</code>；</li>
+<li><strong>位置一定</strong>：必须在<strong>赤道正上方</strong>（否则无法相对地面静止）；</li>
+<li><strong>绕行方向一定</strong>：与地球自转方向一致（自西向东）。</li>
+</ul>
+<blockquote class="warning">
+<p><strong>【易错】求同步卫星参量时 <code>r</code> 是“轨道半径”</strong>：<code>r = 地球半径 R + 离地高度 h</code>，不要直接把 <code>h</code> 当成 <code>r</code> 代入 <code>v²/r</code>。同理，题目说“距地面高度”时，所有公式里的 <code>r</code> 都要先加 <code>R</code>。</p>
+</blockquote>
+
+<h3 id="p-ch6-7">7. 卫星变轨与超重、失重</h3>
+<p><strong>1）变轨原理。</strong>卫星在圆轨道上稳定运行时 <code>GmM/r² = mv²/r</code>。若<strong>突然加速</strong>，需要的向心力 <code>mv²/r</code> 变大，而万有引力不变，供不应求 → 做<strong>离心运动</strong>，轨道抬升（进入椭圆轨道）；在远地点<strong>再次加速</strong>，才能进入更高的圆轨道。</p>
+<pre><code class="language-text">低轨圆轨道 --加速--> 椭圆转移轨道 --远地点加速--> 高轨圆轨道
+高轨圆轨道 --减速--> 椭圆转移轨道 --近地点减速--> 低轨圆轨道
+</code></pre>
+<div class="table-wrap"><table style="table-layout:fixed">
+<colgroup><col style="width:26%"><col style="width:74%"></colgroup>
+<thead>
+<tr><th>比较项</th><th>结论</th></tr>
+</thead>
+<tbody>
+<tr><td>同一位置的速度</td><td>加速后速度变大（<code>v<sub>椭圆</sub> &gt; v<sub>圆</sub></code>）；但<strong>稳定</strong>在高轨后速度反而<strong>小于</strong>低轨速度</td></tr>
+<tr><td>加速度</td><td>同一位置 <code>a = GM/r²</code> 只由 <code>r</code> 决定，<strong>变轨前后同一点加速度相同</strong>（与速度无关）</td></tr>
+<tr><td>机械能</td><td>每次加速都要做功，机械能<strong>增大</strong>；轨道越高机械能越大</td></tr>
+<tr><td>周期</td><td>轨道越高，周期越大</td></tr>
+</tbody>
+</table></div>
+<p><strong>2）卫星中的“完全失重”。</strong>卫星（及其内部物体）绕地球做圆周运动时，万有引力全部用于提供向心力，物体对支持物的压力为 0，即<strong>视重为零</strong>。所以宇航员在舱内可以“漂浮”，但不能说“不受重力”——重力仍然存在，只是全部用来改变运动方向。</p>
+<blockquote class="aside">
+<p><strong>【拓展】双星模型</strong>：两颗星绕<strong>共同质心</strong>做圆周运动，周期相同，彼此间的万有引力提供各自的向心力。设两星质量 <code>m₁、m₂</code>，间距 <code>L</code>，轨道半径 <code>r₁、r₂</code>（<code>r₁ + r₂ = L</code>），则<br />
+<code>G·m₁m₂/L² = m₁ω²r₁ = m₂ω²r₂</code>，且 <code>m₁r₁ = m₂r₂</code>（质量大的半径小）；<br />
+<code>T = 2π√(L³/(G(m₁ + m₂)))</code>。判断口诀：<strong>“同心、同周期、质量反比半径”</strong>。</p>
+</blockquote>
+<p><strong>例9</strong>　某行星的卫星在半径 <code>r</code> 的圆轨道上运行，周期为 <code>T</code>，行星半径为 <code>R</code>。求行星的质量与平均密度。</p>
+<blockquote class="aside">
+<p><strong>解</strong>：由 <code>GmM/r² = m(2π/T)²r</code> 得 <code>M = 4π²r³/(GT²)</code>；<br />
+密度 <code>ρ = M/[(4/3)πR³] = 3πr³/(GT²R³)</code>。若该卫星为近地卫星（<code>r ≈ R</code>），则 <code>ρ = 3π/(GT²)</code>。</p>
+</blockquote>
+<p><strong>例10</strong>　某卫星在低轨圆轨道上运行，要变到更高的圆轨道，应如何操作？变轨后速度、周期、机械能如何变化？</p>
+<blockquote class="aside">
+<p><strong>解</strong>：在低轨上<strong>加速</strong>，做离心运动进入椭圆转移轨道；到达远地点时<strong>再次加速</strong>，进入高轨圆轨道。<br />
+变轨后：线速度<strong>变小</strong>（高轨低速），周期<strong>变大</strong>，机械能<strong>变大</strong>。</p>
+</blockquote>
+
+<h2 id="p-ch7">四、第七章 机械能守恒定律</h2>
+
+<h3 id="p-ch7-1">1. 功</h3>
+<p><strong>1）定义式【必背】。</strong></p>
+<pre><code class="language-text">W = F·l·cosθ         F 为恒力，l 为位移大小，θ 为力与位移方向的夹角
+</code></pre>
+<p>功是<strong>标量</strong>，单位焦耳（J）。正负号不表示方向，只表示“这个力对物体运动起促进还是阻碍作用”。</p>
+<p><strong>2）正负功的判断。</strong></p>
+<div class="table-wrap"><table style="table-layout:fixed">
+<colgroup><col style="width:26%"><col style="width:30%"><col style="width:44%"></colgroup>
+<thead>
+<tr><th>夹角</th><th>做功情况</th><th>能量意义</th></tr>
+</thead>
+<tbody>
+<tr><td><code>0 ≤ θ &lt; 90°</code></td><td><code>W &gt; 0</code>，做正功</td><td>该力输入能量（动力）</td></tr>
+<tr><td><code>θ = 90°</code></td><td><code>W = 0</code>，不做功</td><td>力与位移垂直，如向心力、支持力（水平面上）</td></tr>
+<tr><td><code>90° &lt; θ ≤ 180°</code></td><td><code>W &lt; 0</code>，做负功</td><td>该力消耗能量（阻力），也说“克服该力做功”</td></tr>
+</tbody>
+</table></div>
+<p><strong>3）总功。</strong>两种算法：① 先求各力做功再<strong>代数相加</strong> <code>W<sub>总</sub> = W₁ + W₂ + …</code>；② 先求合力再算 <code>W<sub>总</sub> = F<sub>合</sub>·l·cosθ</code>。两法结果相同，多力问题用①更稳。</p>
+<p><strong>4）几个容易搞错的点。</strong></p>
+<ul>
+<li><strong>摩擦力三种情况都可能</strong>：滑块在传送带上被带动时，摩擦力对滑块做<strong>正功</strong>；滑块相对地面滑动时做<strong>负功</strong>；静摩擦与位移垂直时<strong>不做功</strong>。</li>
+<li><strong>作用力与反作用力做功之和不一定为零</strong>：因为两者的位移可以不同（有相对位移），例如摩擦生热就是这一对力做功之和为负。</li>
+<li><strong>公式只适用于恒力</strong>：变力做功要用下面的三种方法。</li>
+</ul>
+<p><strong>5）变力做功的三种方法【拓展但常用】。</strong></p>
+<div class="table-wrap"><table style="table-layout:fixed">
+<colgroup><col style="width:26%"><col style="width:74%"></colgroup>
+<thead>
+<tr><th>方法</th><th>适用与做法</th></tr>
+</thead>
+<tbody>
+<tr><td>图像法</td><td>已知 <code>F–x</code> 图像时，图线与 x 轴围成的<strong>面积</strong>即功（x 轴上方为正、下方为负）</td></tr>
+<tr><td>动能定理</td><td>已知初末速度、只求某个变力做的功——最通用，见 7.3</td></tr>
+<tr><td>平均力法</td><td>力随位移<strong>线性</strong>变化时，<code>W = (F₁ + F₂)/2 · l</code>（如弹簧弹力）</td></tr>
+</tbody>
+</table></div>
+
+<h3 id="p-ch7-2">2. 功率</h3>
+<p><strong>1）两个公式。</strong></p>
+<pre><code class="language-text">平均功率：P = W/t
+瞬时功率：P = F·v·cosθ        F 与 v 同向时 P = F·v
+</code></pre>
+<p>功率是标量，单位瓦特（W）。<code>P = Fv</code> 是分析机车启动的核心：功率一定时，牵引力与速度<strong>成反比</strong>。</p>
+
+<p><strong>2）机车启动的两种方式（C 级重点）。</strong></p>
+<div class="table-wrap"><table style="table-layout:fixed">
+<colgroup><col style="width:22%"><col style="width:39%"><col style="width:39%"></colgroup>
+<thead>
+<tr><th>方式</th><th>过程分析</th><th>结论</th></tr>
+</thead>
+<tbody>
+<tr><td>恒定<strong>功率</strong>启动</td><td><code>P</code> 不变 → <code>v</code> 增大 → <code>F = P/v</code> 减小 → <code>a = (F − f)/m</code> 减小 → 当 <code>F = f</code> 时 <code>a = 0</code></td><td>全程做<strong>加速度减小的加速运动</strong>；<code>v<sub>max</sub> = P/f</code>；v–t 图斜率逐渐变小</td></tr>
+<tr><td>恒定<strong>牵引力</strong>启动</td><td><code>F</code> 不变 → <code>a</code> 不变，<code>v</code> 均匀增大 → <code>P = Fv</code> 增大到<strong>额定功率</strong> → 之后转入恒定功率，<code>F</code> 减小、<code>a</code> 减小</td><td>先<strong>匀加速</strong>、再<strong>变加速</strong>；<code>v<sub>max</sub> = P<sub>额</sub>/f</code>；v–t 图先直线后曲线</td></tr>
+</tbody>
+</table></div>
+<p><strong>3）两种启动的共同点与区别。</strong>共同点：最终都达到 <code>v<sub>max</sub> = P<sub>额</sub>/f</code>（<code>f</code> 为阻力，含摩擦与空气阻力）。区别：恒定功率启动没有匀加速段，恒定牵引力启动有匀加速段，<strong>达到最大速度的时间更长</strong>。</p>
+<p><strong>4）匀速行驶时</strong>：牵引力等于阻力，<code>P = f·v</code>；这是求阻力或求最大速度最常用的关系。</p>
+<p><strong>例11</strong>　质量 <code>m = 2 × 10³ kg</code> 的汽车，额定功率 <code>P = 60 kW</code>，行驶中所受阻力恒为 <code>f = 2 × 10³ N</code>。求它能达到的最大速度。</p>
+<blockquote class="aside">
+<p><strong>解</strong>：达到最大速度时 <code>a = 0</code>，牵引力 <code>F = f</code>，故 <code>v<sub>max</sub> = P/f = 60000/2000 = 30 m/s</code>。</p>
+</blockquote>
+<p><strong>例12</strong>　承上题，若汽车以恒定功率启动，当速度为 10 m/s 时，加速度多大？</p>
+<blockquote class="aside">
+<p><strong>解</strong>：此时牵引力 <code>F = P/v = 60000/10 = 6000 N</code>；<code>a = (F − f)/m = (6000 − 2000)/(2 × 10³) = 2 m/s²</code>。<br />
+<strong>要点</strong>：先由 <code>F = P/v</code> 求牵引力，再用牛顿第二定律求加速度——这是恒定功率启动题的标准两步。</p>
+</blockquote>
+
+<h3 id="p-ch7-3">3. 动能与动能定理（C 级，全章核心）</h3>
+<p><strong>1）动能。</strong><code>E<sub>k</sub> = (1/2)m·v²</code>，标量、<strong>状态量</strong>（只与当前速度有关），单位 J。</p>
+<p><strong>2）动能定理【必背】。</strong></p>
+<pre><code class="language-text">W<sub>总</sub> = (1/2)m·v₂² − (1/2)m·v₁² = E<sub>k2</sub> − E<sub>k1</sub>
+</code></pre>
+<p><strong>3）为什么说它是“万能工具”。</strong></p>
+<ul>
+<li>既适用于<strong>恒力</strong>，也适用于<strong>变力</strong>（变力做功直接作为 <code>W</code> 出现在等式左边，不必知道力的变化规律）；</li>
+<li>既适用于<strong>直线</strong>，也适用于<strong>曲线</strong>运动（平抛、圆周都能用）；</li>
+<li>只关心初末<strong>速率</strong>，不关心方向与中间过程，因此特别适合<strong>多过程</strong>问题。</li>
+</ul>
+<p><strong>4）应用四步。</strong></p>
+<ol>
+<li><strong>定对象、定过程</strong>：明确研究哪个物体，从哪一状态到哪一状态（可整段，也可分段）。</li>
+<li><strong>受力与做功分析</strong>：逐一判断每个力做正功、负功还是不做功，写出 <code>W</code> 的表达式（摩擦力做负功写作 <code>−fl</code>）。</li>
+<li><strong>列方程</strong>：<code>W<sub>总</sub> = ΔE<sub>k</sub></code>。</li>
+<li><strong>解并检验</strong>：速度方向另作说明（定理只给速率）。</li>
+</ol>
+<p><strong>例13</strong>　质量 2 kg 的物体从高 5 m 的斜面顶端由静止滑下，到达底端时速度为 6 m/s（<code>g</code> 取 9.8 m/s²）。求下滑过程中克服摩擦力做的功。</p>
+<blockquote class="aside">
+<p><strong>解</strong>：重力做功 <code>W<sub>G</sub> = mgh = 2 × 9.8 × 5 = 98 J</code>；动能增量 <code>ΔE<sub>k</sub> = (1/2) × 2 × 6² = 36 J</code>。<br />
+由动能定理 <code>W<sub>G</sub> + W<sub>f</sub> = ΔE<sub>k</sub></code> 得 <code>W<sub>f</sub> = 36 − 98 = −62 J</code>，即<strong>克服摩擦力做功 62 J</strong>。<br />
+<strong>要点</strong>：“克服某力做功”等于该力做功的绝对值，答题时不要把负号带进去。</p>
+</blockquote>
+
+<h3 id="p-ch7-4">4. 势能</h3>
+<p><strong>1）重力势能。</strong><code>E<sub>p</sub> = mgh</code>，与<strong>零势能面的选取</strong>有关（可正可负），但它属于<strong>物体与地球组成的系统</strong>，不是物体单独所有。</p>
+<p><strong>2）重力做功与重力势能变化【必背】。</strong></p>
+<pre><code class="language-text">W<sub>G</sub> = −(E<sub>p2</sub> − E<sub>p1</sub>) = −ΔE<sub>p</sub>
+重力做正功 → 重力势能减少；重力做负功 → 重力势能增加
+重力做功与路径无关，只由初末高度差决定
+</code></pre>
+<p><strong>3）弹性势能。</strong>发生弹性形变的物体具有弹性势能；弹簧的形变量越大，弹性势能越大。<strong>弹力做正功，弹性势能减少</strong>（与重力势能同一规律）。</p>
+<p><strong>4）功是能量转化的量度。</strong>做了多少功，就有多少能量发生了转化；反过来，某种能量的变化量一定对应某个力做的功。这就是下面“功能关系表”的依据。</p>
+
+<h3 id="p-ch7-5">5. 机械能守恒定律（C 级综合）</h3>
+<p><strong>1）机械能。</strong>机械能 = 动能 + 势能（重力势能 + 弹性势能）。</p>
+<p><strong>2）守恒条件【必背】。</strong>系统内<strong>只有重力（或弹簧弹力）做功</strong>，其他力不做功或做功为零，则系统的机械能保持不变。</p>
+<blockquote class="warning">
+<p><strong>【易错】判断看“做功的力”，不是“受哪些力”。</strong>物体受到支持力、绳的拉力并不破坏守恒——只要这些力<strong>不做功</strong>（例如光滑固定斜面的支持力、细绳的拉力始终垂直于速度），机械能依然守恒。反之，只要摩擦力做了功，机械能就不守恒，无论它多小。</p>
+</blockquote>
+<p><strong>3）三种表达式。</strong></p>
+<pre><code class="language-text">守恒式：E<sub>k1</sub> + E<sub>p1</sub> = E<sub>k2</sub> + E<sub>p2</sub>      （(1/2)mv₁² + mgh₁ = (1/2)mv₂² + mgh₂）
+转化式：ΔE<sub>k</sub> = −ΔE<sub>p</sub>                （动能增加多少，势能就减少多少）
+转移式：ΔE<sub>A</sub> = −ΔE<sub>B</sub>                （A 系统增加的机械能等于 B 系统减少的）
+</code></pre>
+<p><strong>4）常见守恒模型。</strong>自由落体、竖直上抛与下抛、沿光滑斜面（曲面）下滑、光滑轨道上的圆周运动、单摆（不计阻力）、弹簧与物体组成的系统（只有重力和弹力做功）。</p>
+<p><strong>5）不守恒时怎么办。</strong>用<strong>能量守恒</strong>或<strong>动能定理</strong>：</p>
+<pre><code class="language-text">Q = f·Δs<sub>相对</sub>        （滑动摩擦产生的内能 = 摩擦力 × 相对路程）
+</code></pre>
+<p>注意是<strong>相对路程</strong>（物体相对传送带/木板滑过的距离），不是相对位移；往返滑动时要按“路程”累加。</p>
+<p><strong>例14</strong>　小球从高 1.8 m 的光滑曲面顶端由静止滑下（<code>g</code> 取 10 m/s²），求到达底端的速度。</p>
+<blockquote class="aside">
+<p><strong>解</strong>：只有重力做功，机械能守恒：<code>mgh = (1/2)mv²</code>，<code>v = √(2gh) = √(2 × 10 × 1.8) = 6 m/s</code>。<br />
+<strong>要点</strong>：曲面对球的支持力始终垂直于速度，不做功，所以“曲面”不影响结论——这正是机械能守恒最好用的地方。</p>
+</blockquote>
+<p><strong>例15</strong>　质量 1 kg 的物块以 4 m/s 的初速度滑上一块<strong>固定不动</strong>的长木板，在木板上滑行 0.5 m 后速度变为 <code>v</code>。已知物块与木板间的摩擦力为 2 N，求产生的内能与物块的末速度。</p>
+<blockquote class="aside">
+<p><strong>解</strong>：木板不动，物块相对木板的<strong>路程</strong>与相对地面的<strong>位移</strong>都是 0.5 m。<br />
+内能 <code>Q = f·Δs<sub>相对</sub> = 2 × 0.5 = 1 J</code>；<br />
+对物块用动能定理：<code>−f·s = (1/2)mv² − (1/2)mv₀²</code>，即 <code>(1/2) × 1 × v² = 8 − 1 = 7</code>，<code>v = √14 ≈ 3.74 m/s</code>。<br />
+<strong>要点</strong>：本题两者数值恰好相同；一旦木板也在动，求内能必须用<strong>相对路程</strong>，求速度必须用<strong>对地位移</strong>，绝不能混用。</p>
+</blockquote>
+
+<h3 id="p-ch7-6">6. 实验：验证机械能守恒定律</h3>
+<p><strong>1）原理。</strong>让重物自由下落，忽略阻力时 <code>mgh = (1/2)mv²</code>，即 <code>gh = v²/2</code>。实验中<strong>不需要测质量</strong>（两边约去），只需测下落高度 <code>h</code> 与对应速度 <code>v</code>。</p>
+<p><strong>2）器材与步骤（打点计时器 + 纸带）。</strong></p>
+<ol>
+<li>固定打点计时器，纸带穿过限位孔，下端挂重物，纸带保持竖直。</li>
+<li>先接通电源、后释放纸带，打出点迹后关闭电源。</li>
+<li>选取点迹清晰的一段，取起点（速度为零或已知）与若干计数点，测出各点到起点的距离 <code>h</code>。</li>
+<li>用“某段时间内的平均速度等于中间时刻的瞬时速度”求 <code>v</code>：<code>v<sub>n</sub> = (h<sub>n+1</sub> − h<sub>n−1</sub>)/(2T)</code>。</li>
+<li>比较 <code>gh</code> 与 <code>v²/2</code>，在误差范围内相等即验证成功。</li>
+</ol>
+<p><strong>3）DIS 方案。</strong>用光电门测挡光时间求瞬时速度，用位移传感器或刻度尺测高度，同样比较 <code>gh</code> 与 <code>v²/2</code>。</p>
+<p><strong>4）误差分析。</strong>由于空气阻力与纸带摩擦，<strong>动能的增加量总略小于重力势能的减少量</strong>（<code>v²/2 &lt; gh</code>），这是正常误差，不是操作错误。若两者相差很多，检查：纸带是否竖直、是否先放电后放纸、测量点是否取在清晰处。</p>
+
+<h3 id="p-ch7-7">7. 功能关系总表（复习必备）</h3>
+<div class="table-wrap"><table style="table-layout:fixed">
+<colgroup><col style="width:34%"><col style="width:66%"></colgroup>
+<thead>
+<tr><th>做功的力</th><th>对应的能量变化</th></tr>
+</thead>
+<tbody>
+<tr><td>合外力做的功</td><td><code>W<sub>合</sub> = ΔE<sub>k</sub></code>（动能定理）</td></tr>
+<tr><td>重力做的功</td><td><code>W<sub>G</sub> = −ΔE<sub>p</sub></code>（重力势能变化）</td></tr>
+<tr><td>弹簧弹力做的功</td><td><code>W<sub>弹</sub> = −ΔE<sub>p弹</sub></code>（弹性势能变化）</td></tr>
+<tr><td>除重力、弹力外其他力做的功</td><td><code>W<sub>其他</sub> = ΔE<sub>机</sub></code>（机械能变化）</td></tr>
+<tr><td>滑动摩擦力（一对）做的总功</td><td><code>Q = f·Δs<sub>相对</sub></code>（内能增加）</td></tr>
+<tr><td>牵引力做的功</td><td>转化为机械能（<code>Pt</code> 或 <code>Fs</code>）</td></tr>
+</tbody>
+</table></div>
+<p><strong>一句话总结</strong>：<strong>“哪种能量变，就找对应的力做了多少功”</strong>——动能看合力，重力势能看重力，弹性势能看弹力，机械能看重力和弹力以外的力，内能看一对摩擦力。</p>
+
+<h2 id="p-ch8">五、第八章 近代物理初步</h2>
+<blockquote class="aside">
+<p>本章全部为 <strong>A 级</strong>（了解、识记）内容，考试以选择题和填空题为主，不涉及复杂计算。复习策略：把“经典 vs 相对论”的对照表背熟，把三个效应（时间膨胀、长度收缩、质量增大）的<strong>定性结论</strong>说清，会用比值公式做简单估算即可。</p>
+</blockquote>
+
+<h3 id="p-ch8-1">1. 经典力学的局限性</h3>
+<p><strong>1）适用范围。</strong>经典力学（牛顿运动定律 + 万有引力定律）只适用于</p>
+<ul>
+<li><strong>宏观</strong>物体（不是微观粒子）；</li>
+<li><strong>低速</strong>运动（速度远小于光速 <code>c</code>）；</li>
+<li><strong>弱引力</strong>作用（不是黑洞、中子星附近的强引力场）。</li>
+</ul>
+<p><strong>2）超出范围怎么办。</strong>高速（接近光速）运动要用<strong>相对论</strong>；微观粒子的运动要用<strong>量子力学</strong>。经典力学不是“错”了，而是在低速宏观条件下<strong>足够精确的近似</strong>。</p>
+<blockquote class="warning">
+<p><strong>【易错】</strong>“经典力学只适用于宏观低速”不等于“微观、高速现象无法研究”，而是“需要用别的理论”。另外，日常生活中的汽车、飞机、卫星都属于宏观低速（相对光速），经典力学完全适用。</p>
+</blockquote>
+
+<h3 id="p-ch8-2">2. 狭义相对论的两条基本原理</h3>
+<div class="table-wrap"><table style="table-layout:fixed">
+<colgroup><col style="width:30%"><col style="width:70%"></colgroup>
+<thead>
+<tr><th>原理</th><th>内容</th></tr>
+</thead>
+<tbody>
+<tr><td>相对性原理</td><td>在<strong>所有惯性参考系</strong>中，物理规律都是相同的（不存在特殊的“绝对静止”参考系）</td></tr>
+<tr><td>光速不变原理</td><td><strong>真空中的光速</strong>在不同的惯性参考系中都是<strong>相同的</strong>，与光源、观察者的运动状态无关</td></tr>
+</tbody>
+</table></div>
+<p><strong>为什么“光速不变”很反常</strong>：按经典的速度合成，迎着光跑应该测得更大的光速；但实验（迈克尔孙—莫雷实验等）表明无论怎么运动，测得的光速都一样。爱因斯坦把这一点作为<strong>公设</strong>接受下来，代价是“时间和空间不能再是绝对的”。</p>
+
+<h3 id="p-ch8-3">3. 三个相对论效应</h3>
+<p>设 <code>v</code> 为相对运动速度，<code>c</code> 为真空中光速，记 <code>γ = 1/√(1 − v²/c²) ≥ 1</code>（叫相对论因子）：</p>
+<div class="table-wrap"><table style="table-layout:fixed">
+<colgroup><col style="width:24%"><col style="width:38%"><col style="width:38%"></colgroup>
+<thead>
+<tr><th>效应</th><th>公式</th><th>结论</th></tr>
+</thead>
+<tbody>
+<tr><td>时间膨胀<br />（钟慢效应）</td><td><code>Δt = Δt₀/√(1 − v²/c²) = γ·Δt₀</code></td><td>运动的钟走得<strong>慢</strong>；<code>Δt₀</code> 是“与事件相对静止”的钟测得的<strong>固有时间</strong>，它<strong>最短</strong></td></tr>
+<tr><td>长度收缩<br />（尺缩效应）</td><td><code>L = L₀·√(1 − v²/c²) = L₀/γ</code></td><td>沿<strong>运动方向</strong>的长度变短，垂直方向不变；<code>L₀</code> 是相对物体静止时测得的<strong>固有长度</strong>，它<strong>最长</strong></td></tr>
+<tr><td>质量增大</td><td><code>m = m₀/√(1 − v²/c²) = γ·m₀</code></td><td><code>m₀</code> 为静止质量；速度越大质量越大，<code>v → c</code> 时 <code>m → ∞</code>，这就是<strong>物体无法被加速到光速</strong>的原因</td></tr>
+</tbody>
+</table></div>
+<blockquote class="aside">
+<p><strong>记忆法</strong>：三个公式的“根号”都在分母（时间、质量）或分子（长度），但共同点是“<strong>动的东西变慢、变短、变重</strong>”。<code>v</code> 很小时 <code>v²/c² ≈ 0</code>，<code>γ ≈ 1</code>，三个效应都可以忽略——这就是经典力学成立的条件。</p>
+</blockquote>
+<p><strong>质能方程。</strong></p>
+<pre><code class="language-text">E = m·c²        质量与能量是同一事物的两种表现形式，可相互转化
+</code></pre>
+<p>物体具有的能量与其质量成正比；质量减少 <code>Δm</code> 时释放的能量 <code>ΔE = Δm·c²</code>。核反应中“质量亏损”释放巨大能量（如核电站、太阳内部的聚变），正是这一关系的应用。</p>
+
+<h3 id="p-ch8-4">4. 经典时空观与相对论时空观</h3>
+<div class="table-wrap"><table style="table-layout:fixed">
+<colgroup><col style="width:24%"><col style="width:38%"><col style="width:38%"></colgroup>
+<thead>
+<tr><th>比较项</th><th>经典时空观（牛顿）</th><th>相对论时空观（爱因斯坦）</th></tr>
+</thead>
+<tbody>
+<tr><td>时间与空间的关系</td><td>时间、空间<strong>彼此独立</strong></td><td>时间与空间<strong>相互联系</strong>，构成“时空”</td></tr>
+<tr><td>与参考系的关系</td><td>时间、长度与参考系<strong>无关</strong>（绝对）</td><td>时间间隔、长度<strong>随参考系变化</strong>（相对）</td></tr>
+<tr><td>与物质运动的关系</td><td>与物质运动无关</td><td>与物质运动状态有关</td></tr>
+<tr><td>适用范围</td><td>低速、宏观条件下的良好近似</td><td>普遍适用（<code>v ≪ c</code> 时回到经典结论）</td></tr>
+<tr><td>同时性</td><td>“同时”是绝对的</td><td>“同时”是<strong>相对</strong>的（不同参考系判断不同）</td></tr>
+</tbody>
+</table></div>
+
+<h3 id="p-ch8-5">5. 宇宙演化常识</h3>
+<p><strong>1）大爆炸宇宙模型。</strong>宇宙起源于约 138 亿年前的一次“大爆炸”，此后一直<strong>膨胀</strong>，星系间的距离不断增大。</p>
+<p><strong>2）主要证据。</strong></p>
+<ul>
+<li><strong>谱线红移</strong>：远处星系的光谱向长波（红）方向移动，说明它们正在远离我们，且距离越远退行速度越大（哈勃定律）；</li>
+<li><strong>宇宙微波背景辐射</strong>：大爆炸留下的“余温”，温度约 2.7 K，各向均匀。</li>
+</ul>
+<p><strong>3）恒星演化（了解）。</strong>恒星由星际气体云在引力作用下收缩、升温，点燃核聚变而“发光”；质量不同的恒星最终演化为白矮星、中子星或黑洞。</p>
+<p><strong>例16</strong>　某飞船以 <code>v = 0.6c</code> 相对地球飞行。飞船上的钟走过 1 s 时，地球上测得经过多长时间？飞船上的 1 m 长尺，地球上沿运动方向测得多少米？</p>
+<blockquote class="aside">
+<p><strong>解</strong>：<code>√(1 − 0.6²) = √0.64 = 0.8</code>，<code>γ = 1/0.8 = 1.25</code>。<br />
+时间：<code>Δt = γ·Δt₀ = 1.25 × 1 = 1.25 s</code>（运动的钟慢）。<br />
+长度：<code>L = L₀/γ = 1/1.25 = 0.8 m</code>（沿运动方向收缩）。</p>
+</blockquote>
+<p><strong>例17</strong>　下列现象中，必须用相对论或量子力学解释的是：① 汽车在公路上行驶；② 电子绕原子核运动；③ 卫星绕地球运行；④ 接近光速运动的粒子质量增大。</p>
+<blockquote class="aside">
+<p><strong>解</strong>：② 属于微观粒子，需量子力学；④ 属于高速运动，需相对论；① ③ 都是宏观低速，经典力学足以精确描述。<br />
+<strong>答案</strong>：②④。</p>
+</blockquote>
+
+<h2 id="p-formula">六、公式速查</h2>
+<p>考前把这一节从头到尾默一遍，能把每条公式的“适用条件”一起说出来，才算真会。</p>
+
+<h3 id="p-formula-1">1. 运动学与平抛</h3>
+<div class="table-wrap"><table style="table-layout:fixed">
+<colgroup><col style="width:24%"><col style="width:76%"></colgroup>
+<thead>
+<tr><th>项目</th><th>公式</th></tr>
+</thead>
+<tbody>
+<tr><td>匀变速直线运动</td><td><code>v = v₀ + at</code>；<code>x = v₀t + (1/2)at²</code>；<code>v² − v₀² = 2ax</code>；<code>x = (v₀ + v)/2 · t</code></td></tr>
+<tr><td>平抛·水平</td><td><code>v<sub>x</sub> = v₀</code>；<code>x = v₀t</code></td></tr>
+<tr><td>平抛·竖直</td><td><code>v<sub>y</sub> = gt</code>；<code>y = (1/2)gt²</code></td></tr>
+<tr><td>平抛·合速度</td><td><code>v = √(v₀² + v<sub>y</sub>²)</code>；<code>tanθ = gt/v₀</code>（θ 与水平方向夹角）</td></tr>
+<tr><td>平抛·时间与射程</td><td><code>t = √(2h/g)</code>（只由高度决定）；<code>x = v₀√(2h/g)</code></td></tr>
+<tr><td>平抛·角度关系</td><td><code>tanθ = 2tanα</code>（θ 速度偏角，α 位移偏角）</td></tr>
+<tr><td>斜面平抛</td><td>落到斜面：<code>tanθ = gt/(2v₀)</code>；垂直打到斜面：<code>t = v₀/(g·tanθ)</code></td></tr>
+<tr><td>频闪照片</td><td>水平：<code>Δx</code> 相等；竖直：<code>Δy = gT²</code>；<code>v₀ = Δx/T</code></td></tr>
+</tbody>
+</table></div>
+
+<h3 id="p-formula-2">2. 圆周运动</h3>
+<div class="table-wrap"><table style="table-layout:fixed">
+<colgroup><col style="width:26%"><col style="width:74%"></colgroup>
+<thead>
+<tr><th>项目</th><th>公式</th></tr>
+</thead>
+<tbody>
+<tr><td>线速度与角速度</td><td><code>v = 2πr/T = ωr</code>；<code>ω = 2π/T = 2πn</code>；<code>f = 1/T</code></td></tr>
+<tr><td>向心加速度</td><td><code>a = v²/r = ω²r = 4π²r/T²</code></td></tr>
+<tr><td>向心力</td><td><code>F = mv²/r = mω²r = 4π²mr/T²</code></td></tr>
+<tr><td>传动</td><td>同轴：<code>ω</code> 同，<code>v ∝ r</code>；皮带/齿轮：<code>v</code> 同，<code>ω ∝ 1/r</code></td></tr>
+<tr><td>水平面临界</td><td>静摩擦型：<code>μmg = mω²r</code> → <code>ω<sub>max</sub> = √(μg/r)</code>，<code>v<sub>max</sub> = √(μgr)</code></td></tr>
+<tr><td>竖直面·绳</td><td>最高点最小速度 <code>v<sub>min</sub> = √(gr)</code>，此时 <code>mg = mv²/r</code></td></tr>
+<tr><td>竖直面·杆</td><td>最高点 <code>v<sub>min</sub> = 0</code>；<code>v &gt; √(gr)</code> 杆为拉力，<code>v &lt; √(gr)</code> 杆为支持力，<code>v = √(gr)</code> 杆作用力为零</td></tr>
+<tr><td>最低点</td><td><code>F<sub>T</sub> − mg = mv²/r</code></td></tr>
+<tr><td>拱桥 / 凹桥</td><td>凸形最高点 <code>N = mg − mv²/r</code>；凹形最低点 <code>N = mg + mv²/r</code>；<code>v = √(gr)</code> 时拱桥压力为零</td></tr>
+<tr><td>圆锥摆</td><td><code>mg·tanθ = mω²r</code>，<code>r = L·sinθ</code> → <code>T = 2π√(L·cosθ/g)</code></td></tr>
+<tr><td>火车转弯</td><td>设计速度 <code>v₀ = √(gr·tanθ)</code>（θ 为轨道倾角）</td></tr>
+</tbody>
+</table></div>
+
+<h3 id="p-formula-3">3. 万有引力与航天</h3>
+<div class="table-wrap"><table style="table-layout:fixed">
+<colgroup><col style="width:26%"><col style="width:74%"></colgroup>
+<thead>
+<tr><th>项目</th><th>公式</th></tr>
+</thead>
+<tbody>
+<tr><td>万有引力定律</td><td><code>F = G·m₁m₂/r²</code>，<code>G = 6.67 × 10⁻¹¹ N·m²/kg²</code></td></tr>
+<tr><td>开普勒第三定律</td><td><code>a³/T² = k</code>（<code>k</code> 只与中心天体有关）</td></tr>
+<tr><td>核心方程</td><td><code>G·M·m/r² = m·v²/r = m·ω²r = m(2π/T)²r = ma</code></td></tr>
+<tr><td>黄金代换</td><td><code>GM = gR²</code>；<code>g = GM/R²</code></td></tr>
+<tr><td>中心天体质量</td><td><code>M = 4π²r³/(GT²)</code></td></tr>
+<tr><td>中心天体密度</td><td><code>ρ = 3πr³/(GT²R³)</code>；近地卫星 <code>ρ = 3π/(GT²)</code>；亦可 <code>ρ = 3g/(4πGR)</code></td></tr>
+<tr><td>卫星参量</td><td><code>v = √(GM/r)</code>；<code>ω = √(GM/r³)</code>；<code>T = 2π√(r³/GM)</code>；<code>a = GM/r²</code></td></tr>
+<tr><td>第一宇宙速度</td><td><code>v₁ = √(gR) = √(GM/R) = 7.9 km/s</code></td></tr>
+<tr><td>三种宇宙速度</td><td>7.9 / 11.2 / 16.7 km/s（近地环绕 / 挣脱地球 / 挣脱太阳）</td></tr>
+<tr><td>同步卫星</td><td><code>T = 24 h</code>；在赤道正上方；<code>r = R + h</code>，<code>h ≈ 3.6 × 10⁴ km</code></td></tr>
+</tbody>
+</table></div>
+
+<h3 id="p-formula-4">4. 功与能</h3>
+<div class="table-wrap"><table style="table-layout:fixed">
+<colgroup><col style="width:26%"><col style="width:74%"></colgroup>
+<thead>
+<tr><th>项目</th><th>公式</th></tr>
+</thead>
+<tbody>
+<tr><td>功</td><td><code>W = F·l·cosθ</code>（恒力）；<code>W<sub>总</sub> = W₁ + W₂ + …</code></td></tr>
+<tr><td>功率</td><td><code>P = W/t</code>；<code>P = F·v·cosθ</code>；同向时 <code>P = Fv</code></td></tr>
+<tr><td>机车最大速度</td><td><code>v<sub>max</sub> = P<sub>额</sub>/f</code>；匀速时 <code>P = f·v</code></td></tr>
+<tr><td>动能</td><td><code>E<sub>k</sub> = (1/2)mv²</code></td></tr>
+<tr><td>动能定理</td><td><code>W<sub>总</sub> = (1/2)mv₂² − (1/2)mv₁²</code></td></tr>
+<tr><td>重力势能</td><td><code>E<sub>p</sub> = mgh</code>；<code>W<sub>G</sub> = −ΔE<sub>p</sub></code>（与路径无关）</td></tr>
+<tr><td>机械能守恒</td><td><code>E<sub>k1</sub> + E<sub>p1</sub> = E<sub>k2</sub> + E<sub>p2</sub></code>；<code>ΔE<sub>k</sub> = −ΔE<sub>p</sub></code></td></tr>
+<tr><td>摩擦生热</td><td><code>Q = f·Δs<sub>相对</sub></code>（相对路程）</td></tr>
+<tr><td>其他力做功</td><td><code>W<sub>其他</sub> = ΔE<sub>机</sub></code></td></tr>
+<tr><td>实验</td><td><code>gh = v²/2</code>（不需测质量）；<code>v<sub>n</sub> = (h<sub>n+1</sub> − h<sub>n−1</sub>)/(2T)</code></td></tr>
+</tbody>
+</table></div>
+
+<h3 id="p-formula-5">5. 相对论</h3>
+<div class="table-wrap"><table style="table-layout:fixed">
+<colgroup><col style="width:26%"><col style="width:74%"></colgroup>
+<thead>
+<tr><th>项目</th><th>公式 / 结论</th></tr>
+</thead>
+<tbody>
+<tr><td>相对论因子</td><td><code>γ = 1/√(1 − v²/c²) ≥ 1</code></td></tr>
+<tr><td>时间膨胀</td><td><code>Δt = γ·Δt₀</code>（运动的钟慢，<code>Δt₀</code> 为固有时间，最短）</td></tr>
+<tr><td>长度收缩</td><td><code>L = L₀/γ</code>（沿运动方向变短，<code>L₀</code> 为固有长度，最长）</td></tr>
+<tr><td>质量增大</td><td><code>m = γ·m₀</code>（<code>v → c</code> 时 <code>m → ∞</code>）</td></tr>
+<tr><td>质能方程</td><td><code>E = mc²</code>；<code>ΔE = Δm·c²</code></td></tr>
+</tbody>
+</table></div>
+
+<h2 id="p-models">七、典型模型与解题模板</h2>
+
+<h3 id="p-models-1">模板1　平抛（三步走）</h3>
+<ol>
+<li><strong>拆</strong>：水平匀速 <code>x = v₀t</code>；竖直自由落体 <code>y = (1/2)gt²</code>。两方向共用同一个 <code>t</code>。</li>
+<li><strong>找 <code>t</code></strong>：一般由竖直方向求 <code>t = √(2h/g)</code>；若题给水平位移，则由 <code>t = x/v₀</code> 求。</li>
+<li><strong>合成</strong>：速度 <code>v = √(v₀² + (gt)²)</code>、方向 <code>tanθ = gt/v₀</code>；涉及斜面时用“位移沿斜面”或“速度垂直斜面”列式，不必算具体位移。</li>
+</ol>
+
+<h3 id="p-models-2">模板2　竖直面内的圆周运动（四步）</h3>
+<ol>
+<li><strong>判模型</strong>：轻绳、圆轨道内侧 → 绳模型（<code>v<sub>min</sub> = √(gr)</code>）；轻杆、圆管、双轨道 → 杆模型（<code>v<sub>min</sub> = 0</code>）。</li>
+<li><strong>定临界</strong>：先算出 <code>√(gr)</code>，把题给速度与它比较，判断“能否通过”“杆是拉还是顶”。</li>
+<li><strong>列向心方程</strong>：最高点、最低点分别写“指向圆心的合力 = <code>mv²/r</code>”，注意合力方向决定各项的正负。</li>
+<li><strong>要速度就用能量</strong>：从最高点到最低点（或反之）用机械能守恒或动能定理，避免解复杂的运动学。</li>
+</ol>
+
+<h3 id="p-models-3">模板3　求天体质量与密度（两条思路）</h3>
+<pre><code class="language-text">题目给了什么？
+├─ 卫星的 r 与 T ──────→ M = 4π²r³/(GT²)，再除以体积求 ρ
+├─ 星球表面 g 与 R ────→ GM = gR² → M = gR²/G，ρ = 3g/(4πGR)
+└─ 近地卫星的 T ───────→ ρ = 3π/(GT²)（r ≈ R）
+</code></pre>
+<p><strong>提醒</strong>：只能求<strong>中心天体</strong>的质量；<code>r</code> 是轨道半径（含星球半径），不是离地高度。</p>
+
+<h3 id="p-models-4">模板4　卫星参量比较（一句话 + 一张表）</h3>
+<ol>
+<li>先比较<strong>轨道半径</strong> <code>r</code>（题目常以“高度”“周期”“速度”间接给出）。</li>
+<li>套“<strong>高轨低速大周期</strong>”：<code>r</code> 大 → <code>v</code> 小、<code>ω</code> 小、<code>a</code> 小、<code>T</code> 大、机械能大。</li>
+<li>若涉及变轨：同一位置加速度相同，加速抬轨、减速降轨，稳定后高轨速度反而小。</li>
+</ol>
+
+<h3 id="p-models-5">模板5　机车启动（三式定全程）</h3>
+<pre><code class="language-text">① 牵引力：F = P/v（恒定功率时用）
+② 牛顿第二定律：F − f = ma
+③ 最大速度：a = 0 → F = f → v_max = P_额/f
+</code></pre>
+<p>恒定功率启动：全程 <code>a</code> 减小；恒定牵引力启动：先匀加速（<code>a</code> 不变、<code>P</code> 增大）到额定功率，再变加速。求“某时刻加速度”一定先由 <code>P = Fv</code> 求 <code>F</code>。</p>
+
+<h3 id="p-models-6">模板6　多过程问题（动能定理五步）</h3>
+<ol>
+<li><strong>画过程图</strong>：标出每个阶段的起点、终点与关键高度。</li>
+<li><strong>选全程或分段</strong>：能一步到位的用全程（初态到末态），需要求中间量的分段。</li>
+<li><strong>数功</strong>：重力 <code>mgh</code>（看高度差）、摩擦力 <code>−fl</code>（<code>l</code> 为路程）、牵引力 <code>Pt</code> 或 <code>Fs</code>、弹力看形变量。</li>
+<li><strong>写方程</strong>：<code>W<sub>总</sub> = ΔE<sub>k</sub></code>。</li>
+<li><strong>核对</strong>：能量是否“有去处”（摩擦生热 <code>Q = f·Δs<sub>相对</sub></code>），单位是否统一。</li>
+</ol>
+
+<h3 id="p-models-7">模板7　机械能是否守恒（三问）</h3>
+<ol>
+<li><strong>问一</strong>：过程中有哪些力做功？（只列做功的力，不做功的力不算）</li>
+<li><strong>问二</strong>：除重力、弹簧弹力外，还有没有别的力做功？（有 → 不守恒）</li>
+<li><strong>问三</strong>：有没有其他形式的能参与转化？（有摩擦生热、有电机输入 → 用能量守恒而非机械能守恒）</li>
+</ol>
+<p>三问都过关才写 <code>E₁ = E₂</code>；否则改用动能定理或“能量守恒 + 摩擦生热”。</p>
+
+<h2 id="p-errors">八、易错点清单</h2>
+<blockquote class="warning">
+<p><strong>【易错①】“曲线运动一定是变速运动”被误读为“一定是变加速运动”</strong>：平抛是匀变速曲线运动（<code>a = g</code> 恒定），只有匀速圆周运动才是变加速。</p>
+<p><strong>【易错②】平抛落地时间被初速度影响</strong>：<code>t = √(2h/g)</code> 只由高度决定；初速度只影响水平射程 <code>x = v₀t</code>。</p>
+<p><strong>【易错③】把“向心力”当成一个单独的力画进受力图</strong>：向心力是效果力，由重力、弹力、摩擦力的合力（或某个分力）提供，受力分析时不能多加一个力。</p>
+<p><strong>【易错④】误以为“匀速圆周运动合力为零”</strong>：速率不变但方向在变，合力必须指向圆心、大小 <code>mv²/r</code>；合力为零就只能做匀速直线运动。</p>
+<p><strong>【易错⑤】竖直面绳、杆模型的临界条件混用</strong>：绳模型最高点 <code>v<sub>min</sub> = √(gr)</code>，杆模型 <code>v<sub>min</sub> = 0</code>；杆模型还要判“拉”还是“顶”。</p>
+<p><strong>【易错⑥】拱桥压力写成 <code>N = mg + mv²/r</code></strong>：凸形桥是“重力减去向心力”，<code>N = mg − mv²/r</code>；凹形桥才是加号。</p>
+<p><strong>【易错⑦】卫星变轨方向搞反</strong>：<strong>加速 → 离心 → 升高轨道</strong>；<strong>减速 → 近心 → 降低轨道</strong>。稳定运行后，高轨速度反而更小（高轨低速）。</p>
+<p><strong>【易错⑧】同步卫星把“离地高度”当成轨道半径</strong>：<code>r = R + h</code>，所有 <code>v²/r</code>、<code>GM/r²</code> 里的 <code>r</code> 都是轨道半径。</p>
+<p><strong>【易错⑨】开普勒第三定律的 <code>k</code> 与行星有关</strong>：<code>a³/T² = k</code> 中的 <code>k</code> 只与<strong>中心天体质量</strong>有关，绕不同中心天体的系统 <code>k</code> 不同。</p>
+<p><strong>【易错⑩】第一宇宙速度的两个“最”说不清</strong>：它既是圆轨道的<strong>最大环绕速度</strong>（轨道越低速度越大，极限在近地），又是把物体送入轨道的<strong>最小发射速度</strong>。</p>
+<p><strong>【易错⑪】把 <code>W = Fl·cosθ</code> 用于变力</strong>：该式只适用于恒力；变力做功要用 <code>F–x</code> 图像面积、平均力法或动能定理。</p>
+<p><strong>【易错⑫】用“受哪些力”判断机械能守恒</strong>：应看“哪些力<strong>做功</strong>”。受支持力、绳拉力但不做功时，机械能仍守恒。</p>
+<p><strong>【易错⑬】“合外力做功为零”推出“合外力为零”或“位移为零”</strong>：只能推出<strong>动能不变</strong>；合外力可以不为零（如匀速圆周运动，合外力做功为零但合力不为零）。</p>
+<p><strong>【易错⑭】<code>P = Fv</code> 不分方向</strong>：严格写法是 <code>P = Fv·cosθ</code>；只有力与速度同向时才简化为 <code>P = Fv</code>。恒定功率时讨论牵引力用 <code>F = P/v</code>。</p>
+<p><strong>【易错⑮】摩擦生热用“对地位移”</strong>：<code>Q = f·Δs<sub>相对</sub></code> 必须用<strong>相对路程</strong>；求速度、求功才用对地位移。</p>
+<p><strong>【易错⑯】重力势能的正负与零势能面</strong>：<code>E<sub>p</sub> = mgh</code> 中的 <code>h</code> 是相对<strong>零势能面</strong>的高度，零势能面可任选；但重力<strong>做功</strong>与零势能面的选取无关。</p>
+<p><strong>【易错⑰】相对论的“固有量”记反</strong>：固有时间 <code>Δt₀</code> 最<strong>短</strong>、固有长度 <code>L₀</code> 最<strong>长</strong>；运动中测得的时间变长、长度变短。</p>
+<p><strong>【易错⑱】实验“验证机械能守恒”多测质量</strong>：<code>mgh = (1/2)mv²</code> 两边质量约去，测质量既没必要也引入误差；只需测 <code>h</code> 与 <code>v</code>。</p>
+</blockquote>
+
+<h2 id="p-review">九、复盘清单</h2>
+<p>逐条自测：能不看书写出公式、说出条件、举出实例，才算过关。卡住的回到对应小节。</p>
+<ul>
+<li class="task-item">说出曲线运动的速度方向、做曲线运动的条件，并判断合力方向与轨迹凹侧的关系。</li>
+<li class="task-item">用“合力与速度夹角”判断速率是增大、减小还是不变，并各举一例。</li>
+<li class="task-item">说明合运动与分运动的等时性、独立性、等效性，判断两个分运动合成后的运动性质。</li>
+<li class="task-item">解决小船渡河的“最短时间”与“最短位移”两类问题（含 <code>v<sub>船</sub> &lt; v<sub>水</sub></code> 的情形）。</li>
+<li class="task-item">用绳（杆）牵连模型处理“沿绳方向速度分量相等”的问题。</li>
+<li class="task-item">默写平抛的六个公式，说明飞行时间、水平射程各由什么决定。</li>
+<li class="task-item">证明 <code>tanθ = 2tanα</code>，并说明“速度反向延长线过水平位移中点”。</li>
+<li class="task-item">处理“落到斜面”与“垂直打到斜面”两类平抛问题。</li>
+<li class="task-item">用频闪照片数据（<code>Δx</code> 相等、<code>Δy = gT²</code>）求初速度。</li>
+<li class="task-item">默写 <code>v、ω、T、f、a、F</code> 的换算关系，处理同轴与皮带传动问题。</li>
+<li class="task-item">说明匀速圆周运动为什么是变加速运动，画出一个周期的速度与加速度方向变化。</li>
+<li class="task-item">对转盘、圆锥摆、圆锥筒、火车转弯四种情境做受力分析，指出谁提供向心力。</li>
+<li class="task-item">写出水平面静摩擦型临界条件，求最大角速度与最大线速度。</li>
+<li class="task-item">区分绳模型与杆模型，求最高点最小速度，并判断杆是“拉”还是“顶”。</li>
+<li class="task-item">用 <code>N = mg − mv²/r</code>、<code>N = mg + mv²/r</code> 分析拱桥与凹桥，求“完全失重”的速度。</li>
+<li class="task-item">说出离心运动的条件，举出两个应用与两个防止的实例。</li>
+<li class="task-item">默写开普勒三定律，说明 <code>k</code> 由什么决定。</li>
+<li class="task-item">默写万有引力定律，说出适用条件与 <code>G</code> 的测定者。</li>
+<li class="task-item">用“万有引力 = 向心力”与“黄金代换”两条思路解题，并说明各自适用场景。</li>
+<li class="task-item">由 <code>r、T</code> 求中心天体质量与密度，说明近地卫星的简化结论。</li>
+<li class="task-item">默写卫星四个参量随 <code>r</code> 的变化，解释“高轨低速大周期”。</li>
+<li class="task-item">说出三种宇宙速度的数值与含义，说明第一宇宙速度的两个“最”。</li>
+<li class="task-item">说出同步卫星的五个“一定”，并计算其轨道半径与离地高度关系。</li>
+<li class="task-item">解释变轨的原理与操作，比较变轨前后同一点的速度、加速度与机械能。</li>
+<li class="task-item">判断功的正负，计算总功，说明摩擦力做正功、负功、不做功的实例。</li>
+<li class="task-item">用图像法、平均力法、动能定理求变力做功。</li>
+<li class="task-item">默写功率两式，完整分析机车两种启动方式并求最大速度与瞬时加速度。</li>
+<li class="task-item">默写动能定理，说明它为什么适用于变力、曲线与多过程问题。</li>
+<li class="task-item">说明重力做功与路径无关，写出 <code>W<sub>G</sub> = −ΔE<sub>p</sub></code> 并解释符号。</li>
+<li class="task-item">用三种表达式写机械能守恒，判断一个过程是否守恒并说明理由。</li>
+<li class="task-item">用 <code>Q = f·Δs<sub>相对</sub></code> 计算摩擦生热，处理“传送带/木板 + 滑块”问题。</li>
+<li class="task-item">说出“验证机械能守恒”实验的原理、步骤、为何不需测质量、误差偏向哪一边。</li>
+<li class="task-item">默写功能关系总表（合力、重力、弹力、其他力、摩擦力各对应哪种能量变化）。</li>
+<li class="task-item">说出经典力学的适用范围，判断某现象该用经典力学、相对论还是量子力学。</li>
+<li class="task-item">默写狭义相对论两条基本原理与三个效应公式，说明固有时间最短、固有长度最长。</li>
+<li class="task-item">用 <code>E = mc²</code> 解释质量亏损与核能释放。</li>
+<li class="task-item">对比经典时空观与相对论时空观（时间空间关系、与参考系关系、同时性）。</li>
+<li class="task-item">说出大爆炸宇宙模型的两条主要证据。</li>
+</ul>
+
+<h2 id="p-src">十、整理说明</h2>
+<ul>
+<li><strong>内容来源</strong>：<code>temp</code> 目录下的《上海高一物理下学期知识点整理.txt》（沪教版新教材必修第二册，第五—八章）。原稿是纲要式条目，本页在此基础上补全了公式推导、适用条件、受力分析、图像描述、17 道例题与答案、易错点清单与复盘清单。</li>
+<li><strong>教材依据</strong>：上海现行沪教版新教材《普通高中教科书·物理·必修第二册》第五章 曲线运动、第六章 万有引力与航天、第七章 机械能守恒定律、第八章 近代物理初步。个别学校进度较快会提前接触必修第三册（静电场），本页不涉及。</li>
+<li><strong>标记说明</strong>：章标题后的 A / B / C 表示学业要求层级（A 了解识记、B 理解、C 综合应用）；【必背】为必须会写会用的内容；【拓展】为帮助理解与解题的补充（如变力做功三法、双星模型、绳船牵连模型），不属教材正文必学范围；【易错】为高频失分点。</li>
+<li><strong>数据口径</strong>：<code>g</code> 默认取 <code>9.8 m/s²</code>，例题中为便于计算有个别取 <code>10 m/s²</code> 的地方已在题中注明；第一宇宙速度取 <code>7.9 km/s</code>，同步卫星离地高度取 <code>3.6 × 10⁴ km</code>，均为教材通用近似值。</li>
+<li><strong>页面样式</strong>：沿用《chemistry-g10-s1-framework.html》的版式——左侧目录、信息框、分节表格、易错框、复盘清单，支持 A4 打印（浏览器打印时自动隐藏目录与回顶按钮）。</li>
+</ul>
+
+        </article>
+        <footer class="doc-footer">
+          <span>原文件：上海高一物理下学期知识点整理.txt</span>
+          <span>离线单文件 HTML · 目录与样式已内嵌 · 支持 A4 打印</span>
+        </footer>
+      </div>
+    </main>
+  </div>
+  <a class="to-top" href="#top" aria-label="返回顶部" title="返回顶部">↑</a>
+</body>
+</html>

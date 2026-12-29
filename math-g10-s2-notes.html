@@ -1,0 +1,1754 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="沪教版必修第二册（第6—9章）知识点梳理：三角、三角函数、平面向量、复数，含公式速查、解题模板、易错点与复盘清单。">
+  <meta name="source-markdown" content="上海高一数学下学期知识点整理.txt">
+  <title>上海高一数学下学期知识点梳理｜沪教版必修第二册</title>
+  <style>
+
+:root {
+  --ink: #243744;
+  --ink-soft: #4c6270;
+  --heading: #123b4b;
+  --teal: #0c6d75;
+  --teal-bright: #2197a0;
+  --teal-pale: #eaf6f6;
+  --amber: #d98217;
+  --amber-pale: #fff7eb;
+  --line: #d8e4e9;
+  --paper: #ffffff;
+  --bg: #edf3f6;
+  --code-bg: #102a38;
+  --code-ink: #e9f5f7;
+  --shadow: 0 24px 70px rgba(21, 57, 76, 0.12);
+  --radius: 22px;
+}
+
+* { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 20px;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at 8% 4%, rgba(44, 151, 160, 0.17), transparent 30rem),
+    radial-gradient(circle at 96% 10%, rgba(235, 159, 65, 0.12), transparent 28rem),
+    var(--bg);
+  background-attachment: fixed;
+  font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC",
+    "Source Han Sans SC", "Segoe UI", system-ui, -apple-system, sans-serif;
+  font-size: 16px;
+  line-height: 1.86;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+a {
+  color: #0a6874;
+  text-decoration: none;
+  transition: color 0.15s ease, background-color 0.15s ease;
+}
+a:hover { color: #074b55; text-decoration: underline; }
+a:focus-visible, summary:focus-visible {
+  outline: 3px solid rgba(31, 143, 154, 0.42);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+.skip-link {
+  position: fixed;
+  top: -80px;
+  left: 18px;
+  z-index: 100;
+  padding: 10px 16px;
+  color: #fff;
+  background: #0d5964;
+  border-radius: 0 0 10px 10px;
+}
+.skip-link:focus { top: 0; }
+
+.layout {
+  display: grid;
+  grid-template-columns: 292px minmax(0, 1fr);
+  gap: 28px;
+  width: min(1540px, 100%);
+  margin: 0 auto;
+  padding: 26px;
+}
+
+/* ---------- Sidebar / contents ---------- */
+.sidebar {
+  position: sticky;
+  top: 26px;
+  align-self: start;
+  max-height: calc(100vh - 52px);
+  overflow: auto;
+  padding: 24px 18px 22px;
+  color: #e8f5f7;
+  background:
+    radial-gradient(circle at 100% 0%, rgba(66, 201, 196, 0.18), transparent 16rem),
+    linear-gradient(155deg, #123b50 0%, #0c4a54 58%, #0d5960 100%);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: var(--radius);
+  box-shadow: 0 20px 50px rgba(14, 53, 70, 0.23);
+  scrollbar-width: thin;
+  scrollbar-color: rgba(210, 240, 242, 0.33) transparent;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #fff;
+  text-decoration: none;
+}
+.brand:hover { color: #fff; text-decoration: none; }
+.brand-mark {
+  display: grid;
+  place-items: center;
+  flex: 0 0 48px;
+  width: 48px;
+  height: 48px;
+  color: #0c4650;
+  background: linear-gradient(145deg, #f7dfb1, #efb85f);
+  border-radius: 15px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.66);
+  font-size: 1.45rem;
+  font-weight: 800;
+  line-height: 1;
+}
+.brand-copy { display: flex; flex-direction: column; line-height: 1.45; }
+.brand-copy strong { color: #fff; font-size: 1.06rem; letter-spacing: 0.04em; }
+.brand-copy small { color: #a9d5d9; font-size: 0.77rem; letter-spacing: 0.08em; }
+
+.toc-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 26px 6px 10px;
+  color: #9ad3d6;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+}
+.toc-label::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: rgba(186, 228, 231, 0.2);
+}
+
+.toc ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.toc > ul > li { margin: 3px 0; }
+.toc > ul > li > a {
+  color: #f1fbfc;
+  font-size: 0.91rem;
+  font-weight: 650;
+}
+.toc ul ul {
+  margin: 2px 0 9px 9px;
+  padding-left: 9px;
+  border-left: 1px solid rgba(181, 226, 230, 0.19);
+}
+.toc ul ul li { margin: 0; }
+.toc ul ul a {
+  display: block;
+  padding: 4px 8px;
+  color: #b9dce0;
+  border-radius: 7px;
+  font-size: 0.82rem;
+  line-height: 1.55;
+}
+.toc a {
+  display: block;
+  padding: 5px 8px;
+  color: #d9eef1;
+  border-radius: 7px;
+  text-decoration: none;
+}
+.toc a:hover {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.1);
+  text-decoration: none;
+}
+
+.mobile-toc {
+  display: none;
+  margin: 0 0 14px;
+  color: var(--heading);
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(21, 57, 76, 0.07);
+}
+.mobile-toc summary {
+  padding: 13px 17px;
+  cursor: pointer;
+  font-weight: 700;
+  list-style-position: inside;
+}
+.mobile-toc .toc {
+  max-height: 56vh;
+  overflow: auto;
+  margin: 0;
+  padding: 4px 16px 17px;
+}
+.mobile-toc .toc ul ul a { color: #315868; }
+.mobile-toc .toc > ul > li > a { color: var(--heading); }
+.mobile-toc .toc ul ul { border-left-color: #c8dfe2; }
+
+/* ---------- Main sheet ---------- */
+.sheet {
+  position: relative;
+  min-width: 0;
+  overflow: hidden;
+  padding: 54px clamp(24px, 5vw, 72px) 48px;
+  background: var(--paper);
+  border: 1px solid rgba(208, 224, 231, 0.86);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+.sheet::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 6px;
+  background: linear-gradient(90deg, #0b5965, #2c9da5 46%, #e7aa4f);
+}
+
+article { min-width: 0; }
+
+article > h1 {
+  margin: 0.15em 0 0.68em;
+  color: #0f3445;
+  font-size: clamp(2rem, 4.3vw, 3.05rem);
+  font-weight: 800;
+  letter-spacing: 0.01em;
+  line-height: 1.28;
+}
+article > h1::after {
+  content: "";
+  display: block;
+  width: 78px;
+  height: 5px;
+  margin-top: 22px;
+  background: linear-gradient(90deg, #16818c, #e7a33e);
+  border-radius: 999px;
+}
+
+article h2 {
+  margin: 3.25rem 0 1.2rem;
+  padding-bottom: 0.52rem;
+  color: #0d5260;
+  border-bottom: 2px solid #b7d9de;
+  font-size: clamp(1.52rem, 2.3vw, 1.9rem);
+  font-weight: 750;
+  letter-spacing: 0.015em;
+  line-height: 1.42;
+  scroll-margin-top: 18px;
+}
+article h3 {
+  margin: 2.55rem 0 1rem;
+  padding-left: 0.8rem;
+  color: #124f5e;
+  border-left: 5px solid #24929c;
+  font-size: 1.38rem;
+  font-weight: 750;
+  line-height: 1.48;
+  scroll-margin-top: 18px;
+}
+article h4 {
+  margin: 2.08rem 0 0.72rem;
+  color: #1c5368;
+  font-size: 1.1rem;
+  font-weight: 750;
+  line-height: 1.55;
+  scroll-margin-top: 18px;
+}
+article p { margin: 0.85em 0; }
+article strong { color: #163b4c; font-weight: 750; }
+article hr {
+  margin: 2.3rem 0;
+  border: 0;
+  border-top: 1px solid var(--line);
+}
+
+article ul, article ol {
+  margin: 0.68em 0;
+  padding-left: 1.75em;
+}
+article li { margin: 0.32em 0; padding-left: 0.12em; }
+article li > ul, article li > ol { margin-top: 0.25em; margin-bottom: 0.25em; }
+article ul > li::marker { color: #14808b; }
+article ol > li::marker { color: #0f7380; font-weight: 700; }
+
+/* ---------- Callouts ---------- */
+blockquote {
+  margin: 1.45rem 0;
+  padding: 1.05rem 1.3rem;
+  color: #274d59;
+  background: #eff8f8;
+  border-left: 4px solid #3a9ca7;
+  border-radius: 0 13px 13px 0;
+}
+blockquote > p:first-child { margin-top: 0; }
+blockquote > p:last-child { margin-bottom: 0; }
+
+blockquote.lead {
+  background: linear-gradient(90deg, #edf7f8, #f7fbfc);
+  border-left-color: #208b96;
+  font-weight: 550;
+}
+blockquote.warning {
+  color: #593b17;
+  background: linear-gradient(100deg, #fff7ea, #fffaf3);
+  border-left-color: #dd851f;
+}
+blockquote.warning strong { color: #a5520a; }
+blockquote.aside {
+  color: #425c69;
+  background: #f4f8fa;
+  border-left-color: #769eac;
+  font-size: 0.95rem;
+}
+blockquote.meta {
+  margin: 0 0 1.8rem;
+  padding: 1.4rem 1.55rem;
+  color: #e7f5f7;
+  background:
+    radial-gradient(circle at 100% 0%, rgba(67, 193, 190, 0.24), transparent 17rem),
+    linear-gradient(135deg, #123b50, #0d6069);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-left: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 15px;
+  box-shadow: 0 12px 28px rgba(16, 63, 77, 0.17);
+}
+blockquote.meta strong { color: #ffd99d; }
+
+/* ---------- Code ---------- */
+code {
+  padding: 0.12em 0.4em;
+  color: #125a65;
+  background: #edf6f7;
+  border: 1px solid #d8e9eb;
+  border-radius: 5px;
+  font-family: "Cascadia Mono", Consolas, "SFMono-Regular", Menlo, "Microsoft YaHei", monospace;
+  font-size: 0.93em;
+  overflow-wrap: anywhere;
+}
+pre {
+  margin: 1.15rem 0 1.4rem;
+  padding: 1.15rem 1.35rem;
+  overflow-x: auto;
+  color: var(--code-ink);
+  background:
+    radial-gradient(circle at 100% 0%, rgba(46, 163, 166, 0.14), transparent 18rem),
+    var(--code-bg);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 14px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  font-size: 0.92rem;
+  line-height: 1.68;
+  tab-size: 4;
+}
+pre code {
+  padding: 0;
+  color: inherit;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  font-size: inherit;
+  overflow-wrap: normal;
+}
+
+/* ---------- Tables ---------- */
+.table-wrap {
+  margin: 1.15rem 0 1.55rem;
+  overflow-x: auto;
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  background: #fff;
+  scrollbar-width: thin;
+  scrollbar-color: #aacbd0 #eff5f6;
+}
+table {
+  width: 100%;
+  min-width: 620px;
+  border-collapse: collapse;
+  font-size: 0.94rem;
+  line-height: 1.7;
+}
+thead th {
+  padding: 0.74rem 0.9rem;
+  color: #fff;
+  background: #14515e;
+  border-right: 1px solid rgba(255, 255, 255, 0.14);
+  font-weight: 700;
+  letter-spacing: 0.025em;
+  text-align: left;
+  white-space: nowrap;
+}
+thead th:last-child { border-right: 0; }
+tbody td {
+  padding: 0.7rem 0.9rem;
+  vertical-align: top;
+  border-top: 1px solid #dce8ed;
+  border-right: 1px solid #e9f0f3;
+}
+tbody td:last-child { border-right: 0; }
+tbody tr:nth-child(even) { background: #f8fbfc; }
+tbody tr:hover { background: #eef8f9; }
+tbody td:first-child { color: #17475a; font-weight: 650; }
+td code { white-space: normal; }
+
+/* ---------- Review checklist ---------- */
+li.task-item {
+  position: relative;
+  margin: 0.48em 0;
+  padding-left: 1.85em;
+  list-style: none;
+}
+li.task-item::before {
+  content: "";
+  position: absolute;
+  top: 0.48em;
+  left: 0;
+  width: 1.05em;
+  height: 1.05em;
+  background: #fff;
+  border: 2px solid #29929c;
+  border-radius: 4px;
+  box-shadow: inset 0 0 0 2px #fff;
+}
+
+/* ---------- Footer / floating control ---------- */
+.doc-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px 20px;
+  margin-top: 3.2rem;
+  padding-top: 1.15rem;
+  color: #718692;
+  border-top: 1px solid var(--line);
+  font-size: 0.8rem;
+  line-height: 1.7;
+}
+.to-top {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 20;
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  color: #fff;
+  background: #0d6570;
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  border-radius: 50%;
+  box-shadow: 0 8px 24px rgba(15, 82, 94, 0.26);
+  font-size: 1.24rem;
+  line-height: 1;
+  text-decoration: none;
+}
+.to-top:hover {
+  color: #fff;
+  background: #0a515b;
+  text-decoration: none;
+  transform: translateY(-1px);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1120px) {
+  .layout {
+    display: block;
+    width: min(1080px, 100%);
+    padding: 16px;
+  }
+  .sidebar { display: none; }
+  .mobile-toc { display: block; }
+  .sheet { padding: 42px clamp(20px, 5vw, 52px) 40px; }
+  .to-top { right: 15px; bottom: 15px; width: 42px; height: 42px; }
+}
+
+@media (max-width: 600px) {
+  body { font-size: 15px; line-height: 1.82; }
+  .layout { padding: 10px; }
+  .sheet { padding: 34px 18px 32px; border-radius: 17px; }
+  article > h1 { font-size: 1.86rem; }
+  article h2 { font-size: 1.42rem; margin-top: 2.65rem; }
+  article h3 { font-size: 1.2rem; }
+  article h4 { font-size: 1.04rem; }
+  blockquote { padding: 0.92rem 1rem; }
+  blockquote.meta { padding: 1.1rem 1.1rem; }
+  pre { padding: 1rem; font-size: 0.84rem; }
+  table { font-size: 0.9rem; }
+  .mobile-toc { border-radius: 12px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  a, .to-top { transition: none; }
+}
+
+/* ---------- Print ---------- */
+@media print {
+  @page { size: A4; margin: 15mm 13mm; }
+  html { scroll-behavior: auto; }
+  body {
+    color: #172b35;
+    background: #fff;
+    font-family: "Microsoft YaHei", "SimSun", sans-serif;
+    font-size: 10.5pt;
+    line-height: 1.65;
+  }
+  .layout { display: block; width: auto; padding: 0; }
+  .sidebar, .mobile-toc, .to-top, .skip-link { display: none !important; }
+  .sheet {
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    overflow: visible;
+  }
+  .sheet::before { display: none; }
+  article > h1 { margin-top: 0; font-size: 23pt; }
+  article > h1::after { margin-top: 10px; height: 3px; }
+  article h2 { margin-top: 1.55em; font-size: 16pt; break-after: avoid; }
+  article h3 { margin-top: 1.35em; font-size: 13pt; break-after: avoid; }
+  article h4 { margin-top: 1.1em; font-size: 11pt; break-after: avoid; }
+  article p, article li { orphans: 3; widows: 3; }
+  article a { color: inherit; text-decoration: none; }
+  blockquote { padding: 0.65em 0.9em; break-inside: avoid; }
+  blockquote.meta { color: #172b35; background: #f0f6f7; border: 1px solid #b9d3d7; box-shadow: none; }
+  blockquote.meta strong { color: #174a59; }
+  blockquote.warning { background: #fff8ee; }
+  code { color: #164b55; background: #f2f6f7; }
+  pre {
+    overflow: visible;
+    color: #17323f;
+    background: #f3f7f8;
+    border: 1px solid #c9dce1;
+    box-shadow: none;
+    font-size: 8.5pt;
+    break-inside: avoid;
+  }
+  pre code { white-space: pre-wrap; overflow-wrap: anywhere; }
+  .table-wrap { overflow: visible; border-radius: 0; break-inside: auto; }
+  table { min-width: 0; font-size: 8.7pt; line-height: 1.55; }
+  thead { display: table-header-group; }
+  thead th { color: #17323f; background: #e7f1f3; border: 1px solid #bfd3d9; white-space: normal; }
+  tbody td { border-color: #d5e1e5; padding: 0.42em 0.5em; }
+  tbody tr:nth-child(even) { background: #f8fbfc; }
+  tbody tr:hover { background: inherit; }
+  tr { break-inside: avoid; }
+  .doc-footer { margin-top: 2em; }
+  .doc-footer, .to-top { display: none !important; }
+}
+
+  </style>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d6570'/%3E%3Ctext x='32' y='46' font-size='34' text-anchor='middle' fill='%23ffffff' font-family='Georgia,serif'%3E%E2%88%91%3C/text%3E%3C/svg%3E">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">跳到正文</a>
+  <div class="layout">
+    <aside class="sidebar">
+      <a class="brand" href="#top" aria-label="返回页面顶部">
+        <span class="brand-mark" aria-hidden="true">数</span>
+        <span class="brand-copy"><strong>数学知识点梳理</strong><small>沪教版 · 必修第二册</small></span>
+      </a>
+      <div class="toc-label">目录</div>
+      <nav class="toc" aria-label="章节目录"><ul>
+<li><a href="#m-map">一、学习地图</a>
+<ul>
+<li><a href="#m-map-1">1. 四章之间的关系</a></li>
+<li><a href="#m-map-2">2. 章节—考点—常见题型对照</a></li>
+<li><a href="#m-map-3">3. 复习顺序建议</a></li>
+</ul>
+</li>
+<li><a href="#m-ch6">二、第6章 三角</a>
+<ul>
+<li><a href="#m-ch6-1">1. 任意角及其度量</a></li>
+<li><a href="#m-ch6-2">2. 任意角的正弦、余弦、正切、余切</a></li>
+<li><a href="#m-ch6-3">3. 同角三角函数的基本关系</a></li>
+<li><a href="#m-ch6-4">4. 诱导公式</a></li>
+<li><a href="#m-ch6-5">5. 已知三角函数值求角</a></li>
+<li><a href="#m-ch6-6">6. 两角和与差、二倍角公式</a></li>
+<li><a href="#m-ch6-7">7. 三角恒等变换的四条思路</a></li>
+<li><a href="#m-ch6-8">8. 正弦定理与余弦定理</a></li>
+<li><a href="#m-ch6-9">9. 解三角形的实际应用</a></li>
+</ul>
+</li>
+<li><a href="#m-ch7">三、第7章 三角函数</a>
+<ul>
+<li><a href="#m-ch7-1">1. 正弦函数的图像与性质</a></li>
+<li><a href="#m-ch7-2">2. 余弦函数的图像与性质</a></li>
+<li><a href="#m-ch7-3">3. 正切函数</a></li>
+<li><a href="#m-ch7-4">4. 函数 y = A·sin(ωx + φ)（A &gt; 0，ω &gt; 0）</a></li>
+<li><a href="#m-ch7-5">5. 周期性、奇偶性与对称性的综合判断</a></li>
+</ul>
+</li>
+<li><a href="#m-ch8">四、第8章 平面向量</a>
+<ul>
+<li><a href="#m-ch8-1">1. 向量的概念</a></li>
+<li><a href="#m-ch8-2">2. 线性运算</a></li>
+<li><a href="#m-ch8-3">3. 向量的坐标表示</a></li>
+<li><a href="#m-ch8-4">4. 向量的数量积（内积）</a></li>
+<li><a href="#m-ch8-5">5. 向量的应用</a></li>
+</ul>
+</li>
+<li><a href="#m-ch9">五、第9章 复数</a>
+<ul>
+<li><a href="#m-ch9-1">1. 复数的概念与分类</a></li>
+<li><a href="#m-ch9-2">2. 复数的四则运算</a></li>
+<li><a href="#m-ch9-3">3. 复数的几何意义</a></li>
+<li><a href="#m-ch9-4">4. 实系数一元二次方程</a></li>
+<li><a href="#m-ch9-5">5. 复数的三角形式（选学）</a></li>
+</ul>
+</li>
+<li><a href="#m-formula">六、公式速查</a>
+<ul>
+<li><a href="#m-formula-1">1. 角与三角函数定义</a></li>
+<li><a href="#m-formula-2">2. 恒等变换</a></li>
+<li><a href="#m-formula-3">3. 解三角形</a></li>
+<li><a href="#m-formula-4">4. 三角函数性质（ω &gt; 0）</a></li>
+<li><a href="#m-formula-5">5. 平面向量</a></li>
+<li><a href="#m-formula-6">6. 复数</a></li>
+</ul>
+</li>
+<li><a href="#m-models">七、解题模板</a>
+<ul>
+<li><a href="#m-models-1">模板1　给值求值</a></li>
+<li><a href="#m-models-2">模板2　给值求角</a></li>
+<li><a href="#m-models-3">模板3　化简与证明</a></li>
+<li><a href="#m-models-4">模板4　y = A·sin(ωx+φ) 五步法</a></li>
+<li><a href="#m-models-5">模板5　解三角形（选工具流程）</a></li>
+<li><a href="#m-models-6">模板6　向量的数量积与几何问题</a></li>
+<li><a href="#m-models-7">模板7　复数化简</a></li>
+</ul>
+</li>
+<li><a href="#m-errors">八、易错点清单</a>
+</li>
+<li><a href="#m-review">九、复盘清单</a>
+</li>
+<li><a href="#m-src">十、整理说明</a>
+</li>
+</ul></nav>
+    </aside>
+    <main id="main-content">
+      <details class="mobile-toc"><summary>展开章节目录</summary><nav class="toc" aria-label="移动端章节目录"><ul>
+<li><a href="#m-map">一、学习地图</a>
+<ul>
+<li><a href="#m-map-1">1. 四章之间的关系</a></li>
+<li><a href="#m-map-2">2. 章节—考点—常见题型对照</a></li>
+<li><a href="#m-map-3">3. 复习顺序建议</a></li>
+</ul>
+</li>
+<li><a href="#m-ch6">二、第6章 三角</a>
+<ul>
+<li><a href="#m-ch6-1">1. 任意角及其度量</a></li>
+<li><a href="#m-ch6-2">2. 任意角的正弦、余弦、正切、余切</a></li>
+<li><a href="#m-ch6-3">3. 同角三角函数的基本关系</a></li>
+<li><a href="#m-ch6-4">4. 诱导公式</a></li>
+<li><a href="#m-ch6-5">5. 已知三角函数值求角</a></li>
+<li><a href="#m-ch6-6">6. 两角和与差、二倍角公式</a></li>
+<li><a href="#m-ch6-7">7. 三角恒等变换的四条思路</a></li>
+<li><a href="#m-ch6-8">8. 正弦定理与余弦定理</a></li>
+<li><a href="#m-ch6-9">9. 解三角形的实际应用</a></li>
+</ul>
+</li>
+<li><a href="#m-ch7">三、第7章 三角函数</a>
+<ul>
+<li><a href="#m-ch7-1">1. 正弦函数的图像与性质</a></li>
+<li><a href="#m-ch7-2">2. 余弦函数的图像与性质</a></li>
+<li><a href="#m-ch7-3">3. 正切函数</a></li>
+<li><a href="#m-ch7-4">4. 函数 y = A·sin(ωx + φ)（A &gt; 0，ω &gt; 0）</a></li>
+<li><a href="#m-ch7-5">5. 周期性、奇偶性与对称性的综合判断</a></li>
+</ul>
+</li>
+<li><a href="#m-ch8">四、第8章 平面向量</a>
+<ul>
+<li><a href="#m-ch8-1">1. 向量的概念</a></li>
+<li><a href="#m-ch8-2">2. 线性运算</a></li>
+<li><a href="#m-ch8-3">3. 向量的坐标表示</a></li>
+<li><a href="#m-ch8-4">4. 向量的数量积（内积）</a></li>
+<li><a href="#m-ch8-5">5. 向量的应用</a></li>
+</ul>
+</li>
+<li><a href="#m-ch9">五、第9章 复数</a>
+<ul>
+<li><a href="#m-ch9-1">1. 复数的概念与分类</a></li>
+<li><a href="#m-ch9-2">2. 复数的四则运算</a></li>
+<li><a href="#m-ch9-3">3. 复数的几何意义</a></li>
+<li><a href="#m-ch9-4">4. 实系数一元二次方程</a></li>
+<li><a href="#m-ch9-5">5. 复数的三角形式（选学）</a></li>
+</ul>
+</li>
+<li><a href="#m-formula">六、公式速查</a>
+<ul>
+<li><a href="#m-formula-1">1. 角与三角函数定义</a></li>
+<li><a href="#m-formula-2">2. 恒等变换</a></li>
+<li><a href="#m-formula-3">3. 解三角形</a></li>
+<li><a href="#m-formula-4">4. 三角函数性质（ω &gt; 0）</a></li>
+<li><a href="#m-formula-5">5. 平面向量</a></li>
+<li><a href="#m-formula-6">6. 复数</a></li>
+</ul>
+</li>
+<li><a href="#m-models">七、解题模板</a>
+<ul>
+<li><a href="#m-models-1">模板1　给值求值</a></li>
+<li><a href="#m-models-2">模板2　给值求角</a></li>
+<li><a href="#m-models-3">模板3　化简与证明</a></li>
+<li><a href="#m-models-4">模板4　y = A·sin(ωx+φ) 五步法</a></li>
+<li><a href="#m-models-5">模板5　解三角形（选工具流程）</a></li>
+<li><a href="#m-models-6">模板6　向量的数量积与几何问题</a></li>
+<li><a href="#m-models-7">模板7　复数化简</a></li>
+</ul>
+</li>
+<li><a href="#m-errors">八、易错点清单</a>
+</li>
+<li><a href="#m-review">九、复盘清单</a>
+</li>
+<li><a href="#m-src">十、整理说明</a>
+</li>
+</ul></nav></details>
+      <div class="sheet">
+        <article>
+<h1 id="m-top">上海高一数学下学期知识点梳理</h1>
+<blockquote class="meta">
+<p><strong>适用教材</strong>：沪教版新教材《普通高中教科书·数学·必修第二册》，高一下学期学习第6—9章：<strong>第6章 三角</strong>、<strong>第7章 三角函数</strong>、<strong>第8章 平面向量</strong>、<strong>第9章 复数</strong>。<br />
+<strong>覆盖范围</strong>：四章的全部知识点、公式、图像性质、典型题型与易错点。本页在原始纲要的基础上补全了公式细节、推导思路、判定方法、例题与答案，可直接用于期末复习与周考自查。<br />
+<strong>使用说明</strong>：按“章 → 知识块 → 公式/方法 → 例题”整理。标 <strong>【必背】</strong> 的是必须张口就来的内容；标 <strong>【拓展】</strong> 的是帮助理解、不属教材正文必学的补充；标 <strong>【易错】</strong> 的是高频失分点。</p>
+</blockquote>
+<p><strong>符号约定</strong>：<code>α、β、θ</code> 表示角，默认单位为弧度（除特别注明角度制）；<code>k∈Z</code> 表示整数；<code>R</code> 表示外接圆半径，<code>r</code> 表示内切圆半径或半径；<code>|a|</code> 表示向量 <code>a</code> 的模。<code>π/6 = 30°</code>，<code>π/4 = 45°</code>，<code>π/3 = 60°</code>，<code>π/2 = 90°</code>。</p>
+<blockquote class="lead">
+<p><strong>一句话主线</strong>：先把角从 0°—360° 推广到任意角并用弧度度量，再用终边上点的坐标比定义六个三角函数；<strong>同角关系</strong>负责“同一个角内部换算”，<strong>诱导公式</strong>负责“把任意角搬到锐角”，<strong>和差倍角公式</strong>负责“把不同角合并或拆开”。角的运算打通后，三角函数就从“比值”升级为“函数”，于是有图像、周期、单调性；再往下，解三角形是把三角形边角关系翻译成正弦、余弦定理，平面向量把“形”换成“数”，复数则把数系从实数扩充到复数平面。整册的公式都能从“单位圆 + 两点间距离 + 坐标运算”推出来。</p>
+</blockquote>
+<hr />
+
+<h2 id="m-map">一、学习地图</h2>
+
+<h3 id="m-map-1">1. 四章之间的关系</h3>
+<pre><code class="language-text">第6章 三角
+  任意角与弧度制 → 三角函数定义 → 同角关系、诱导公式 → 和差倍角 → 解三角形
+        │ 提供“角—比值—公式”三件工具
+        ▼
+第7章 三角函数
+  正弦/余弦/正切图像与性质 → y = A·sin(ωx+φ) 的图像变换与性质
+        │ 把“角”升级为“函数”，图像、周期、单调、对称成为主干题型
+        ▼
+第8章 平面向量
+  线性运算 → 坐标表示 → 数量积 → 几何与物理应用
+        │ 用“数”算“形”；数量积可推出余弦定理，与第6、7章互相印证
+        ▼
+第9章 复数
+  概念与四则运算 → 复平面与模 → 实系数一元二次方程 → 三角形式（选学）
+          数系扩充，与向量、复平面、旋转呼应
+</code></pre>
+<p><strong>一条主线</strong>：角的推广 → 三角函数定义 → 同角关系与诱导公式 → 恒等变换 → 图像与性质 → 解三角形 → 向量 → 复数。<br />
+<strong>三个贯通工具</strong>：① <strong>单位圆</strong>——定义、符号、诱导公式、图像都从它出；② <strong>整体代换</strong>——把 <code>ωx+φ</code> 整体看成“一个角”，三角函数的单调、对称、最值问题全部降级为解不等式；③ <strong>坐标运算</strong>——向量数量积、复数乘除、三角函数定义本质都是坐标运算。</p>
+
+<h3 id="m-map-2">2. 章节—考点—常见题型对照</h3>
+<div class="table-wrap"><table style="table-layout:fixed">
+<colgroup><col style="width:11%"><col style="width:22%"><col style="width:32%"><col style="width:35%"></colgroup>
+<thead>
+<tr><th>章</th><th>核心考点</th><th>必须会做的事</th><th>常见题型</th></tr>
+</thead>
+<tbody>
+<tr>
+<td>第6章<br />三角</td>
+<td>弧度制、三角函数定义、同角关系、诱导公式、和差倍角、正余弦定理</td>
+<td>把任意角化为 <code>k·π/2 ± α</code> 求值；用 <code>sinα±cosα</code> 与 <code>sinαcosα</code> 互化；用辅助角公式化成一个正弦；解三角形并讨论解的个数</td>
+<td>给值求值、给值求角、化简证明、测量距离与高度</td>
+</tr>
+<tr>
+<td>第7章<br />三角函数</td>
+<td>图像与性质、周期、单调区间、对称轴与对称中心、<code>y=A·sin(ωx+φ)</code></td>
+<td>五点法作图；写出 <code>ωx+φ</code> 型函数的单调区间；由图像求解析式；判断平移伸缩的先后与平移量</td>
+<td>求值域与最值、求单调区间、判断奇偶与对称、图像变换选择、由图像定参数</td>
+</tr>
+<tr>
+<td>第8章<br />平面向量</td>
+<td>线性运算、共线定理、坐标运算、数量积、夹角与模、投影</td>
+<td>用 <code>x₁y₂−x₂y₁=0</code> 判共线、<code>x₁x₂+y₁y₂=0</code> 判垂直；用数量积求夹角与长度；建系处理几何问题</td>
+<td>三点共线证明、垂直与平行判定、求夹角与模、力的合成与做功</td>
+</tr>
+<tr>
+<td>第9章<br />复数</td>
+<td>概念与分类、四则运算、共轭与模、复平面、实系数一元二次方程</td>
+<td>分母实数化；用 <code>i</code> 的周期性化简；判断纯虚数；解 <code>Δ&lt;0</code> 的方程</td>
+<td>化简求值、求模与共轭、方程求根、复平面轨迹</td>
+</tr>
+</tbody>
+</table></div>
+
+<h3 id="m-map-3">3. 复习顺序建议</h3>
+<ol>
+<li><strong>先背三张表</strong>：特殊角三角函数值表（本页 6.2）、诱导公式表（6.4）、图像性质表（7.1—7.3）。这三张表不熟，后面所有题都会卡。</li>
+<li><strong>再练两个动作</strong>：把任意角“搬”到锐角（诱导公式）、把一个式子“化”成一个正弦（辅助角公式）。这两个动作覆盖 70% 的三角求值题。</li>
+<li><strong>然后攻图像</strong>：<code>y=A·sin(ωx+φ)</code> 的五点、周期、单调、对称、平移，全部用“整体代换”一条思路解决。</li>
+<li><strong>最后补两块独立性较强的内容</strong>：解三角形的多解讨论，向量与复数的坐标运算。</li>
+</ol>
+<blockquote class="aside">
+<p><strong>时间分配建议</strong>：三角与三角函数约占 55%，向量约 25%，复数约 20%。如果只剩一周，优先把 6.4（诱导公式）、6.6—6.7（和差倍角与辅助角）、7.4（图像变换）、8.3（数量积）四处吃透。</p>
+</blockquote>
+
+<h2 id="m-ch6">二、第6章 三角</h2>
+
+<h3 id="m-ch6-1">1. 任意角及其度量</h3>
+<p><strong>1）角的推广。</strong>把角看成射线绕端点旋转而成：按逆时针方向旋转形成的角叫<strong>正角</strong>，顺时针旋转形成的角叫<strong>负角</strong>，不旋转时叫<strong>零角</strong>。这样角就不再限于 0°—360°，可以任意大、任意小。</p>
+<ul>
+<li><strong>终边相同的角</strong>：与角 <code>α</code> 终边相同的所有角构成集合 <code>S = {β | β = α + 2kπ, k∈Z}</code>（角度制写作 <code>α + k·360°</code>）。注意是 <strong>2kπ</strong> 而不是 <strong>kπ</strong>，写错就漏掉一半解。</li>
+<li><strong>象限角与轴线角</strong>：角的顶点在原点、始边与 x 轴正半轴重合，看<strong>终边</strong>落在哪个象限。终边落在坐标轴上的角叫<strong>轴线角</strong>（如 <code>kπ/2</code>），它<strong>不属于任何象限</strong>。</li>
+<li><strong>四个象限角的集合</strong>：第一象限 <code>(2kπ, 2kπ + π/2)</code>，第二象限 <code>(2kπ + π/2, 2kπ + π)</code>，第三象限 <code>(2kπ + π, 2kπ + 3π/2)</code>，第四象限 <code>(2kπ + 3π/2, 2kπ + 2π)</code>，<code>k∈Z</code>。</li>
+</ul>
+<blockquote class="warning">
+<p><strong>【易错】三个概念不要混</strong>：<br />
+① <strong>锐角</strong>：<code>0 &lt; α &lt; π/2</code>，永远是第一象限角；<br />
+② <strong>第一象限角</strong>：<code>2kπ &lt; α &lt; 2kπ + π/2</code>，可以是 370°、−350°，<strong>不一定是锐角</strong>；<br />
+③ <strong>小于 90° 的角</strong>：<code>α &lt; π/2</code>，可以是负角、零角，<strong>也不一定是锐角</strong>。<br />
+判断时一定回到“终边位置”和“取值范围”两件事，不要凭字面感觉。</p>
+</blockquote>
+
+<p><strong>2）弧度制。</strong>长度等于半径的弧所对的圆心角规定为 <strong>1 弧度</strong>（记作 1 rad）。于是</p>
+<p><code>180° = π rad</code>，<code>1 rad = 180°/π ≈ 57.3° ≈ 57°18′</code>，<code>1° = π/180 rad ≈ 0.01745 rad</code>。</p>
+<div class="table-wrap"><table style="table-layout:fixed">
+<colgroup><col style="width:26%"><col style="width:37%"><col style="width:37%"></colgroup>
+<thead>
+<tr><th>项目</th><th>角度制</th><th>弧度制</th></tr>
+</thead>
+<tbody>
+<tr><td>换算方向</td><td>度 → 弧度：乘 <code>π/180</code></td><td>弧度 → 度：乘 <code>180/π</code></td></tr>
+<tr><td>弧长</td><td><code>l = nπr/180</code>（n 为圆心角度数）</td><td><code>l = |α|·r</code>（α 为弧度数，可正可负，取绝对值）</td></tr>
+<tr><td>扇形面积</td><td><code>S = nπr²/360</code></td><td><code>S = (1/2)lr = (1/2)|α|r²</code></td></tr>
+<tr><td>使用要点</td><td>公式里有 180、360，容易和 π 混</td><td><strong>α 必须是弧度</strong>，用角度代入必错；<code>S=(1/2)|α|r²</code> 与三角形面积 <code>(1/2)ah</code> 形式对应</td></tr>
+</tbody>
+</table></div>
+<p><strong>例1</strong>　已知扇形的周长为 8 cm，面积为 4 cm²，求扇形的半径与圆心角。</p>
+<blockquote class="aside">
+<p><strong>解</strong>：设半径为 <code>r</code>，弧长为 <code>l</code>，圆心角为 <code>α</code>（弧度）。由 <code>2r + l = 8</code>、<code>(1/2)lr = 4</code> 得 <code>l = 8 − 2r</code>，代入得 <code>(4 − r)r = 4</code>，即 <code>(r − 2)² = 0</code>，所以 <code>r = 2</code> cm，<code>l = 4</code> cm，<code>α = l/r = 2</code> rad。<br />
+<strong>答案</strong>：半径 2 cm，圆心角 2 rad（约 114.6°）。</p>
+</blockquote>
+<p><strong>例2</strong>　把 <code>−1500°</code> 化为 <code>2kπ + α</code>（<code>0 ≤ α &lt; 2π</code>）的形式，并指出它是第几象限角。</p>
+<blockquote class="aside">
+<p><strong>解</strong>：<code>−1500° = −1500 × π/180 = −25π/3</code>。加上 <code>2kπ</code> 使其落入 <code>[0, 2π)</code>：<code>−25π/3 + 10π = 5π/3</code>，故 <code>−1500° = −5·2π + 5π/3</code>，即与 <code>5π/3</code> 终边相同，是<strong>第四象限角</strong>。</p>
+</blockquote>
+<blockquote class="aside">
+<p><strong>【拓展】半角所在象限</strong>：若 <code>α</code> 是第一象限角，则 <code>α/2</code> 可能在第一或第三象限。做法是先把 <code>α</code> 的范围写成 <code>2kπ &lt; α &lt; 2kπ + π/2</code>，再整体除以 2 得 <code>kπ &lt; α/2 &lt; kπ + π/4</code>，然后对 <code>k</code> 分奇偶讨论。这类题只考“分类讨论意识”，不必背结论。</p>
+</blockquote>
+
+<h3 id="m-ch6-2">2. 任意角的正弦、余弦、正切、余切</h3>
+<p><strong>1）定义（坐标法）。</strong>设角 <code>α</code> 的终边上任意一点 <code>P(x, y)</code>（<code>P ≠ O</code>），记 <code>r = |OP| = √(x² + y²) &gt; 0</code>，则</p>
+<pre><code class="language-text">sinα = y/r      cosα = x/r      tanα = y/x (x ≠ 0)      cotα = x/y (y ≠ 0)
+</code></pre>
+<p><strong>关键理解</strong>：三角函数值只与<strong>终边位置</strong>有关，与点 <code>P</code> 在终边上取的远近无关——因为 <code>x、y、r</code> 同比例放大缩小，比值不变。这也是“三角函数是角的函数”的依据。</p>
+<p><strong>2）符号规律。</strong>由 <code>r &gt; 0</code>，各函数符号只由 <code>x、y</code> 的符号决定：</p>
+<div class="table-wrap"><table style="table-layout:fixed">
+<colgroup><col style="width:16%"><col style="width:14%"><col style="width:14%"><col style="width:14%"><col style="width:14%"><col style="width:28%"></colgroup>
+<thead>
+<tr><th>象限</th><th>sin</th><th>cos</th><th>tan</th><th>cot</th><th>口诀</th></tr>
+</thead>
+<tbody>
+<tr><td>第一象限</td><td>+</td><td>+</td><td>+</td><td>+</td><td>全正</td></tr>
+<tr><td>第二象限</td><td>+</td><td>−</td><td>−</td><td>−</td><td>正弦正</td></tr>
+<tr><td>第三象限</td><td>−</td><td>−</td><td>+</td><td>+</td><td>正切、余切正</td></tr>
+<tr><td>第四象限</td><td>−</td><td>+</td><td>−</td><td>−</td><td>余弦正</td></tr>
+<tr><td>轴线角</td><td colspan="4">终边在 x 轴上：sin = 0；终边在 y 轴上：cos = 0，tan、cot 不存在</td><td>按定义直接算</td></tr>
+</tbody>
+</table></div>
+
+<p><strong>3）特殊角的函数值【必背】。</strong>把表按 <code>0 → 2π</code> 顺着背，比零散记忆可靠：</p>
+<div class="table-wrap"><table style="table-layout:fixed">
+<colgroup><col style="width:16%"><col style="width:12%"><col style="width:14%"><col style="width:14%"><col style="width:14%"><col style="width:14%"><col style="width:16%"></colgroup>
+<thead>
+<tr><th>角</th><th>0</th><th>π/6</th><th>π/4</th><th>π/3</th><th>π/2</th><th>2π/3</th></tr>
+</thead>
+<tbody>
+<tr><td>角度</td><td>0°</td><td>30°</td><td>45°</td><td>60°</td><td>90°</td><td>120°</td></tr>
+<tr><td>sin</td><td>0</td><td>1/2</td><td>√2/2</td><td>√3/2</td><td>1</td><td>√3/2</td></tr>
+<tr><td>cos</td><td>1</td><td>√3/2</td><td>√2/2</td><td>1/2</td><td>0</td><td>−1/2</td></tr>
+<tr><td>tan</td><td>0</td><td>√3/3</td><td>1</td><td>√3</td><td>不存在</td><td>−√3</td></tr>
+</tbody>
+</table></div>
+<div class="table-wrap"><table style="table-layout:fixed">
+<colgroup><col style="width:16%"><col style="width:14%"><col style="width:14%"><col style="width:14%"><col style="width:14%"><col style="width:14%"><col style="width:14%"></colgroup>
+<thead>
+<tr><th>角</th><th>3π/4</th><th>5π/6</th><th>π</th><th>7π/6</th><th>5π/4</th><th>4π/3</th></tr>
+</thead>
+<tbody>
+<tr><td>角度</td><td>135°</td><td>150°</td><td>180°</td><td>210°</td><td>225°</td><td>240°</td></tr>
+<tr><td>sin</td><td>√2/2</td><td>1/2</td><td>0</td><td>−1/2</td><td>−√2/2</td><td>−√3/2</td></tr>
+<tr><td>cos</td><td>−√2/2</td><td>−√3/2</td><td>−1</td><td>−√3/2</td><td>−√2/2</td><td>−1/2</td></tr>
+<tr><td>tan</td><td>−1</td><td>−√3/3</td><td>0</td><td>√3/3</td><td>1</td><td>√3</td></tr>
+</tbody>
+</table></div>
+<div class="table-wrap"><table style="table-layout:fixed">
+<colgroup><col style="width:16%"><col style="width:14%"><col style="width:14%"><col style="width:14%"><col style="width:14%"><col style="width:14%"><col style="width:14%"></colgroup>
+<thead>
+<tr><th>角</th><th>3π/2</th><th>5π/3</th><th>7π/4</th><th>11π/6</th><th>2π</th><th>记忆法</th></tr>
+</thead>
+<tbody>
+<tr><td>角度</td><td>270°</td><td>300°</td><td>315°</td><td>330°</td><td>360°</td><td>—</td></tr>
+<tr><td>sin</td><td>−1</td><td>−√3/2</td><td>−√2/2</td><td>−1/2</td><td>0</td><td>0, ±1/2, ±√2/2, ±√3/2, ±1 依次出现</td></tr>
+<tr><td>cos</td><td>0</td><td>1/2</td><td>√2/2</td><td>√3/2</td><td>1</td><td>与 sin 的顺序相反</td></tr>
+<tr><td>tan</td><td>不存在</td><td>−√3</td><td>−1</td><td>−√3/3</td><td>0</td><td>π/2 的奇数倍不存在</td></tr>
+</tbody>
+</table></div>
+<blockquote class="aside">
+<p><strong>【拓展】正割与余割</strong>：<code>secα = r/x = 1/cosα</code>，<code>cscα = r/y = 1/sinα</code>（分母不为 0）。上海教材正文以 sin、cos、tan、cot 为主，sec、csc 只需认得符号，不必单独背诵。</p>
+</blockquote>
+
+<h3 id="m-ch6-3">3. 同角三角函数的基本关系</h3>
+<p><strong>1）两个基本关系【必背】。</strong></p>
+<pre><code class="language-text">平方关系：sin²α + cos²α = 1
+商的关系：tanα = sinα / cosα  (α ≠ kπ + π/2)      cotα = cosα / sinα  (α ≠ kπ)
+派生：    tanα·cotα = 1      1 + tan²α = 1/cos²α（拓展）
+</code></pre>
+<p><strong>2）三个常用变形。</strong></p>
+<ul>
+<li><code>(sinα ± cosα)² = 1 ± 2sinαcosα</code>：已知 <code>sinα + cosα</code> 可求 <code>sinαcosα</code>，反之亦可。</li>
+<li><code>sinα − cosα</code> 的符号由 <code>sinα、cosα</code> 的大小关系决定；开方时<strong>必须先判断象限</strong>再定正负。</li>
+<li><strong>齐次式处理</strong>：形如 <code>(a·sinα + b·cosα)/(c·sinα + d·cosα)</code> 的式子，分子分母同除 <code>cosα</code>，立刻化为只含 <code>tanα</code> 的式子；含 <code>sin²α、cos²α</code> 的二次齐次式则除以 <code>cos²α</code>。</li>
+</ul>
+<p><strong>例3</strong>　已知 <code>sinα = 3/5</code>，且 <code>α</code> 是第二象限角，求 <code>cosα、tanα、cotα</code>。</p>
+<blockquote class="aside">
+<p><strong>解</strong>：由 <code>cos²α = 1 − 9/25 = 16/25</code>，第二象限 <code>cosα &lt; 0</code>，故 <code>cosα = −4/5</code>；<code>tanα = (3/5)/(−4/5) = −3/4</code>；<code>cotα = −4/3</code>。<br />
+<strong>答案</strong>：<code>cosα = −4/5</code>，<code>tanα = −3/4</code>，<code>cotα = −4/3</code>。</p>
+</blockquote>
+<p><strong>例4</strong>　已知 <code>sinα + cosα = 1/2</code>，求 <code>sinαcosα</code> 与 <code>sinα − cosα</code>。</p>
+<blockquote class="aside">
+<p><strong>解</strong>：两边平方得 <code>1 + 2sinαcosα = 1/4</code>，故 <code>sinαcosα = −3/8</code>。<br />
+又 <code>(sinα − cosα)² = 1 − 2sinαcosα = 1 + 3/4 = 7/4</code>，所以 <code>sinα − cosα = ±√7/2</code>。由 <code>sinαcosα &lt; 0</code> 知 <code>sinα、cosα</code> 异号，<code>α</code> 在第二或第四象限：第二象限 <code>sinα &gt; 0 &gt; cosα</code>，取 <code>+√7/2</code>；第四象限取 <code>−√7/2</code>。<br />
+<strong>提醒</strong>：只写 <code>√7/2</code> 会丢一半分，符号必须讨论。</p>
+</blockquote>
+<p><strong>例5</strong>　已知 <code>tanα = 2</code>，求 <code>(2sinα + 3cosα)/(4sinα − 5cosα)</code>。</p>
+<blockquote class="aside">
+<p><strong>解</strong>：分子分母同除 <code>cosα</code>：原式 <code>= (2tanα + 3)/(4tanα − 5) = (4 + 3)/(8 − 5) = 7/3</code>。<br />
+<strong>要点</strong>：只要分子分母都是 <code>sin、cos</code> 的<strong>同次</strong>齐次式，就一定可以化成 <code>tanα</code>；若分子是常数，则把常数写成 <code>sin²α + cos²α</code> 后再除 <code>cos²α</code>。</p>
+</blockquote>
+
+<h3 id="m-ch6-4">4. 诱导公式</h3>
+<p><strong>1）本质。</strong>诱导公式说的是“终边有对称关系的两个角，其同名函数值相等或互为相反数”。所有公式都能由单位圆上点的对称（关于 x 轴、y 轴、原点、直线 <code>y = x</code>）推出，不需要硬背推导过程，但<strong>八组结果必须能默写</strong>。</p>
+<div class="table-wrap"><table style="table-layout:fixed">
+<colgroup><col style="width:15%"><col style="width:17%"><col style="width:17%"><col style="width:17%"><col style="width:17%"><col style="width:17%"></colgroup>
+<thead>
+<tr><th>角的关系</th><th>sin</th><th>cos</th><th>tan</th><th>cot</th><th>终边对称</th></tr>
+</thead>
+<tbody>
+<tr><td><code>2kπ + α</code></td><td>sinα</td><td>cosα</td><td>tanα</td><td>cotα</td><td>终边重合</td></tr>
+<tr><td><code>−α</code></td><td>−sinα</td><td>cosα</td><td>−tanα</td><td>−cotα</td><td>关于 x 轴对称</td></tr>
+<tr><td><code>π − α</code></td><td>sinα</td><td>−cosα</td><td>−tanα</td><td>−cotα</td><td>关于 y 轴对称</td></tr>
+<tr><td><code>π + α</code></td><td>−sinα</td><td>−cosα</td><td>tanα</td><td>cotα</td><td>关于原点对称</td></tr>
+<tr><td><code>π/2 − α</code></td><td>cosα</td><td>sinα</td><td>cotα</td><td>tanα</td><td>关于 <code>y = x</code> 对称</td></tr>
+<tr><td><code>π/2 + α</code></td><td>cosα</td><td>−sinα</td><td>−cotα</td><td>−tanα</td><td>先对称再旋转</td></tr>
+<tr><td><code>3π/2 − α</code></td><td>−cosα</td><td>−sinα</td><td>cotα</td><td>tanα</td><td>—</td></tr>
+<tr><td><code>3π/2 + α</code></td><td>−cosα</td><td>sinα</td><td>−cotα</td><td>−tanα</td><td>—</td></tr>
+</tbody>
+</table></div>
+
+<p><strong>2）口诀“奇变偶不变，符号看象限”怎么用。</strong>把要化简的角写成 <code>k·(π/2) ± α</code> 的形式：</p>
+<ul>
+<li><strong>奇变偶不变</strong>：看 <code>k</code> 是奇数还是偶数。<code>k</code> 为奇数（如 <code>π/2、3π/2</code> 的奇数倍）函数名要变——<code>sin ↔ cos</code>、<code>tan ↔ cot</code>；<code>k</code> 为偶数（如 <code>π、2π</code>）函数名不变。</li>
+<li><strong>符号看象限</strong>：把 <code>α</code> 当作<strong>锐角</strong>，看整个角 <code>k·(π/2) ± α</code> 落在第几象限，取<strong>原来那个函数</strong>在该象限的符号。</li>
+</ul>
+<p><strong>示范</strong>：化简 <code>sin(3π/2 + α)</code>。<code>k = 3</code> 为奇数 → 函数名由 sin 变 cos；<code>α</code> 视为锐角时 <code>3π/2 + α</code> 在第四象限，sin 在第四象限为负，故 <code>sin(3π/2 + α) = −cosα</code>。</p>
+
+<p><strong>3）典型用法。</strong></p>
+<ul>
+<li><strong>大角化小</strong>：先用 <code>2kπ + α</code> 去掉整圈，再用 <code>π ± α、−α</code> 化到锐角。</li>
+<li><strong>“已知一个角，求另一个角”</strong>：观察两角的<strong>和或差</strong>是否为 <code>π/2</code> 的整数倍，从而把未知角用已知角表示。</li>
+</ul>
+<p><strong>例6</strong>　求 <code>sin(−31π/6)</code> 的值。</p>
+<blockquote class="aside">
+<p><strong>解</strong>：<code>−31π/6 = −6π + 5π/6</code>（加上 3 个整圈 6π），由 <code>2kπ + α</code> 组得 <code>sin(−31π/6) = sin(5π/6) = sin(π − π/6) = sin(π/6) = 1/2</code>。</p>
+</blockquote>
+<p><strong>例7</strong>　已知 <code>cos(π/6 − α) = 1/3</code>，求 <code>sin(α + π/3)</code>。</p>
+<blockquote class="aside">
+<p><strong>解</strong>：注意 <code>(α + π/3) + (π/6 − α) = π/2</code>，即 <code>α + π/3 = π/2 − (π/6 − α)</code>。于是 <code>sin(α + π/3) = sin[π/2 − (π/6 − α)] = cos(π/6 − α) = 1/3</code>。<br />
+<strong>要点</strong>：这类题不给 <code>α</code> 的具体值，只能靠“两角互余/互补”的关系整体代换，不要试图解出 <code>α</code>。</p>
+</blockquote>
+<p><strong>例8</strong>　化简 <code>[sin(π/2 + α)·cos(π/2 − α)] / [cos(π + α)·sin(π − α)]</code>。</p>
+<blockquote class="aside">
+<p><strong>解</strong>：分子 <code>= cosα·sinα</code>；分母 <code>= (−cosα)·sinα</code>；故原式 <code>= −1</code>。</p>
+</blockquote>
+
+<h3 id="m-ch6-5">5. 已知三角函数值求角</h3>
+<p><strong>1）三步法。</strong></p>
+<ol>
+<li><strong>定范围</strong>：看清题目给的区间（<code>[0, 2π)</code>、<code>(0, π)</code>、某个具体区间），范围决定解的个数。</li>
+<li><strong>找特解</strong>：在 <code>[0, 2π)</code> 内用特殊角表 + 单位圆找所有满足条件的角。规律是：<br />
+<code>sinα = a</code>（<code>0 &lt; a &lt; 1</code>）对应<strong>两个</strong>角：第一象限的 <code>α₀</code> 与第二象限的 <code>π − α₀</code>；<br />
+<code>cosα = a</code> 对应第一象限的 <code>α₀</code> 与第四象限的 <code>2π − α₀</code>（即 <code>±α₀</code>）；<br />
+<code>tanα = a</code> 在 <code>[0, 2π)</code> 内对应<strong>两个</strong>角：<code>α₀</code> 与 <code>α₀ + π</code>（因为 tan 的周期是 π）。</li>
+<li><strong>写通解</strong>：把特解加上周期。<code>sin、cos</code> 加 <code>2kπ</code>，<code>tan</code> 加 <code>kπ</code>。</li>
+</ol>
+<p><strong>例9</strong>　已知 <code>sinα = 1/2</code>，<code>α∈[0, 2π)</code>，求 <code>α</code>；若不加范围限制，写出通解。</p>
+<blockquote class="aside">
+<p><strong>解</strong>：在 <code>[0, 2π)</code> 内，sin 值为 <code>1/2</code> 的角是 <code>π/6</code> 与 <code>5π/6</code>，故 <code>α = π/6</code> 或 <code>5π/6</code>。<br />
+通解：<code>α = 2kπ + π/6</code> 或 <code>α = 2kπ + 5π/6</code>，<code>k∈Z</code>（也可合并写作 <code>α = kπ + (−1)ᵏ·π/6</code>）。</p>
+</blockquote>
+<p><strong>例10</strong>　已知 <code>tanα = −1</code>，<code>α∈(0, π)</code>，求 <code>α</code>。</p>
+<blockquote class="aside">
+<p><strong>解</strong>：tan 在 <code>(0, π/2)</code> 为正、<code>(π/2, π)</code> 为负，故 <code>α</code> 在第二象限。由 <code>tan(π/4) = 1</code> 及 <code>tan(π − π/4) = −1</code> 得 <code>α = 3π/4</code>。</p>
+</blockquote>
+<blockquote class="warning">
+<p><strong>【易错】三个高频坑</strong>：<br />
+① <strong>漏解</strong>：sin、cos 在一个周期内通常有<strong>两个</strong>角，只写一个必扣分；<br />
+② <strong>周期用错</strong>：tan 的通解加 <code>kπ</code>，加成 <code>2kπ</code> 会漏一半解；<br />
+③ <strong>范围外多写</strong>：题目限定 <code>(0, π)</code> 时，把 <code>5π/6</code> 之外的通解也写进去算错。</p>
+</blockquote>
+<blockquote class="aside">
+<p><strong>【拓展】反三角记号</strong>：<code>arcsin a ∈ [−π/2, π/2]</code>、<code>arccos a ∈ [0, π]</code>、<code>arctan a ∈ (−π/2, π/2)</code> 分别表示“在该范围内的那个角”。用它可以规范地写出通解，例如 <code>sinα = a</code> 的解为 <code>α = kπ + (−1)ᵏ arcsin a</code>。上海高一阶段只需理解含义，答题用特殊角与单位圆找角即可。</p>
+</blockquote>
+
+<h3 id="m-ch6-6">6. 两角和与差、二倍角公式</h3>
+<p><strong>1）和差角公式【必背】。</strong></p>
+<pre><code class="language-text">sin(α ± β) = sinα·cosβ ± cosα·sinβ
+cos(α ± β) = cosα·cosβ ∓ sinα·sinβ      （注意：cos 的符号与括号内相反）
+tan(α ± β) = (tanα ± tanβ) / (1 ∓ tanα·tanβ)   （各角使式子有意义）
+</code></pre>
+<p><strong>记忆要点</strong>：sin 展开“同名相乘再交叉”，符号跟着括号走；cos 展开“同名相乘再交叉”，符号与括号<strong>相反</strong>——这是最容易错的一处。tan 的分母符号也与分子相反。</p>
+
+<p><strong>2）二倍角公式【必背】。</strong></p>
+<pre><code class="language-text">sin2α = 2sinα·cosα
+cos2α = cos²α − sin²α = 2cos²α − 1 = 1 − 2sin²α   （三选一，看题目给的是 sin 还是 cos）
+tan2α = 2tanα / (1 − tan²α)
+</code></pre>
+<p><strong>用法判断</strong>：题目出现 <code>sinα</code> 就用 <code>1 − 2sin²α</code>；出现 <code>cosα</code> 就用 <code>2cos²α − 1</code>；两者都可能时选能约掉的那个。二倍角是“升角降次”的工具，反过来用就是降幂公式。</p>
+
+<p><strong>3）降幂（升幂）公式。</strong></p>
+<pre><code class="language-text">cos²α = (1 + cos2α)/2        sin²α = (1 − cos2α)/2
+1 + cos2α = 2cos²α          1 − cos2α = 2sin²α
+</code></pre>
+<p>遇到 <code>sin²x、cos²x</code> 就降幂，把二次式变成一次式，是求周期、值域、单调区间的第一步。</p>
+
+<p><strong>4）辅助角公式。</strong></p>
+<pre><code class="language-text">a·sinx + b·cosx = √(a² + b²)·sin(x + φ)，其中 tanφ = b/a
+</code></pre>
+<p><code>φ</code> 的象限由 <code>(a, b)</code> 的符号确定（把 <code>a</code> 看作 <code>cosφ</code> 的系数、<code>b</code> 看作 <code>sinφ</code> 的系数）。常用特例：</p>
+<div class="table-wrap"><table style="table-layout:fixed">
+<colgroup><col style="width:34%"><col style="width:33%"><col style="width:33%"></colgroup>
+<thead>
+<tr><th>原式</th><th>化为</th><th>振幅</th></tr>
+</thead>
+<tbody>
+<tr><td><code>sinx ± cosx</code></td><td><code>√2·sin(x ± π/4)</code></td><td>√2</td></tr>
+<tr><td><code>sinx ± √3·cosx</code></td><td><code>2·sin(x ± π/3)</code></td><td>2</td></tr>
+<tr><td><code>√3·sinx ± cosx</code></td><td><code>2·sin(x ± π/6)</code></td><td>2</td></tr>
+<tr><td><code>cosx + √3·sinx</code></td><td><code>2·cos(x − π/3)</code></td><td>2</td></tr>
+</tbody>
+</table></div>
+
+<h3 id="m-ch6-7">7. 三角恒等变换的四条思路</h3>
+<ol>
+<li><strong>角的变换</strong>：把“不认识的角”用“认识的角”表示。常用关系：<code>α = (α + β) − β</code>；<code>2α = (α + β) + (α − β)</code>；<code>α + β</code> 与 <code>α − β</code> 配凑；<code>π/4 + α</code> 与 <code>π/4 − α</code> 互余；<code>π/3 − α</code> 与 <code>π/6 + α</code> 互余。</li>
+<li><strong>函数名统一</strong>：出现 <code>tan</code> 就“切化弦”，全部化成 <code>sin、cos</code>，通常立刻能约分。</li>
+<li><strong>次数升降</strong>：二次降一次用降幂公式，一次升二次用二倍角；高次式反复降幂。</li>
+<li><strong>常数“1”的代换</strong>：<code>1 = sin²α + cos²α = tan(π/4)</code>，用于把常数项并入三角式。</li>
+</ol>
+<p><strong>例11</strong>　求 <code>sin75°</code> 与 <code>tan15°</code>。</p>
+<blockquote class="aside">
+<p><strong>解</strong>：<code>sin75° = sin(45° + 30°) = sin45°cos30° + cos45°sin30° = (√2/2)(√3/2) + (√2/2)(1/2) = (√6 + √2)/4</code>。<br />
+<code>tan15° = tan(45° − 30°) = (1 − √3/3)/(1 + √3/3) = (3 − √3)/(3 + √3) = 2 − √3</code>。<br />
+<strong>结论</strong>：<code>sin15° = (√6 − √2)/4</code>，<code>cos15° = (√6 + √2)/4</code>，<code>tan75° = 2 + √3</code>，可作常用结论记。</p>
+</blockquote>
+<p><strong>例12</strong>　已知 <code>cosα = 4/5</code>，<code>α∈(0, π/2)</code>，求 <code>cos(α + π/3)</code> 与 <code>sin2α</code>。</p>
+<blockquote class="aside">
+<p><strong>解</strong>：<code>sinα = 3/5</code>（第一象限取正）。<br />
+<code>cos(α + π/3) = cosα·cos(π/3) − sinα·sin(π/3) = (4/5)(1/2) − (3/5)(√3/2) = (4 − 3√3)/10</code>。<br />
+<code>sin2α = 2sinαcosα = 2 × (3/5) × (4/5) = 24/25</code>。<br />
+<strong>要点</strong>：先由已知角求“缺失的另一个函数值”，并且<strong>符号由象限决定</strong>，这是所有给值求值题的第一步。</p>
+</blockquote>
+<p><strong>例13</strong>　已知 <code>tanα = 1/2</code>，<code>tanβ = 1/3</code>，且 <code>α、β</code> 都是锐角，求 <code>α + β</code>。</p>
+<blockquote class="aside">
+<p><strong>解</strong>：<code>tan(α + β) = (1/2 + 1/3)/(1 − 1/2 × 1/3) = (5/6)/(5/6) = 1</code>。又 <code>0 &lt; α + β &lt; π</code>，tan 值为 1 的角在该范围内只有 <code>π/4</code>，故 <code>α + β = π/4</code>。<br />
+<strong>要点</strong>：求出函数值后<strong>必须回到范围</strong>确定角，否则 <code>π/4</code> 与 <code>5π/4</code> 无法区分。</p>
+</blockquote>
+<p><strong>例14</strong>　求函数 <code>y = sinx + √3·cosx</code> 的最大值、最小正周期，以及取得最大值时 <code>x</code> 的集合。</p>
+<blockquote class="aside">
+<p><strong>解</strong>：<code>y = 2·sin(x + π/3)</code>。最大值 <code>2</code>，最小正周期 <code>T = 2π</code>。<br />
+取最大值需 <code>x + π/3 = 2kπ + π/2</code>，即 <code>x = 2kπ + π/6</code>，集合为 <code>{x | x = 2kπ + π/6, k∈Z}</code>。</p>
+</blockquote>
+
+<h3 id="m-ch6-8">8. 正弦定理与余弦定理</h3>
+<p><strong>1）正弦定理【必背】。</strong>在 <code>△ABC</code> 中，<code>a、b、c</code> 分别是角 <code>A、B、C</code> 的对边，<code>R</code> 为外接圆半径，则</p>
+<pre><code class="language-text">a/sinA = b/sinB = c/sinC = 2R
+常用变形：a = 2R·sinA           a : b : c = sinA : sinB : sinC
+          a/b = sinA/sinB       (a + b + c)/(sinA + sinB + sinC) = 2R
+</code></pre>
+<p><strong>适用场景</strong>：① 已知<strong>两角与任一边</strong>（AAS、ASA）——先用内角和求第三角，再用定理求边；② 已知<strong>两边及其中一边的对角</strong>（SSA）——可能有两解，必须讨论。</p>
+
+<p><strong>2）余弦定理【必背】。</strong></p>
+<pre><code class="language-text">a² = b² + c² − 2bc·cosA        （其余两边轮换）
+cosA = (b² + c² − a²) / (2bc)  （其余两角轮换）
+</code></pre>
+<p><strong>适用场景</strong>：① 已知<strong>两边及夹角</strong>（SAS）求第三边；② 已知<strong>三边</strong>（SSS）求角；③ 判断三角形形状。</p>
+
+<p><strong>3）“已知两边及一边对角”解的个数（SSA 讨论表）。</strong>设已知 <code>a、b、A</code>（<code>a</code> 对着角 <code>A</code>）：</p>
+<div class="table-wrap"><table style="table-layout:fixed">
+<colgroup><col style="width:26%"><col style="width:37%"><col style="width:37%"></colgroup>
+<thead>
+<tr><th>条件</th><th>解的个数</th><th>几何解释</th></tr>
+</thead>
+<tbody>
+<tr><td><code>A</code> 为锐角，<code>a &lt; b·sinA</code></td><td>0 解</td><td>以 <code>a</code> 为半径的弧够不到对边</td></tr>
+<tr><td><code>A</code> 为锐角，<code>a = b·sinA</code></td><td>1 解</td><td>恰好相切，是直角三角形</td></tr>
+<tr><td><code>A</code> 为锐角，<code>b·sinA &lt; a &lt; b</code></td><td>2 解</td><td>弧与对边有两个交点（一锐一钝）</td></tr>
+<tr><td><code>A</code> 为锐角，<code>a ≥ b</code></td><td>1 解</td><td>大边对大角，只有一个钝角/直角解</td></tr>
+<tr><td><code>A</code> 为直角或钝角，<code>a &gt; b</code></td><td>1 解</td><td>—</td></tr>
+<tr><td><code>A</code> 为直角或钝角，<code>a ≤ b</code></td><td>0 解</td><td>大角对大边，矛盾</td></tr>
+</tbody>
+</table></div>
+<blockquote class="warning">
+<p><strong>【易错】</strong>用正弦定理求出 <code>sinB</code> 后，<strong>不能直接写 <code>B = arcsin(...)</code></strong>。<code>B</code> 可能是锐角也可能是钝角（<code>π − B</code>），要用“<code>A + B &lt; π</code>”和“大边对大角”两条去筛。凡题目没说明“锐角三角形”，SSA 型都默认要讨论。</p>
+</blockquote>
+
+<p><strong>4）三角形面积公式。</strong></p>
+<pre><code class="language-text">S = (1/2)·a·b·sinC = (1/2)·b·c·sinA = (1/2)·a·c·sinB
+拓展：S = abc/(4R)        S = (1/2)(a + b + c)·r（r 为内切圆半径）
+</code></pre>
+
+<p><strong>5）判断三角形形状。</strong>找出<strong>最大角</strong>（最大边所对的角），算其余弦：<code>cos &gt; 0</code> 为锐角三角形，<code>= 0</code> 为直角三角形，<code>&lt; 0</code> 为钝角三角形。若题目给出的是边的关系式，先用余弦定理“边化角”或“角化边”统一。</p>
+
+<p><strong>例15</strong>　在 <code>△ABC</code> 中，<code>A = 30°</code>，<code>B = 45°</code>，<code>a = 2</code>，求 <code>b</code>。</p>
+<blockquote class="aside">
+<p><strong>解</strong>：由正弦定理 <code>b = a·sinB/sinA = 2 × (√2/2)/(1/2) = 2√2</code>。</p>
+</blockquote>
+<p><strong>例16</strong>　在 <code>△ABC</code> 中，<code>a = 7</code>，<code>b = 8</code>，<code>c = 5</code>，求角 <code>A</code>。</p>
+<blockquote class="aside">
+<p><strong>解</strong>：<code>cosA = (b² + c² − a²)/(2bc) = (64 + 25 − 49)/(2 × 8 × 5) = 40/80 = 1/2</code>，故 <code>A = 60°</code>。</p>
+</blockquote>
+<p><strong>例17</strong>　已知 <code>b = 2</code>，<code>c = 3</code>，<code>B = 30°</code>，判断符合条件的三角形有几个。</p>
+<blockquote class="aside">
+<p><strong>解</strong>：<code>c·sinB = 3 × 1/2 = 1.5</code>，而 <code>b = 2</code>，满足 <code>c·sinB &lt; b &lt; c</code>，且 <code>B</code> 为锐角，故有<strong>2 个</strong>解（一个 <code>C</code> 为锐角、一个 <code>C</code> 为钝角）。</p>
+</blockquote>
+<p><strong>例18</strong>　在 <code>△ABC</code> 中，<code>a = 4</code>，<code>b = 5</code>，<code>C = 60°</code>，求 <code>c</code> 与面积 <code>S</code>。</p>
+<blockquote class="aside">
+<p><strong>解</strong>：<code>c² = 16 + 25 − 2 × 4 × 5 × (1/2) = 21</code>，故 <code>c = √21</code>；<code>S = (1/2)ab·sinC = (1/2) × 4 × 5 × (√3/2) = 5√3</code>。</p>
+</blockquote>
+
+<h3 id="m-ch6-9">9. 解三角形的实际应用</h3>
+<p><strong>1）三个术语。</strong><strong>仰角</strong>：视线在水平线上方时与水平线的夹角；<strong>俯角</strong>：视线在水平线下方时与水平线的夹角；<strong>方位角</strong>：从正北方向顺时针转到目标方向线的角（如“北偏东 30°”“南偏西 60°”）。</p>
+<p><strong>2）四步流程。</strong></p>
+<ol>
+<li><strong>画图</strong>：把实际情境画成三角形，标出已知边、角，注明测量点。</li>
+<li><strong>找三角形</strong>：本题涉及的边角一定落在<strong>某一个</strong>三角形内；不够就设未知量，必要时在两个三角形中共用一条边（公共边是解题枢纽）。</li>
+<li><strong>选工具</strong>：两角一边 → 正弦定理；两边夹角、三边 → 余弦定理；求高 → 直角三角形中 <code>h = d·tanθ</code>。</li>
+<li><strong>回归实际</strong>：结果取正、按有效数字或根号形式作答，并回答题目的问法（高度、距离、角度）。</li>
+</ol>
+<p><strong>例19</strong>　在平地上 <code>A</code> 处测得塔顶仰角为 30°，沿塔的方向前进 20 m 到 <code>B</code> 处，测得仰角为 60°，求塔高（塔底与 <code>A、B</code> 在同一水平线上）。</p>
+<blockquote class="aside">
+<p><strong>解</strong>：设塔高 <code>h</code>，<code>A</code> 到塔底距离为 <code>d</code>，则 <code>h = d·tan30°</code>，<code>h = (d − 20)·tan60°</code>。<br />
+即 <code>h = d/√3</code>，<code>h = √3(d − 20)</code>。联立得 <code>d = 30</code>，<code>h = 10√3 ≈ 17.3</code> m。<br />
+<strong>答案</strong>：塔高约 17.3 m。<br />
+<strong>要点</strong>：两次观测共用塔高 <code>h</code>，把两个直角三角形用同一个 <code>h</code> 串起来，是最常见的测量模型。</p>
+</blockquote>
+<blockquote class="aside">
+<p><strong>【拓展】测量“不可到达两点间距离”</strong>：若 <code>A、B</code> 不可到达，在可到达处取 <code>C</code>，测 <code>∠ACB</code> 与 <code>CA、CB</code>，直接用余弦定理求 <code>AB</code>；若只能测角，则再选一点 <code>D</code>，先在 <code>△ACD</code> 中用正弦定理求出 <code>AC</code>，再在 <code>△ABC</code> 中用余弦定理求 <code>AB</code>。核心永远是“先解一个能解的三角形，把公共边算出来”。</p>
+</blockquote>
+
+<h2 id="m-ch7">三、第7章 三角函数</h2>
+
+<h3 id="m-ch7-1">1. 正弦函数的图像与性质</h3>
+<p><strong>1）作图：五点法。</strong>在 <code>[0, 2π]</code> 内取五个关键点——三个与 x 轴的交点、一个最高点、一个最低点：</p>
+<pre><code class="language-text">x:      0        π/2        π        3π/2       2π
+y:      0         1         0        −1         0
+</code></pre>
+<p>描点后用光滑曲线连接，再向左右按周期平移，就得到 <code>y = sinx</code> 的整条曲线。五点法的意义在于：只要控制住这五个点，图像的形状、周期、最值就都确定了，后面画 <code>y = A·sin(ωx+φ)</code> 也是先算“整体等于这五个值”时的 <code>x</code>。</p>
+
+<p><strong>2）性质【必背】。</strong></p>
+<div class="table-wrap"><table style="table-layout:fixed">
+<colgroup><col style="width:22%"><col style="width:78%"></colgroup>
+<thead>
+<tr><th>项目</th><th>结论（<code>y = sinx</code>）</th></tr>
+</thead>
+<tbody>
+<tr><td>定义域</td><td><code>R</code></td></tr>
+<tr><td>值域</td><td><code>[−1, 1]</code>；当且仅当 <code>x = π/2 + 2kπ</code> 取最大值 1，<code>x = −π/2 + 2kπ</code> 取最小值 −1</td></tr>
+<tr><td>周期</td><td>最小正周期 <code>T = 2π</code></td></tr>
+<tr><td>奇偶性</td><td>奇函数，图像关于<strong>原点</strong>对称</td></tr>
+<tr><td>对称轴</td><td><code>x = kπ + π/2</code>（每条对称轴都过最高点或最低点）</td></tr>
+<tr><td>对称中心</td><td><code>(kπ, 0)</code>（每个零点都是对称中心）</td></tr>
+<tr><td>单调递增</td><td><code>[2kπ − π/2, 2kπ + π/2]</code></td></tr>
+<tr><td>单调递减</td><td><code>[2kπ + π/2, 2kπ + 3π/2]</code></td></tr>
+</tbody>
+</table></div>
+<blockquote class="aside">
+<p><strong>看图记规律</strong>：<code>sinx</code> 从 0 出发先升后降，一个周期内“升—降”各占 <code>π</code>；对称轴在“峰”和“谷”，对称中心在“零点”。这条规律同样适用于余弦、正切，只是起点位置不同。</p>
+</blockquote>
+
+<h3 id="m-ch7-2">2. 余弦函数的图像与性质</h3>
+<p><strong>1）图像。</strong>把 <code>y = sinx</code> 的图像<strong>向左平移 <code>π/2</code></strong> 就得到 <code>y = cosx</code> 的图像（因为 <code>cosx = sin(x + π/2)</code>）。形状与正弦曲线完全相同，只是起点不同：<code>cosx</code> 从最高点 1 出发。</p>
+<pre><code class="language-text">x:      0        π/2        π        3π/2       2π
+y:      1         0        −1         0         1
+</code></pre>
+
+<p><strong>2）性质【必背】。</strong></p>
+<div class="table-wrap"><table style="table-layout:fixed">
+<colgroup><col style="width:22%"><col style="width:39%"><col style="width:39%"></colgroup>
+<thead>
+<tr><th>项目</th><th><code>y = sinx</code></th><th><code>y = cosx</code></th></tr>
+</thead>
+<tbody>
+<tr><td>定义域 / 值域</td><td><code>R</code> / <code>[−1, 1]</code></td><td><code>R</code> / <code>[−1, 1]</code></td></tr>
+<tr><td>最小正周期</td><td><code>2π</code></td><td><code>2π</code></td></tr>
+<tr><td>奇偶性</td><td>奇函数（关于原点对称）</td><td>偶函数（关于 <strong>y 轴</strong>对称）</td></tr>
+<tr><td>对称轴</td><td><code>x = kπ + π/2</code></td><td><code>x = kπ</code></td></tr>
+<tr><td>对称中心</td><td><code>(kπ, 0)</code></td><td><code>(kπ + π/2, 0)</code></td></tr>
+<tr><td>单调递增</td><td><code>[2kπ − π/2, 2kπ + π/2]</code></td><td><code>[2kπ − π, 2kπ]</code></td></tr>
+<tr><td>单调递减</td><td><code>[2kπ + π/2, 2kπ + 3π/2]</code></td><td><code>[2kπ, 2kπ + π]</code></td></tr>
+<tr><td>最值点</td><td>max 1：<code>π/2 + 2kπ</code>；min −1：<code>−π/2 + 2kπ</code></td><td>max 1：<code>2kπ</code>；min −1：<code>π + 2kπ</code></td></tr>
+</tbody>
+</table></div>
+<p><strong>结论</strong>：两个函数的性质可以“整体平移”互推——把正弦的每条结论里的 <code>x</code> 换成 <code>x + π/2</code>，就得到余弦的结论。记一条、推一条，比背两张表可靠。</p>
+
+<h3 id="m-ch7-3">3. 正切函数</h3>
+<p><strong>1）定义域与值域。</strong><code>y = tanx = sinx/cosx</code>，故 <code>cosx ≠ 0</code>，即</p>
+<pre><code class="language-text">定义域：{x | x ≠ kπ + π/2, k∈Z}      值域：R
+</code></pre>
+<p><strong>2）图像与性质【必背】。</strong></p>
+<div class="table-wrap"><table style="table-layout:fixed">
+<colgroup><col style="width:22%"><col style="width:78%"></colgroup>
+<thead>
+<tr><th>项目</th><th>结论（<code>y = tanx</code>）</th></tr>
+</thead>
+<tbody>
+<tr><td>最小正周期</td><td><code>T = π</code>（<strong>不是 2π</strong>，这是全章最高频的失分点）</td></tr>
+<tr><td>奇偶性</td><td>奇函数</td></tr>
+<tr><td>对称中心</td><td><code>(kπ/2, 0)</code>，无对称轴</td></tr>
+<tr><td>单调性</td><td>在每一个区间 <code>(kπ − π/2, kπ + π/2)</code> 内单调递增</td></tr>
+<tr><td>整体单调性</td><td><strong>在整个定义域上不具备单调性</strong>，不能跨区间比较大小</td></tr>
+<tr><td>渐近线</td><td><code>x = kπ + π/2</code>，图像向两侧无限延伸，与渐近线永不相交</td></tr>
+</tbody>
+</table></div>
+<blockquote class="warning">
+<p><strong>【易错】正切三条“反常识”结论</strong>：<br />
+① 周期是 <code>π</code>；<br />
+② 定义域是“挖掉”若干点的集合，写单调区间时<strong>不能写成 <code>[kπ − π/2, kπ + π/2]</code></strong>（端点取不到，必须用开区间）；<br />
+③ 虽然每个区间内都递增，但整体<strong>不是</strong>增函数——例如 <code>tan(π/3) = √3 &gt; 0 &gt; tan(2π/3) = −√3</code>，而 <code>π/3 &lt; 2π/3</code>。</p>
+</blockquote>
+
+<h3 id="m-ch7-4">4. 函数 <code>y = A·sin(ωx + φ)</code>（A &gt; 0，ω &gt; 0）</h3>
+<p><strong>1）四个量的含义。</strong><code>A</code> 为<strong>振幅</strong>（决定值域 <code>[−A, A]</code>）；<code>T = 2π/ω</code> 为<strong>周期</strong>；<code>ωx + φ</code> 为<strong>相位</strong>；<code>φ</code> 为<strong>初相</strong>。</p>
+
+<p><strong>2）图像变换的两条路径（易错重点）。</strong></p>
+<div class="table-wrap"><table style="table-layout:fixed">
+<colgroup><col style="width:16%"><col style="width:42%"><col style="width:42%"></colgroup>
+<thead>
+<tr><th>路径</th><th>操作顺序</th><th>平移量</th></tr>
+</thead>
+<tbody>
+<tr><td>先平移后伸缩</td><td><code>y=sinx</code> →（左移 <code>φ</code>）→ <code>y=sin(x+φ)</code> →（横坐标变为 <code>1/ω</code>）→ <code>y=sin(ωx+φ)</code> →（纵坐标变为 <code>A</code> 倍）→ <code>y=A·sin(ωx+φ)</code></td><td>平移 <code>|φ|</code> 个单位</td></tr>
+<tr><td>先伸缩后平移</td><td><code>y=sinx</code> →（横坐标变为 <code>1/ω</code>）→ <code>y=sin(ωx)</code> →（左移 <code>φ/ω</code>）→ <code>y=sin(ωx+φ)</code> →（纵坐标变为 <code>A</code> 倍）→ 同上</td><td>平移 <code>|φ|/ω</code> 个单位</td></tr>
+</tbody>
+</table></div>
+<p><strong>为什么不同</strong>：横坐标压缩后，<code>x</code> 轴上的“1 个单位”对应的相位变化被放大了 <code>ω</code> 倍，所以先伸缩时只需移动 <code>φ/ω</code>。判断口诀：<strong>“平移量看 <code>x</code> 前面有没有 <code>ω</code>”</strong>——有 <code>ω</code> 就除以 <code>ω</code>。<br />
+<strong>纵向伸缩</strong>：<code>y = A·sin(ωx+φ)</code> 的纵坐标变为原来的 <code>A</code> 倍，横坐标不变，值域变 <code>[−A, A]</code>。</p>
+
+<p><strong>3）求性质：整体代换。</strong>把 <code>ωx + φ</code> 整体当作一个角 <code>u</code>，套用正弦函数的结论，再解出 <code>x</code>：</p>
+<pre><code class="language-text">单调递增：−π/2 + 2kπ ≤ ωx + φ ≤ π/2 + 2kπ     解出 x
+单调递减： π/2 + 2kπ ≤ ωx + φ ≤ 3π/2 + 2kπ     解出 x
+对称轴：  ωx + φ = π/2 + kπ                   解出 x
+对称中心：ωx + φ = kπ                         解出 x，中心为 (x, 0)
+</code></pre>
+<p><strong>若 <code>ω &lt; 0</code></strong>：先用诱导公式把 <code>ω</code> 化为正（如 <code>sin(−2x) = −sin2x</code>），再套上面的不等式；直接带着负 <code>ω</code> 解不等式会把增减区间弄反。</p>
+
+<p><strong>4）由图像求解析式。</strong></p>
+<ol>
+<li>由最高点、最低点求 <code>A = (最大值 − 最小值)/2</code>；若图像上下平移过，还要算平衡位置 <code>b = (最大值 + 最小值)/2</code>。</li>
+<li>由周期求 <code>ω</code>：相邻两个最高点（或相邻两个零点、相邻最高点与最低点）之间的横坐标距离分别是 <code>T</code>（或 <code>T/2</code>），再由 <code>ω = 2π/T</code> 求 <code>ω</code>。</li>
+<li>由特殊点求 <code>φ</code>：把某个已知点（优先取最高点、最低点或零点）代入 <code>ωx + φ = π/2 + 2kπ</code> 等，解出 <code>φ</code>，并按题目给的范围（常为 <code>|φ| &lt; π</code> 或 <code>0 &lt; φ &lt; π</code>）取舍。</li>
+</ol>
+
+<p><strong>例20</strong>　求 <code>y = 2sin(2x − π/3)</code> 的最小正周期、单调递增区间与对称轴。</p>
+<blockquote class="aside">
+<p><strong>解</strong>：<code>T = 2π/2 = π</code>。<br />
+增区间：<code>−π/2 + 2kπ ≤ 2x − π/3 ≤ π/2 + 2kπ</code>，两边加 <code>π/3</code> 再除以 2，得 <code>−π/12 + kπ ≤ x ≤ 5π/12 + kπ</code>。<br />
+对称轴：<code>2x − π/3 = π/2 + kπ</code>，得 <code>x = 5π/12 + kπ/2</code>。</p>
+</blockquote>
+<p><strong>例21</strong>　某函数 <code>y = A·sin(ωx+φ)</code>（<code>A &gt; 0，ω &gt; 0，|φ| &lt; π/2</code>）的图像最高点为 <code>(π/6, 3)</code>，相邻的最低点为 <code>(2π/3, −3)</code>，求解析式。</p>
+<blockquote class="aside">
+<p><strong>解</strong>：<code>A = 3</code>；最高点与相邻最低点的横坐标之差为 <code>T/2</code>，即 <code>2π/3 − π/6 = π/2</code>，故 <code>T = π</code>，<code>ω = 2</code>。<br />
+由最高点：<code>2 × π/6 + φ = π/2 + 2kπ</code>，得 <code>φ = π/6 + 2kπ</code>，取 <code>φ = π/6</code>。<br />
+<strong>答案</strong>：<code>y = 3sin(2x + π/6)</code>。</p>
+</blockquote>
+<p><strong>例22</strong>　把 <code>y = sin(2x + π/3)</code> 的图像向右平移 <code>π/6</code> 个单位，求所得函数解析式。</p>
+<blockquote class="aside">
+<p><strong>解</strong>：右移 <code>π/6</code> 即把 <code>x</code> 换成 <code>x − π/6</code>：<code>y = sin[2(x − π/6) + π/3] = sin2x</code>。<br />
+<strong>要点</strong>：平移永远作用于 <code>x</code> 本身，写成 <code>2x − π/6 + π/3</code> 就错了。</p>
+</blockquote>
+<p><strong>例23</strong>　求 <code>y = 2sin(2x − π/3)</code> 在 <code>[0, π/2]</code> 上的值域。</p>
+<blockquote class="aside">
+<p><strong>解</strong>：由 <code>x∈[0, π/2]</code> 得 <code>2x − π/3 ∈ [−π/3, 2π/3]</code>。在这个整体区间上，<code>sinu</code> 先增（到 <code>u = π/2</code> 取 1）后减（到 <code>u = 2π/3</code> 取 <code>√3/2</code>），最小值在左端点 <code>u = −π/3</code> 取 <code>−√3/2</code>。<br />
+故 <code>sinu ∈ [−√3/2, 1]</code>，<code>y ∈ [−√3, 2]</code>。<br />
+<strong>要点</strong>：闭区间上的值域<strong>必须比较端点与极值点</strong>，不能想当然地把端点代入了事。</p>
+</blockquote>
+
+<h3 id="m-ch7-5">5. 周期性、奇偶性与对称性的综合判断</h3>
+<ul>
+<li><strong>周期</strong>：<code>y = A·sin(ωx+φ)</code>、<code>y = A·cos(ωx+φ)</code> 的周期为 <code>2π/|ω|</code>；<code>y = A·tan(ωx+φ)</code> 的周期为 <code>π/|ω|</code>。含绝对值或平方的式子（如 <code>y = |sinx|</code>、<code>y = sin²x</code>）周期通常减半，用图像判断最稳。</li>
+<li><strong>奇偶性</strong>：先看定义域是否关于原点对称，再看 <code>f(−x)</code> 与 <code>f(x)</code> 的关系。<code>y = A·sin(ωx+φ)</code> 为奇函数 ⇔ <code>φ = kπ</code>；为偶函数 ⇔ <code>φ = kπ + π/2</code>。</li>
+<li><strong>对称性</strong>：把 <code>ωx+φ</code> 整体代入“正弦的对称轴/对称中心”条件即可，不需要记额外公式。</li>
+<li><strong>比较大小</strong>：先化为同名函数，再把两个角“搬”到<strong>同一个单调区间</strong>内，最后用单调性比较。跨区间比较是常见错误。</li>
+</ul>
+<blockquote class="aside">
+<p><strong>【拓展】周期变化模型</strong>：形如 <code>y = A·sin(ωx + φ)</code> 的现实问题（潮汐、气温、单摆、交流电）中，关键是找出<strong>最大值、最小值、周期、初始时刻的相位</strong>四个量。求 <code>φ</code> 时用“<code>t = 0</code> 时的函数值”代入，并按实际意义确定取哪一个解。</p>
+</blockquote>
+
+<h2 id="m-ch8">四、第8章 平面向量</h2>
+
+<h3 id="m-ch8-1">1. 向量的概念</h3>
+<p><strong>1）基本定义。</strong>既有<strong>大小</strong>又有<strong>方向</strong>的量叫向量，记作 <code>a</code> 或 <code>AB</code>；向量 <code>a</code> 的大小叫<strong>模</strong>，记作 <code>|a|</code>。</p>
+<div class="table-wrap"><table style="table-layout:fixed">
+<colgroup><col style="width:20%"><col style="width:80%"></colgroup>
+<thead>
+<tr><th>概念</th><th>定义与要点</th></tr>
+</thead>
+<tbody>
+<tr><td>零向量 <code>0</code></td><td>模为 0 的向量，<strong>方向任意</strong>；规定它与<strong>任一</strong>向量平行</td></tr>
+<tr><td>单位向量</td><td>模为 1 的向量；与非零向量 <code>a</code> 同向的单位向量为 <code>a/|a|</code></td></tr>
+<tr><td>平行（共线）向量</td><td>方向<strong>相同或相反</strong>的非零向量；记作 <code>a ∥ b</code>。向量平行与直线平行不同：两向量可以共线</td></tr>
+<tr><td>相等向量</td><td>方向相同<strong>且</strong>模相等；记作 <code>a = b</code>（与起点位置无关）</td></tr>
+<tr><td>相反向量</td><td>方向相反、模相等的向量；<code>a</code> 的相反向量记为 <code>−a</code></td></tr>
+</tbody>
+</table></div>
+<blockquote class="warning">
+<p><strong>【易错】向量不能比较大小</strong>。模可以比大小（<code>|a| ≥ 0</code>），但向量本身只能说“相等”或“不相等”，写 <code>a &gt; b</code> 是概念性错误。另外 <code>0</code> 与实数 <code>0</code> 不同：<code>a + 0 = a</code> 中的 <code>0</code> 是零向量。</p>
+</blockquote>
+
+<h3 id="m-ch8-2">2. 线性运算</h3>
+<p><strong>1）加法。</strong>两种作图方法：<strong>三角形法则</strong>（首尾相接，从第一个起点指向第二个终点）、<strong>平行四边形法则</strong>（共起点，从公共起点指向对角顶点）。运算律：<code>a + b = b + a</code>，<code>(a + b) + c = a + (b + c)</code>，<code>a + 0 = a</code>。</p>
+<p><strong>2）减法。</strong><code>a − b = a + (−b)</code>，几何上“<strong>共起点，指向被减向量</strong>”：以同一点为起点作 <code>a、b</code>，则 <code>a − b</code> 是从 <code>b</code> 的终点指向 <code>a</code> 的终点的向量。</p>
+<p><strong>3）数乘。</strong><code>λa</code> 的模为 <code>|λ||a|</code>；<code>λ &gt; 0</code> 时与 <code>a</code> 同向，<code>λ &lt; 0</code> 时反向，<code>λ = 0</code> 时为零向量。运算律：<code>λ(μa) = (λμ)a</code>，<code>(λ + μ)a = λa + μa</code>，<code>λ(a + b) = λa + λb</code>。</p>
+<p><strong>4）共线定理【必背】。</strong></p>
+<pre><code class="language-text">b 与 a（a ≠ 0）共线  ⇔  存在唯一实数 λ，使 b = λa
+</code></pre>
+<p>这是<strong>证明三点共线</strong>的核心工具：要证 <code>A、B、C</code> 三点共线，只需证 <code>AB = λ·AC</code>（两向量有公共点 <code>A</code>）。</p>
+<blockquote class="aside">
+<p><strong>【拓展】常用结论</strong>：若 <code>OC = x·OA + y·OB</code>，则 <code>A、B、C</code> 三点共线 ⇔ <code>x + y = 1</code>。这一条在选择题里几乎每年出现。</p>
+</blockquote>
+
+<h3 id="m-ch8-3">3. 向量的坐标表示</h3>
+<p><strong>1）定义。</strong>以与 x 轴、y 轴正方向同向的单位向量 <code>i、j</code> 为基底，任一向量可唯一表示为 <code>a = xi + yj</code>，记作 <code>a = (x, y)</code>，其中 <code>x、y</code> 分别是 <code>a</code> 在 x 轴、y 轴上的<strong>分量</strong>（也叫坐标）。</p>
+<p><strong>2）坐标运算公式【必背】。</strong></p>
+<pre><code class="language-text">a ± b = (x₁ ± x₂, y₁ ± y₂)          λa = (λx₁, λy₁)
+若 A(x₁, y₁)、B(x₂, y₂)，则 AB = (x₂ − x₁, y₂ − y₁)
+中点公式：AB 的中点 M((x₁ + x₂)/2, (y₁ + y₂)/2)
+共线判定：a ∥ b（b ≠ 0）⇔ x₁y₂ − x₂y₁ = 0
+垂直判定：a ⊥ b ⇔ x₁x₂ + y₁y₂ = 0
+模：      |a| = √(x₁² + y₁²)
+</code></pre>
+<p><strong>3）用坐标解题的三步。</strong>① 建系（选直角顶点或对称中心为原点）；② 把关键点写成坐标，求出所需向量；③ 用“共线行列式”“垂直点积”“模公式”翻译成代数条件。</p>
+
+<h3 id="m-ch8-4">4. 向量的数量积（内积）</h3>
+<p><strong>1）夹角。</strong>两个非零向量<strong>共起点</strong>时形成的角 <code>θ</code> 叫夹角，<code>θ ∈ [0, π]</code>；<code>θ = π/2</code> 时两向量垂直，<code>θ = 0</code> 时同向，<code>θ = π</code> 时反向。</p>
+<p><strong>2）定义【必背】。</strong></p>
+<pre><code class="language-text">a · b = |a| · |b| · cosθ        （结果是一个实数，不是向量）
+规定：0 与任一非零向量的数量积为 0
+坐标形式：a · b = x₁x₂ + y₁y₂
+</code></pre>
+<p><strong>3）四个核心结论。</strong></p>
+<div class="table-wrap"><table style="table-layout:fixed">
+<colgroup><col style="width:28%"><col style="width:72%"></colgroup>
+<thead>
+<tr><th>结论</th><th>内容</th></tr>
+</thead>
+<tbody>
+<tr><td>垂直</td><td><code>a ⊥ b ⇔ a · b = 0</code>（<code>a、b</code> 为非零向量）</td></tr>
+<tr><td>模</td><td><code>|a| = √(a · a) = √(x₁² + y₁²)</code>；<code>a · a = |a|²</code></td></tr>
+<tr><td>夹角</td><td><code>cosθ = (a · b)/(|a||b|) = (x₁x₂ + y₁y₂)/(√(x₁²+y₁²)·√(x₂²+y₂²))</code></td></tr>
+<tr><td>投影</td><td><code>a</code> 在 <code>b</code> 方向上的投影量为 <code>|a|cosθ = (a · b)/|b|</code>（可正可负，符号由夹角决定）</td></tr>
+</tbody>
+</table></div>
+<p><strong>4）运算律与“三个不能”。</strong>数量积满足<strong>交换律</strong> <code>a·b = b·a</code>、<strong>分配律</strong> <code>a·(b + c) = a·b + a·c</code>、与数乘结合 <code>(λa)·b = λ(a·b)</code>；但</p>
+<ul>
+<li><strong>不满足结合律</strong>：<code>(a·b)·c</code> 是“数乘向量”，而 <code>a·(b·c)</code> 是“向量乘数”，一般 <code>(a·b)c ≠ a(b·c)</code>。</li>
+<li><strong>不能约分</strong>：由 <code>a·b = a·c</code>（<code>a ≠ 0</code>）不能推出 <code>b = c</code>，只能推出 <code>a·(b − c) = 0</code>，即 <code>a ⊥ (b − c)</code> 或 <code>b = c</code>。</li>
+<li><strong>不能开方</strong>：<code>a² = b²</code> 只能推出 <code>|a| = |b|</code>，不能推出 <code>a = b</code>。</li>
+</ul>
+<p><strong>5）常用恒等式。</strong></p>
+<pre><code class="language-text">(a + b)² = a² + 2a·b + b² = |a|² + 2a·b + |b|²
+(a − b)² = |a|² − 2a·b + |b|²
+(a + b)·(a − b) = |a|² − |b|²        |a ± b|² = |a|² ± 2a·b + |b|²
+</code></pre>
+
+<p><strong>例24</strong>　已知 <code>|a| = 2</code>，<code>|b| = 3</code>，<code>a</code> 与 <code>b</code> 的夹角为 60°，求 <code>a·b</code> 与 <code>|a + b|</code>。</p>
+<blockquote class="aside">
+<p><strong>解</strong>：<code>a·b = 2 × 3 × cos60° = 3</code>；<code>|a + b|² = 4 + 9 + 2 × 3 = 19</code>，故 <code>|a + b| = √19</code>。</p>
+</blockquote>
+<p><strong>例25</strong>　已知 <code>a = (1, 2)</code>，<code>b = (−3, 1)</code>，求 <code>a·b</code>、<code>|a + b|</code>、<code>a</code> 与 <code>b</code> 的夹角余弦值。</p>
+<blockquote class="aside">
+<p><strong>解</strong>：<code>a·b = 1 × (−3) + 2 × 1 = −1</code>；<code>a + b = (−2, 3)</code>，<code>|a + b| = √13</code>；<code>|a| = √5</code>，<code>|b| = √10</code>，<code>cosθ = −1/√50 = −√2/10</code>，故夹角为钝角。</p>
+</blockquote>
+<p><strong>例26</strong>　已知 <code>A(1, 1)</code>，<code>B(3, 5)</code>，<code>C(5, 9)</code>，判断三点是否共线。</p>
+<blockquote class="aside">
+<p><strong>解</strong>：<code>AB = (2, 4)</code>，<code>AC = (4, 8)</code>，<code>2 × 8 − 4 × 4 = 0</code>，故 <code>AB ∥ AC</code>；又有公共点 <code>A</code>，所以 <code>A、B、C</code> 三点共线。</p>
+</blockquote>
+<p><strong>例27</strong>　已知 <code>a = (2, 3)</code>，<code>b = (k, −4)</code>，若 <code>a ⊥ b</code>，求 <code>k</code>；若 <code>a ∥ b</code>，求 <code>k</code>。</p>
+<blockquote class="aside">
+<p><strong>解</strong>：垂直：<code>2k − 12 = 0</code>，<code>k = 6</code>。平行：<code>2 × (−4) − 3k = 0</code>，<code>k = −8/3</code>。</p>
+</blockquote>
+
+<h3 id="m-ch8-5">5. 向量的应用</h3>
+<p><strong>1）几何应用四件事。</strong></p>
+<ul>
+<li><strong>证共线</strong>：<code>AB = λ·AC</code>（坐标形式 <code>x₁y₂ − x₂y₁ = 0</code>）。</li>
+<li><strong>证垂直</strong>：<code>a·b = 0</code>（坐标形式 <code>x₁x₂ + y₁y₂ = 0</code>）。</li>
+<li><strong>求长度</strong>：<code>|AB| = √(a·a)</code>，把线段长度转化为向量模。</li>
+<li><strong>求角</strong>：用夹角公式；求“两直线所成角”时取锐角，即对 <code>cosθ</code> 取绝对值。</li>
+</ul>
+<p><strong>2）物理应用。</strong>力的合成与分解遵循平行四边形法则；位移的合成同理；<strong>做功</strong> <code>W = F·s = |F||s|cosθ</code>，就是力与位移的数量积——只有沿位移方向的分力做功。</p>
+<p><strong>3）与解三角形的关系。</strong>把 <code>△ABC</code> 的边看成向量 <code>a、b、c</code>，由 <code>c = a − b</code> 两边平方得 <code>|c|² = |a|² + |b|² − 2a·b</code>，而 <code>a·b = |a||b|cosC</code>，正是<strong>余弦定理</strong>。所以“向量数量积”与“余弦定理”是同一件事的两种写法：几何题用向量更省力，纯三角形问题用定理更直接。</p>
+
+<h2 id="m-ch9">五、第9章 复数</h2>
+
+<h3 id="m-ch9-1">1. 复数的概念与分类</h3>
+<p><strong>1）定义。</strong>形如 <code>z = a + bi</code>（<code>a、b∈R</code>）的数叫<strong>复数</strong>，其中 <code>i</code> 叫虚数单位，规定 <code>i² = −1</code>。<code>a</code> 叫<strong>实部</strong>，<code>b</code> 叫<strong>虚部</strong>。</p>
+<blockquote class="warning">
+<p><strong>【易错】虚部是 <code>b</code>，不是 <code>bi</code></strong>。例如 <code>z = 3 − 2i</code> 的虚部是 <code>−2</code>（带符号），写成 <code>−2i</code> 或 <code>2</code> 都错。</p>
+</blockquote>
+<p><strong>2）分类。</strong></p>
+<div class="table-wrap"><table style="table-layout:fixed">
+<colgroup><col style="width:26%"><col style="width:37%"><col style="width:37%"></colgroup>
+<thead>
+<tr><th>类别</th><th>条件</th><th>例子</th></tr>
+</thead>
+<tbody>
+<tr><td>实数</td><td><code>b = 0</code></td><td><code>5、−3、0</code></td></tr>
+<tr><td>虚数</td><td><code>b ≠ 0</code></td><td><code>2i、3 − 2i</code></td></tr>
+<tr><td>纯虚数</td><td><code>a = 0</code> <strong>且</strong> <code>b ≠ 0</code></td><td><code>2i、−i</code></td></tr>
+</tbody>
+</table></div>
+<p><strong>3）复数相等。</strong><code>a + bi = c + di</code>（<code>a、b、c、d∈R</code>）<code>⇔ a = c</code> 且 <code>b = d</code>。这一条是把复数问题转化为<strong>实数方程组</strong>的钥匙。</p>
+<p><strong>例28</strong>　已知 <code>z = (m² − 1) + (m + 1)i</code> 是纯虚数，求实数 <code>m</code>。</p>
+<blockquote class="aside">
+<p><strong>解</strong>：需实部为 0 且虚部不为 0：<code>m² − 1 = 0</code> 得 <code>m = ±1</code>；<code>m + 1 ≠ 0</code> 得 <code>m ≠ −1</code>。故 <code>m = 1</code>。<br />
+<strong>要点</strong>：只解 <code>m² − 1 = 0</code> 会得到两个答案，<strong>必须补验虚部不为 0</strong>——这是纯虚数题的固定陷阱。</p>
+</blockquote>
+
+<h3 id="m-ch9-2">2. 复数的四则运算</h3>
+<p><strong>1）加减法。</strong>实部与实部、虚部与虚部分别相加减：<code>(a + bi) ± (c + di) = (a ± c) + (b ± d)i</code>。</p>
+<p><strong>2）乘法。</strong>按多项式乘法展开，<strong>把 <code>i²</code> 换成 <code>−1</code></strong>：</p>
+<pre><code class="language-text">(a + bi)(c + di) = (ac − bd) + (ad + bc)i
+</code></pre>
+<p><strong>3）共轭复数。</strong><code>z = a + bi</code> 的共轭为 <code>z̄ = a − bi</code>（实部相同、虚部相反）。重要性质：</p>
+<pre><code class="language-text">z · z̄ = a² + b² = |z|²        z + z̄ = 2a（实数）        z − z̄ = 2bi（纯虚数或 0）
+</code></pre>
+<p><strong>4）除法：分母实数化。</strong>分子分母同乘分母的共轭复数：</p>
+<pre><code class="language-text">(a + bi)/(c + di) = [(a + bi)(c − di)] / (c² + d²)
+</code></pre>
+<p><strong>5）<code>i</code> 的幂与必记结论。</strong></p>
+<pre><code class="language-text">i¹ = i      i² = −1      i³ = −i      i⁴ = 1      （周期 4，iⁿ 看 n 除以 4 的余数）
+(1 + i)² = 2i        (1 − i)² = −2i        1/i = −i        (1 + i)/(1 − i) = i
+</code></pre>
+<p><strong>例29</strong>　化简 <code>(1 + i)/(1 − i) + i²⁰²⁶</code>。</p>
+<blockquote class="aside">
+<p><strong>解</strong>：<code>(1 + i)/(1 − i) = [(1 + i)²]/[(1 − i)(1 + i)] = (2i)/2 = i</code>。<code>2026 ÷ 4</code> 余 2，故 <code>i²⁰²⁶ = i² = −1</code>。原式 <code>= i − 1 = −1 + i</code>。</p>
+</blockquote>
+
+<h3 id="m-ch9-3">3. 复数的几何意义</h3>
+<p><strong>1）复平面。</strong>用 x 轴表示实部、y 轴表示虚部，这样的平面叫<strong>复平面</strong>。复数 <code>z = a + bi</code> 与点 <code>Z(a, b)</code>、以原点为起点的向量 <code>OZ</code> 建立<strong>一一对应</strong>。</p>
+<p><strong>2）模。</strong><code>|z| = |a + bi| = √(a² + b²)</code>，就是向量 <code>OZ</code> 的长度，也等于点 <code>Z</code> 到原点的距离。因此 <code>|z₁ − z₂|</code> 表示复平面上<strong>两点间的距离</strong>。</p>
+<p><strong>3）加法的几何意义。</strong>复数加法对应向量加法，满足平行四边形法则；减法对应“共起点指向被减”。</p>
+<p><strong>4）常见轨迹（把方程翻译成图形）。</strong></p>
+<div class="table-wrap"><table style="table-layout:fixed">
+<colgroup><col style="width:34%"><col style="width:66%"></colgroup>
+<thead>
+<tr><th>方程</th><th>几何意义</th></tr>
+</thead>
+<tbody>
+<tr><td><code>|z − z₀| = r</code></td><td>以 <code>z₀</code> 对应点为圆心、<code>r</code> 为半径的<strong>圆</strong></td></tr>
+<tr><td><code>|z − z₁| = |z − z₂|</code></td><td>线段 <code>z₁z₂</code> 的<strong>垂直平分线</strong></td></tr>
+<tr><td><code>|z − z₁| + |z − z₂| = 2a</code>（<code>2a &gt; |z₁z₂|</code>）</td><td>以 <code>z₁、z₂</code> 为焦点的<strong>椭圆</strong></td></tr>
+</tbody>
+</table></div>
+<p><strong>例30</strong>　已知 <code>z = 3 + 4i</code>，求 <code>|z|</code>、<code>z̄</code>、<code>z·z̄</code>，并说明 <code>|z − 1| = 2</code> 的几何意义。</p>
+<blockquote class="aside">
+<p><strong>解</strong>：<code>|z| = √(9 + 16) = 5</code>；<code>z̄ = 3 − 4i</code>；<code>z·z̄ = 25 = |z|²</code>。<br />
+<code>|z − 1| = 2</code> 表示复平面上以点 <code>(1, 0)</code> 为圆心、半径 2 的圆。</p>
+</blockquote>
+
+<h3 id="m-ch9-4">4. 实系数一元二次方程</h3>
+<p>对 <code>ax² + bx + c = 0</code>（<code>a、b、c∈R，a ≠ 0</code>），判别式 <code>Δ = b² − 4ac</code>：</p>
+<div class="table-wrap"><table style="table-layout:fixed">
+<colgroup><col style="width:22%"><col style="width:78%"></colgroup>
+<thead>
+<tr><th>判别式</th><th>根的情况</th></tr>
+</thead>
+<tbody>
+<tr><td><code>Δ &gt; 0</code></td><td>两个不相等的实根 <code>x = (−b ± √Δ)/(2a)</code></td></tr>
+<tr><td><code>Δ = 0</code></td><td>两个相等的实根 <code>x = −b/(2a)</code></td></tr>
+<tr><td><code>Δ &lt; 0</code></td><td>一对<strong>共轭虚根</strong> <code>x = (−b ± √(−Δ)·i)/(2a)</code></td></tr>
+</tbody>
+</table></div>
+<p><strong>韦达定理在复数范围内仍成立</strong>：<code>x₁ + x₂ = −b/a</code>，<code>x₁x₂ = c/a</code>。实系数方程的虚根<strong>成对出现</strong>，且互为共轭。</p>
+<p><strong>例31</strong>　解方程 <code>x² + 2x + 5 = 0</code>。</p>
+<blockquote class="aside">
+<p><strong>解</strong>：<code>Δ = 4 − 20 = −16 &lt; 0</code>，<code>√(−Δ) = 4</code>，故 <code>x = (−2 ± 4i)/2 = −1 ± 2i</code>。<br />
+<strong>验证</strong>：两根之和 <code>−2</code>、之积 <code>(−1)² + 4 = 5</code>，与韦达定理一致。</p>
+</blockquote>
+
+<h3 id="m-ch9-5">5. 复数的三角形式（选学）</h3>
+<p><strong>1）形式。</strong>设 <code>z = a + bi</code> 对应点 <code>(a, b)</code>，令 <code>r = |z| = √(a² + b²)</code>，<code>θ</code> 为向量 <code>OZ</code> 与 x 轴正方向的夹角（叫<strong>辐角</strong>），则</p>
+<pre><code class="language-text">z = r(cosθ + i·sinθ)，其中 a = r·cosθ，b = r·sinθ
+</code></pre>
+<p><strong>2）乘、除、乘方。</strong></p>
+<pre><code class="language-text">乘法：模相乘，辐角相加        z₁z₂ = r₁r₂[cos(θ₁+θ₂) + i·sin(θ₁+θ₂)]
+除法：模相除，辐角相减
+乘方（棣莫弗公式）：zⁿ = rⁿ(cos nθ + i·sin nθ)
+开方：z 的 n 次方根有 n 个，模都是 r^(1/n)，辐角均匀分布，相邻相差 2π/n
+</code></pre>
+<blockquote class="aside">
+<p><strong>【拓展】几何直观</strong>：乘以 <code>i</code> 相当于把向量<strong>逆时针旋转 90°</strong>（模不变）；乘以 <code>r(cosθ + isinθ)</code> 相当于“长度乘 <code>r</code>、角度加 <code>θ</code>”的旋转伸缩。这条性质是复数在平面几何、交流电中的核心用途。<br />
+上海高一阶段三角形式属选学内容，重点掌握“模与辐角”的含义，公式会套用即可。</p>
+</blockquote>
+
+<h2 id="m-formula">六、公式速查</h2>
+<p>考前把这一节过一遍：能默写就打勾，卡住就回到对应小节重看。</p>
+
+<h3 id="m-formula-1">1. 角与三角函数定义</h3>
+<div class="table-wrap"><table style="table-layout:fixed">
+<colgroup><col style="width:26%"><col style="width:74%"></colgroup>
+<thead>
+<tr><th>项目</th><th>公式</th></tr>
+</thead>
+<tbody>
+<tr><td>终边相同的角</td><td><code>S = {β | β = α + 2kπ, k∈Z}</code></td></tr>
+<tr><td>弧度与角度</td><td><code>180° = π rad</code>；<code>1 rad ≈ 57.3°</code>；度化弧度乘 <code>π/180</code></td></tr>
+<tr><td>弧长 / 扇形面积</td><td><code>l = |α|·r</code>；<code>S = (1/2)lr = (1/2)|α|r²</code></td></tr>
+<tr><td>定义</td><td><code>sinα = y/r</code>，<code>cosα = x/r</code>，<code>tanα = y/x</code>，<code>cotα = x/y</code>，<code>r = √(x²+y²)</code></td></tr>
+<tr><td>平方关系</td><td><code>sin²α + cos²α = 1</code></td></tr>
+<tr><td>商关系</td><td><code>tanα = sinα/cosα</code>；<code>cotα = cosα/sinα</code>；<code>tanα·cotα = 1</code></td></tr>
+<tr><td>常用变形</td><td><code>(sinα ± cosα)² = 1 ± 2sinαcosα</code>；<code>1 + tan²α = 1/cos²α</code></td></tr>
+</tbody>
+</table></div>
+
+<h3 id="m-formula-2">2. 恒等变换</h3>
+<div class="table-wrap"><table style="table-layout:fixed">
+<colgroup><col style="width:24%"><col style="width:76%"></colgroup>
+<thead>
+<tr><th>公式</th><th>内容</th></tr>
+</thead>
+<tbody>
+<tr><td>和差（sin）</td><td><code>sin(α ± β) = sinαcosβ ± cosαsinβ</code></td></tr>
+<tr><td>和差（cos）</td><td><code>cos(α ± β) = cosαcosβ ∓ sinαsinβ</code></td></tr>
+<tr><td>和差（tan）</td><td><code>tan(α ± β) = (tanα ± tanβ)/(1 ∓ tanα·tanβ)</code></td></tr>
+<tr><td>二倍角</td><td><code>sin2α = 2sinαcosα</code>；<code>cos2α = cos²α − sin²α = 2cos²α − 1 = 1 − 2sin²α</code>；<code>tan2α = 2tanα/(1 − tan²α)</code></td></tr>
+<tr><td>降幂</td><td><code>sin²α = (1 − cos2α)/2</code>；<code>cos²α = (1 + cos2α)/2</code></td></tr>
+<tr><td>辅助角</td><td><code>a·sinx + b·cosx = √(a²+b²)·sin(x+φ)</code>，<code>tanφ = b/a</code></td></tr>
+<tr><td>特例</td><td><code>sinx ± cosx = √2 sin(x ± π/4)</code>；<code>sinx ± √3cosx = 2sin(x ± π/3)</code></td></tr>
+<tr><td>常用值</td><td><code>sin15° = (√6−√2)/4</code>；<code>cos15° = (√6+√2)/4</code>；<code>tan15° = 2−√3</code>；<code>tan75° = 2+√3</code></td></tr>
+</tbody>
+</table></div>
+
+<h3 id="m-formula-3">3. 解三角形</h3>
+<div class="table-wrap"><table style="table-layout:fixed">
+<colgroup><col style="width:24%"><col style="width:76%"></colgroup>
+<thead>
+<tr><th>定理</th><th>公式与变形</th></tr>
+</thead>
+<tbody>
+<tr><td>正弦定理</td><td><code>a/sinA = b/sinB = c/sinC = 2R</code>；<code>a = 2R·sinA</code>；<code>a : b : c = sinA : sinB : sinC</code></td></tr>
+<tr><td>余弦定理</td><td><code>a² = b² + c² − 2bc·cosA</code>；<code>cosA = (b² + c² − a²)/(2bc)</code></td></tr>
+<tr><td>面积</td><td><code>S = (1/2)ab·sinC</code>；<code>S = abc/(4R)</code>；<code>S = (1/2)(a+b+c)·r</code></td></tr>
+<tr><td>内角和</td><td><code>A + B + C = π</code>；<code>sin(A+B) = sinC</code>，<code>cos(A+B) = −cosC</code></td></tr>
+<tr><td>形状判断</td><td>最大角余弦 <code>&gt; 0 / = 0 / &lt; 0</code> 分别对应锐角、直角、钝角三角形</td></tr>
+</tbody>
+</table></div>
+
+<h3 id="m-formula-4">4. 三角函数性质（<code>ω &gt; 0</code>）</h3>
+<div class="table-wrap"><table style="table-layout:fixed">
+<colgroup><col style="width:20%"><col style="width:80%"></colgroup>
+<thead>
+<tr><th>函数</th><th>关键结论</th></tr>
+</thead>
+<tbody>
+<tr><td><code>sinx</code></td><td>周期 <code>2π</code>；奇函数；增 <code>[−π/2+2kπ, π/2+2kπ]</code>；对称轴 <code>x = π/2 + kπ</code>；对称中心 <code>(kπ, 0)</code></td></tr>
+<tr><td><code>cosx</code></td><td>周期 <code>2π</code>；偶函数；增 <code>[−π+2kπ, 2kπ]</code>；对称轴 <code>x = kπ</code>；对称中心 <code>(π/2 + kπ, 0)</code></td></tr>
+<tr><td><code>tanx</code></td><td>周期 <code>π</code>；奇函数；在每个 <code>(−π/2+kπ, π/2+kπ)</code> 内递增；对称中心 <code>(kπ/2, 0)</code></td></tr>
+<tr><td><code>y = A·sin(ωx+φ)</code></td><td>值域 <code>[−A, A]</code>；<code>T = 2π/ω</code>；增区间解 <code>−π/2+2kπ ≤ ωx+φ ≤ π/2+2kπ</code>；对称轴解 <code>ωx+φ = π/2 + kπ</code></td></tr>
+<tr><td>变换</td><td>先平移：移 <code>|φ|</code>；先伸缩：移 <code>|φ|/ω</code></td></tr>
+</tbody>
+</table></div>
+
+<h3 id="m-formula-5">5. 平面向量</h3>
+<div class="table-wrap"><table style="table-layout:fixed">
+<colgroup><col style="width:24%"><col style="width:76%"></colgroup>
+<thead>
+<tr><th>项目</th><th>公式</th></tr>
+</thead>
+<tbody>
+<tr><td>坐标运算</td><td><code>a ± b = (x₁ ± x₂, y₁ ± y₂)</code>；<code>λa = (λx₁, λy₁)</code>；<code>AB = (x₂−x₁, y₂−y₁)</code></td></tr>
+<tr><td>共线</td><td><code>a ∥ b ⇔ x₁y₂ − x₂y₁ = 0</code>；共线定理 <code>b = λa</code></td></tr>
+<tr><td>垂直</td><td><code>a ⊥ b ⇔ x₁x₂ + y₁y₂ = 0</code></td></tr>
+<tr><td>数量积</td><td><code>a·b = |a||b|cosθ = x₁x₂ + y₁y₂</code></td></tr>
+<tr><td>模与夹角</td><td><code>|a| = √(x₁²+y₁²)</code>；<code>cosθ = (a·b)/(|a||b|)</code></td></tr>
+<tr><td>投影</td><td><code>a</code> 在 <code>b</code> 方向上的投影量 <code>= (a·b)/|b|</code></td></tr>
+<tr><td>恒等式</td><td><code>|a ± b|² = |a|² ± 2a·b + |b|²</code>；<code>(a+b)·(a−b) = |a|² − |b|²</code></td></tr>
+<tr><td>中点</td><td><code>M((x₁+x₂)/2, (y₁+y₂)/2)</code></td></tr>
+</tbody>
+</table></div>
+
+<h3 id="m-formula-6">6. 复数</h3>
+<div class="table-wrap"><table style="table-layout:fixed">
+<colgroup><col style="width:24%"><col style="width:76%"></colgroup>
+<thead>
+<tr><th>项目</th><th>公式</th></tr>
+</thead>
+<tbody>
+<tr><td>乘法</td><td><code>(a+bi)(c+di) = (ac−bd) + (ad+bc)i</code></td></tr>
+<tr><td>除法</td><td><code>(a+bi)/(c+di) = [(a+bi)(c−di)]/(c²+d²)</code></td></tr>
+<tr><td>共轭</td><td><code>z̄ = a − bi</code>；<code>z·z̄ = a² + b² = |z|²</code></td></tr>
+<tr><td>模</td><td><code>|z| = √(a² + b²)</code>；<code>|z₁ − z₂|</code> 为两点间距离</td></tr>
+<tr><td><code>i</code> 的幂</td><td><code>i¹ = i，i² = −1，i³ = −i，i⁴ = 1</code>（按 <code>n mod 4</code> 取）</td></tr>
+<tr><td>常见结论</td><td><code>(1+i)² = 2i</code>；<code>(1−i)² = −2i</code>；<code>(1+i)/(1−i) = i</code>；<code>1/i = −i</code></td></tr>
+<tr><td>虚根</td><td><code>Δ &lt; 0</code> 时 <code>x = (−b ± √(−Δ)·i)/(2a)</code>；韦达定理仍成立</td></tr>
+<tr><td>三角形式</td><td><code>z = r(cosθ + isinθ)</code>；乘：模乘角加；乘方：<code>rⁿ(cosnθ + isinnθ)</code></td></tr>
+</tbody>
+</table></div>
+
+<h2 id="m-models">七、解题模板</h2>
+<p>下面 7 个模板覆盖了本册绝大部分大题。做题时先判断“这题属于哪个模板”，再按步骤走，比凭感觉变形稳得多。</p>
+
+<h3 id="m-models-1">模板1　给值求值</h3>
+<ol>
+<li><strong>定象限</strong>：由已知条件（角所在象限或函数值符号）确定目标角的范围。</li>
+<li><strong>补函数值</strong>：用 <code>sin² + cos² = 1</code> 或 <code>tan = sin/cos</code> 求出缺少的 <code>sin、cos、tan</code>，<strong>符号由象限决定</strong>。</li>
+<li><strong>代公式</strong>：把所求角拆成已知角的和差或倍数，代入和差、二倍角公式。</li>
+<li><strong>验算</strong>：结果是否符合该角的范围（如 <code>α∈(0, π/2)</code> 时 <code>cosα &gt; 0</code>）。</li>
+</ol>
+
+<h3 id="m-models-2">模板2　给值求角</h3>
+<ol>
+<li>先求目标角的<strong>某一个三角函数值</strong>（优先选在该角范围内单调的函数：范围在 <code>(0, π)</code> 用 cos，范围在 <code>(−π/2, π/2)</code> 用 sin 或 tan）。</li>
+<li>由 <code>α、β</code> 的范围推出 <code>α ± β</code> 的<strong>整体范围</strong>。</li>
+<li>在该范围内找唯一满足函数值的角。<strong>范围一定要写，否则无法排除另一个解。</strong></li>
+</ol>
+
+<h3 id="m-models-3">模板3　化简与证明</h3>
+<ol>
+<li><strong>切化弦</strong>：把所有 <code>tan、cot</code> 换成 <code>sin、cos</code>，通分。</li>
+<li><strong>角的配凑</strong>：把“不统一的角”用已知角表示，如 <code>2α = (α+β) + (α−β)</code>。</li>
+<li><strong>降幂/升幂</strong>：遇平方降幂，遇单角升倍角。</li>
+<li><strong>约分与合并</strong>：用 <code>sin² + cos² = 1</code>、和差公式逆用消项。</li>
+<li><strong>证明题从复杂的一边往简单的一边化</strong>，不要两边同时乱变。</li>
+</ol>
+
+<h3 id="m-models-4">模板4　<code>y = A·sin(ωx+φ)</code> 五步法</h3>
+<ol>
+<li><strong>化标准式</strong>：用辅助角公式把 <code>a·sin + b·cos</code> 化成一个正弦；若 <code>ω &lt; 0</code> 先化正。</li>
+<li><strong>读参数</strong>：写出 <code>A、ω、φ</code>，算出 <code>T = 2π/ω</code>、值域 <code>[−A, A]</code>。</li>
+<li><strong>整体代换</strong>：令 <code>u = ωx + φ</code>，把题目要求的“增区间/减区间/对称轴/对称中心/最值点”翻译成对 <code>u</code> 的条件。</li>
+<li><strong>解出 x</strong>：解不等式或方程，注意 <code>k∈Z</code> 不能丢。</li>
+<li><strong>限定范围时</strong>：把 <code>x</code> 的范围换算成 <code>u</code> 的范围，再在 <code>sinu</code> 的图像上找最值（比较端点与极值点）。</li>
+</ol>
+
+<h3 id="m-models-5">模板5　解三角形（选工具流程）</h3>
+<pre><code class="language-text">已知条件是什么？
+├─ 两角 + 任一边（AAS/ASA） ────────────→ 正弦定理（先求第三角）
+├─ 两边 + 其中一边的对角（SSA） ────────→ 正弦定理 + 讨论解的个数
+├─ 两边 + 夹角（SAS） ──────────────────→ 余弦定理求第三边，再求角
+├─ 三边（SSS） ─────────────────────────→ 余弦定理求角（先求最大角）
+└─ 求面积 ──────────────────────────────→ S = (1/2)ab·sinC（先凑出夹角）
+</code></pre>
+<p><strong>三条经验</strong>：① 求角优先用余弦定理（结果唯一，不需要讨论）；② 出现 <code>a² + b² − c²</code> 这类结构立刻想到余弦定理；③ 边角混合的等式，统一“边化角”（用 <code>a = 2RsinA</code>）或“角化边”（用 <code>sinA = a/2R</code>）后再整理。</p>
+
+<h3 id="m-models-6">模板6　向量的数量积与几何问题</h3>
+<ol>
+<li><strong>能建系就建系</strong>：把图形放在坐标平面上，写出关键点坐标（优先选直角顶点、中心为原点）。</li>
+<li><strong>求向量</strong>：用“终点减起点”写出所需向量。</li>
+<li><strong>翻译条件</strong>：垂直 → 点积为 0；平行 → 行列式为 0；长度 → 模公式；夹角 → 夹角公式。</li>
+<li><strong>解方程</strong>：把几何条件变成关于参数的方程，解完<strong>回到图形检验</strong>（是否在线段上、是否锐角）。</li>
+</ol>
+
+<h3 id="m-models-7">模板7　复数化简</h3>
+<ol>
+<li>先看有没有 <code>i</code> 的高次幂：用 <code>n mod 4</code> 化简。</li>
+<li>有分母就<strong>分子分母同乘分母的共轭</strong>，把分母变成实数 <code>c² + d²</code>。</li>
+<li>整理成 <code>a + bi</code> 的标准形式，再回答“实部、虚部、模、共轭、对应点坐标”。</li>
+<li>涉及“纯虚数/实数”条件时，列出实部、虚部的方程组，并补验另一部分不为 0。</li>
+</ol>
+
+<h2 id="m-errors">八、易错点清单</h2>
+<blockquote class="warning">
+<p><strong>【易错①】终边相同的角写成 <code>α + kπ</code></strong>：应为 <code>α + 2kπ</code>（角度制 <code>α + k·360°</code>），少一个 2 就漏掉一半解。</p>
+<p><strong>【易错②】弧度制与角度制混用</strong>：<code>l = |α|r</code>、<code>S = (1/2)|α|r²</code> 里的 <code>α</code> 必须是弧度；把 <code>30</code> 直接代进去必错。</p>
+<p><strong>【易错③】象限符号判断漏项</strong>：先定终边在第几象限再定符号；终边在坐标轴上的角（轴线角）要单独算，不能套象限结论。</p>
+<p><strong>【易错④】诱导公式“变名”与符号记反</strong>：<code>π/2 ± α</code> 组一定变名，<code>π ± α</code> 组不变名；符号看“把 α 当锐角时原角所在象限的<strong>原函数</strong>符号”。</p>
+<p><strong>【易错⑤】开方漏 <code>±</code></strong>：由 <code>(sinα − cosα)² = m</code> 求 <code>sinα − cosα</code> 时必须讨论符号，用 <code>sinαcosα</code> 的符号或象限判定。</p>
+<p><strong>【易错⑥】正切周期当成 <code>2π</code></strong>：<code>tan</code> 的周期是 <code>π</code>；通解加 <code>kπ</code> 而不是 <code>2kπ</code>。</p>
+<p><strong>【易错⑦】以为正切在整个定义域上递增</strong>：它只在每个 <code>(−π/2 + kπ, π/2 + kπ)</code> 内递增，跨区间比较大小会出错。</p>
+<p><strong>【易错⑧】周期公式漏绝对值</strong>：<code>T = 2π/|ω|</code>；<code>ω &lt; 0</code> 时先化正再求单调区间，否则增减区间正好相反。</p>
+<p><strong>【易错⑨】平移量算错</strong>：先平移后伸缩移 <code>|φ|</code>，先伸缩后平移移 <code>|φ|/ω</code>；平移只作用于 <code>x</code>，不是作用于 <code>ωx</code>。</p>
+<p><strong>【易错⑩】单调区间忘记整体代换</strong>：必须先把 <code>ωx + φ</code> 整体放进 <code>[−π/2 + 2kπ, π/2 + 2kπ]</code>，再解出 <code>x</code>，不能直接对 <code>x</code> 套正弦的区间。</p>
+<p><strong>【易错⑪】SSA 型不讨论解的个数</strong>：已知两边及一边的对角时，可能 0 解、1 解、2 解；求出 <code>sinB</code> 后要检验 <code>A + B &lt; π</code>。</p>
+<p><strong>【易错⑫】把数量积当实数随意运算</strong>：<code>(a·b)c ≠ a(b·c)</code>；<code>a·b = a·c</code> 不能约去 <code>a</code>；<code>a² = b²</code> 不能推出 <code>a = b</code>。</p>
+<p><strong>【易错⑬】混淆“平行”与“相等”</strong>：平行只看方向（相同或相反），相等要求方向相同且模相等；零向量方向任意，与任一向量平行。</p>
+<p><strong>【易错⑭】认为向量可以比较大小</strong>：只有模能比大小，向量本身只能说相等或不相等。</p>
+<p><strong>【易错⑮】纯虚数条件只写 <code>a = 0</code></strong>：必须同时 <code>b ≠ 0</code>，否则把实数 0 也当成纯虚数。</p>
+<p><strong>【易错⑯】虚部写成 <code>bi</code> 或漏符号</strong>：<code>z = 3 − 2i</code> 的虚部是 <code>−2</code>。</p>
+<p><strong>【易错⑰】拿复数比大小</strong>：两个复数（非实数）不能比较大小；只有都是实数时才能比。</p>
+<p><strong>【易错⑱】由图像求 <code>φ</code> 不取舍</strong>：同一图像可对应无穷多个 <code>φ</code>，必须用题目给的范围（如 <code>|φ| &lt; π/2</code>）筛出唯一值。</p>
+</blockquote>
+
+<h2 id="m-review">九、复盘清单</h2>
+<p>下面每一条都能独立说清、写对，本册知识点就过关了。逐条打勾，卡住的回到对应小节。</p>
+<ul>
+<li class="task-item">写出与给定角终边相同的角的集合，并判断任意角是第几象限角或轴线角。</li>
+<li class="task-item">熟练进行角度与弧度互化，用 <code>l = |α|r</code>、<code>S = (1/2)|α|r²</code> 解决扇形问题。</li>
+<li class="task-item">由终边上一点求六个三角函数值，并说出各象限的符号规律。</li>
+<li class="task-item">默写 <code>0—2π</code> 内 16 个特殊角的 sin、cos、tan 值。</li>
+<li class="task-item">用 <code>sin² + cos² = 1</code> 与商关系求值，并处理 <code>sinα ± cosα</code> 的开方符号。</li>
+<li class="task-item">默写八组诱导公式，会用“奇变偶不变、符号看象限”化简任意角。</li>
+<li class="task-item">已知三角函数值，在指定范围内求出所有角，并写出通解。</li>
+<li class="task-item">默写和差角、二倍角、降幂、辅助角公式，并能逆用（如把 <code>2sinαcosα</code> 认成 <code>sin2α</code>）。</li>
+<li class="task-item">用“角的变换、切化弦、降幂、1 的代换”四条思路完成化简与证明。</li>
+<li class="task-item">默写正弦定理、余弦定理及三种面积公式，说明各自的适用条件。</li>
+<li class="task-item">判断“两边及一边对角”型三角形解的个数，并说明理由。</li>
+<li class="task-item">用仰角、俯角、方位角建立模型，解决测量高度与距离问题。</li>
+<li class="task-item">五点法画出 <code>y = A·sin(ωx+φ)</code>，并写出周期、值域、单调区间、对称轴与对称中心。</li>
+<li class="task-item">说清“先平移后伸缩”与“先伸缩后平移”的平移量差别，并各举一例。</li>
+<li class="task-item">由图像或由最值、周期、特殊点求 <code>y = A·sin(ωx+φ)</code> 的解析式。</li>
+<li class="task-item">比较两个三角函数值的大小（先同名、再同单调区间）。</li>
+<li class="task-item">用三角形法则、平行四边形法则作向量的和与差，说明 <code>a − b</code> 的几何意义。</li>
+<li class="task-item">用共线定理证明三点共线，用坐标行列式判断平行。</li>
+<li class="task-item">默写数量积的定义、坐标公式、夹角与投影公式，说明三个“不能”。</li>
+<li class="task-item">建系解决垂直、长度、夹角问题，并用数量积推导余弦定理。</li>
+<li class="task-item">化简含 <code>i</code> 高次幂与分母的复数式，说出实部、虚部、模、共轭。</li>
+<li class="task-item">判断复数是否为纯虚数（含 <code>b ≠ 0</code> 的验证）。</li>
+<li class="task-item">把 <code>|z − z₀| = r</code> 等方程翻译成复平面上的图形。</li>
+<li class="task-item">解 <code>Δ &lt; 0</code> 的实系数一元二次方程，并用韦达定理验证。</li>
+</ul>
+
+<h2 id="m-src">十、整理说明</h2>
+<ul>
+<li><strong>内容来源</strong>：<code>temp</code> 目录下的《上海高一数学下学期知识点整理.txt》（沪教版新教材必修第二册，第6—9章）。原稿是纲要式条目，本页在此基础上补全了公式细节、判定方法、推导思路、31 道例题与答案、易错点清单与复盘清单。</li>
+<li><strong>教材依据</strong>：沪教版新教材《普通高中教科书·数学·必修第二册》第6章 三角、第7章 三角函数、第8章 平面向量、第9章 复数。各校进度可能前后调整，个别学校会把复数或三角形式放在更后；以学校教学要求为准。</li>
+<li><strong>标记说明</strong>：【必背】为必须默写的内容；【拓展】为帮助理解与解题的补充（如反三角记号、半角所在象限、<code>OC = xOA + yOB</code> 共线结论、复数三角形式的应用），不属教材正文必学范围；【易错】为高频失分点。</li>
+<li><strong>答案口径</strong>：例题答案均按教材公式与上海常见评分口径给出；涉及多解的地方（如 <code>sinα − cosα</code> 的符号、SSA 解的个数）已在文中注明讨论依据。</li>
+<li><strong>页面样式</strong>：沿用《chemistry-g10-s1-framework.html》的版式——左侧目录、信息框、分节表格、易错框、复盘清单，支持 A4 打印（浏览器打印时自动隐藏目录与回顶按钮）。</li>
+</ul>
+
+        </article>
+        <footer class="doc-footer">
+          <span>原文件：上海高一数学下学期知识点整理.txt</span>
+          <span>离线单文件 HTML · 目录与样式已内嵌 · 支持 A4 打印</span>
+        </footer>
+      </div>
+    </main>
+  </div>
+  <a class="to-top" href="#top" aria-label="返回顶部" title="返回顶部">↑</a>
+</body>
+</html>
