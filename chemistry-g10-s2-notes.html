@@ -1,0 +1,1946 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="沪科技版必修第二册第5—7章：金属及其化合物、化学反应速率和化学平衡、常见的有机化合物，含方程式速查、计算模型、35 道例题、易错清单与复盘清单。">
+  <meta name="source-markdown" content="沪科技版必修第二册（第5—7章）教材整理">
+  <title>上海高一下学期化学知识点梳理｜沪科技版必修第二册</title>
+  <style>
+
+:root {
+  --ink: #243744;
+  --ink-soft: #4c6270;
+  --heading: #123b4b;
+  --teal: #0c6d75;
+  --teal-bright: #2197a0;
+  --teal-pale: #eaf6f6;
+  --amber: #d98217;
+  --amber-pale: #fff7eb;
+  --line: #d8e4e9;
+  --paper: #ffffff;
+  --bg: #edf3f6;
+  --code-bg: #102a38;
+  --code-ink: #e9f5f7;
+  --shadow: 0 24px 70px rgba(21, 57, 76, 0.12);
+  --radius: 22px;
+}
+
+* { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 20px;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at 8% 4%, rgba(44, 151, 160, 0.17), transparent 30rem),
+    radial-gradient(circle at 96% 10%, rgba(235, 159, 65, 0.12), transparent 28rem),
+    var(--bg);
+  background-attachment: fixed;
+  font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC",
+    "Source Han Sans SC", "Segoe UI", system-ui, -apple-system, sans-serif;
+  font-size: 16px;
+  line-height: 1.86;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+a {
+  color: #0a6874;
+  text-decoration: none;
+  transition: color 0.15s ease, background-color 0.15s ease;
+}
+a:hover { color: #074b55; text-decoration: underline; }
+a:focus-visible, summary:focus-visible {
+  outline: 3px solid rgba(31, 143, 154, 0.42);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+.skip-link {
+  position: fixed;
+  top: -80px;
+  left: 18px;
+  z-index: 100;
+  padding: 10px 16px;
+  color: #fff;
+  background: #0d5964;
+  border-radius: 0 0 10px 10px;
+}
+.skip-link:focus { top: 0; }
+
+.layout {
+  display: grid;
+  grid-template-columns: 292px minmax(0, 1fr);
+  gap: 28px;
+  width: min(1540px, 100%);
+  margin: 0 auto;
+  padding: 26px;
+}
+
+/* ---------- Sidebar / contents ---------- */
+.sidebar {
+  position: sticky;
+  top: 26px;
+  align-self: start;
+  max-height: calc(100vh - 52px);
+  overflow: auto;
+  padding: 24px 18px 22px;
+  color: #e8f5f7;
+  background:
+    radial-gradient(circle at 100% 0%, rgba(66, 201, 196, 0.18), transparent 16rem),
+    linear-gradient(155deg, #123b50 0%, #0c4a54 58%, #0d5960 100%);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: var(--radius);
+  box-shadow: 0 20px 50px rgba(14, 53, 70, 0.23);
+  scrollbar-width: thin;
+  scrollbar-color: rgba(210, 240, 242, 0.33) transparent;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #fff;
+  text-decoration: none;
+}
+.brand:hover { color: #fff; text-decoration: none; }
+.brand-mark {
+  display: grid;
+  place-items: center;
+  flex: 0 0 48px;
+  width: 48px;
+  height: 48px;
+  color: #0c4650;
+  background: linear-gradient(145deg, #f7dfb1, #efb85f);
+  border-radius: 15px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.66);
+  font-size: 1.45rem;
+  font-weight: 800;
+  line-height: 1;
+}
+.brand-copy { display: flex; flex-direction: column; line-height: 1.45; }
+.brand-copy strong { color: #fff; font-size: 1.06rem; letter-spacing: 0.04em; }
+.brand-copy small { color: #a9d5d9; font-size: 0.77rem; letter-spacing: 0.08em; }
+
+.toc-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 26px 6px 10px;
+  color: #9ad3d6;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+}
+.toc-label::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: rgba(186, 228, 231, 0.2);
+}
+
+.toc ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.toc > ul > li { margin: 3px 0; }
+.toc > ul > li > a {
+  color: #f1fbfc;
+  font-size: 0.91rem;
+  font-weight: 650;
+}
+.toc ul ul {
+  margin: 2px 0 9px 9px;
+  padding-left: 9px;
+  border-left: 1px solid rgba(181, 226, 230, 0.19);
+}
+.toc ul ul li { margin: 0; }
+.toc ul ul a {
+  display: block;
+  padding: 4px 8px;
+  color: #b9dce0;
+  border-radius: 7px;
+  font-size: 0.82rem;
+  line-height: 1.55;
+}
+.toc a {
+  display: block;
+  padding: 5px 8px;
+  color: #d9eef1;
+  border-radius: 7px;
+  text-decoration: none;
+}
+.toc a:hover {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.1);
+  text-decoration: none;
+}
+
+.mobile-toc {
+  display: none;
+  margin: 0 0 14px;
+  color: var(--heading);
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(21, 57, 76, 0.07);
+}
+.mobile-toc summary {
+  padding: 13px 17px;
+  cursor: pointer;
+  font-weight: 700;
+  list-style-position: inside;
+}
+.mobile-toc .toc {
+  max-height: 56vh;
+  overflow: auto;
+  margin: 0;
+  padding: 4px 16px 17px;
+}
+.mobile-toc .toc ul ul a { color: #315868; }
+.mobile-toc .toc > ul > li > a { color: var(--heading); }
+.mobile-toc .toc ul ul { border-left-color: #c8dfe2; }
+
+/* ---------- Main sheet ---------- */
+.sheet {
+  position: relative;
+  min-width: 0;
+  overflow: hidden;
+  padding: 54px clamp(24px, 5vw, 72px) 48px;
+  background: var(--paper);
+  border: 1px solid rgba(208, 224, 231, 0.86);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+.sheet::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 6px;
+  background: linear-gradient(90deg, #0b5965, #2c9da5 46%, #e7aa4f);
+}
+
+article { min-width: 0; }
+
+article > h1 {
+  margin: 0.15em 0 0.68em;
+  color: #0f3445;
+  font-size: clamp(2rem, 4.3vw, 3.05rem);
+  font-weight: 800;
+  letter-spacing: 0.01em;
+  line-height: 1.28;
+}
+article > h1::after {
+  content: "";
+  display: block;
+  width: 78px;
+  height: 5px;
+  margin-top: 22px;
+  background: linear-gradient(90deg, #16818c, #e7a33e);
+  border-radius: 999px;
+}
+
+article h2 {
+  margin: 3.25rem 0 1.2rem;
+  padding-bottom: 0.52rem;
+  color: #0d5260;
+  border-bottom: 2px solid #b7d9de;
+  font-size: clamp(1.52rem, 2.3vw, 1.9rem);
+  font-weight: 750;
+  letter-spacing: 0.015em;
+  line-height: 1.42;
+  scroll-margin-top: 18px;
+}
+article h3 {
+  margin: 2.55rem 0 1rem;
+  padding-left: 0.8rem;
+  color: #124f5e;
+  border-left: 5px solid #24929c;
+  font-size: 1.38rem;
+  font-weight: 750;
+  line-height: 1.48;
+  scroll-margin-top: 18px;
+}
+article h4 {
+  margin: 2.08rem 0 0.72rem;
+  color: #1c5368;
+  font-size: 1.1rem;
+  font-weight: 750;
+  line-height: 1.55;
+  scroll-margin-top: 18px;
+}
+article p { margin: 0.85em 0; }
+article strong { color: #163b4c; font-weight: 750; }
+article hr {
+  margin: 2.3rem 0;
+  border: 0;
+  border-top: 1px solid var(--line);
+}
+
+article ul, article ol {
+  margin: 0.68em 0;
+  padding-left: 1.75em;
+}
+article li { margin: 0.32em 0; padding-left: 0.12em; }
+article li > ul, article li > ol { margin-top: 0.25em; margin-bottom: 0.25em; }
+article ul > li::marker { color: #14808b; }
+article ol > li::marker { color: #0f7380; font-weight: 700; }
+
+/* ---------- Callouts ---------- */
+blockquote {
+  margin: 1.45rem 0;
+  padding: 1.05rem 1.3rem;
+  color: #274d59;
+  background: #eff8f8;
+  border-left: 4px solid #3a9ca7;
+  border-radius: 0 13px 13px 0;
+}
+blockquote > p:first-child { margin-top: 0; }
+blockquote > p:last-child { margin-bottom: 0; }
+
+blockquote.lead {
+  background: linear-gradient(90deg, #edf7f8, #f7fbfc);
+  border-left-color: #208b96;
+  font-weight: 550;
+}
+blockquote.warning {
+  color: #593b17;
+  background: linear-gradient(100deg, #fff7ea, #fffaf3);
+  border-left-color: #dd851f;
+}
+blockquote.warning strong { color: #a5520a; }
+blockquote.aside {
+  color: #425c69;
+  background: #f4f8fa;
+  border-left-color: #769eac;
+  font-size: 0.95rem;
+}
+blockquote.meta {
+  margin: 0 0 1.8rem;
+  padding: 1.4rem 1.55rem;
+  color: #e7f5f7;
+  background:
+    radial-gradient(circle at 100% 0%, rgba(67, 193, 190, 0.24), transparent 17rem),
+    linear-gradient(135deg, #123b50, #0d6069);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-left: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 15px;
+  box-shadow: 0 12px 28px rgba(16, 63, 77, 0.17);
+}
+blockquote.meta strong { color: #ffd99d; }
+
+/* ---------- Code ---------- */
+code {
+  padding: 0.12em 0.4em;
+  color: #125a65;
+  background: #edf6f7;
+  border: 1px solid #d8e9eb;
+  border-radius: 5px;
+  font-family: "Cascadia Mono", Consolas, "SFMono-Regular", Menlo, "Microsoft YaHei", monospace;
+  font-size: 0.93em;
+  overflow-wrap: anywhere;
+}
+pre {
+  margin: 1.15rem 0 1.4rem;
+  padding: 1.15rem 1.35rem;
+  overflow-x: auto;
+  color: var(--code-ink);
+  background:
+    radial-gradient(circle at 100% 0%, rgba(46, 163, 166, 0.14), transparent 18rem),
+    var(--code-bg);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 14px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  font-size: 0.92rem;
+  line-height: 1.68;
+  tab-size: 4;
+}
+pre code {
+  padding: 0;
+  color: inherit;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  font-size: inherit;
+  overflow-wrap: normal;
+}
+
+/* ---------- Tables ---------- */
+.table-wrap {
+  margin: 1.15rem 0 1.55rem;
+  overflow-x: auto;
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  background: #fff;
+  scrollbar-width: thin;
+  scrollbar-color: #aacbd0 #eff5f6;
+}
+table {
+  width: 100%;
+  min-width: 620px;
+  border-collapse: collapse;
+  font-size: 0.94rem;
+  line-height: 1.7;
+}
+thead th {
+  padding: 0.74rem 0.9rem;
+  color: #fff;
+  background: #14515e;
+  border-right: 1px solid rgba(255, 255, 255, 0.14);
+  font-weight: 700;
+  letter-spacing: 0.025em;
+  text-align: left;
+  white-space: nowrap;
+}
+thead th:last-child { border-right: 0; }
+tbody td {
+  padding: 0.7rem 0.9rem;
+  vertical-align: top;
+  border-top: 1px solid #dce8ed;
+  border-right: 1px solid #e9f0f3;
+}
+tbody td:last-child { border-right: 0; }
+tbody tr:nth-child(even) { background: #f8fbfc; }
+tbody tr:hover { background: #eef8f9; }
+tbody td:first-child { color: #17475a; font-weight: 650; }
+td code { white-space: normal; }
+
+/* ---------- Review checklist ---------- */
+li.task-item {
+  position: relative;
+  margin: 0.48em 0;
+  padding-left: 1.85em;
+  list-style: none;
+}
+li.task-item::before {
+  content: "";
+  position: absolute;
+  top: 0.48em;
+  left: 0;
+  width: 1.05em;
+  height: 1.05em;
+  background: #fff;
+  border: 2px solid #29929c;
+  border-radius: 4px;
+  box-shadow: inset 0 0 0 2px #fff;
+}
+
+/* ---------- Footer / floating control ---------- */
+.doc-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px 20px;
+  margin-top: 3.2rem;
+  padding-top: 1.15rem;
+  color: #718692;
+  border-top: 1px solid var(--line);
+  font-size: 0.8rem;
+  line-height: 1.7;
+}
+.to-top {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 20;
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  color: #fff;
+  background: #0d6570;
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  border-radius: 50%;
+  box-shadow: 0 8px 24px rgba(15, 82, 94, 0.26);
+  font-size: 1.24rem;
+  line-height: 1;
+  text-decoration: none;
+}
+.to-top:hover {
+  color: #fff;
+  background: #0a515b;
+  text-decoration: none;
+  transform: translateY(-1px);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 1120px) {
+  .layout {
+    display: block;
+    width: min(1080px, 100%);
+    padding: 16px;
+  }
+  .sidebar { display: none; }
+  .mobile-toc { display: block; }
+  .sheet { padding: 42px clamp(20px, 5vw, 52px) 40px; }
+  .to-top { right: 15px; bottom: 15px; width: 42px; height: 42px; }
+}
+
+@media (max-width: 600px) {
+  body { font-size: 15px; line-height: 1.82; }
+  .layout { padding: 10px; }
+  .sheet { padding: 34px 18px 32px; border-radius: 17px; }
+  article > h1 { font-size: 1.86rem; }
+  article h2 { font-size: 1.42rem; margin-top: 2.65rem; }
+  article h3 { font-size: 1.2rem; }
+  article h4 { font-size: 1.04rem; }
+  blockquote { padding: 0.92rem 1rem; }
+  blockquote.meta { padding: 1.1rem 1.1rem; }
+  pre { padding: 1rem; font-size: 0.84rem; }
+  table { font-size: 0.9rem; }
+  .mobile-toc { border-radius: 12px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  a, .to-top { transition: none; }
+}
+
+/* ---------- Print ---------- */
+@media print {
+  @page { size: A4; margin: 15mm 13mm; }
+  html { scroll-behavior: auto; }
+  body {
+    color: #172b35;
+    background: #fff;
+    font-family: "Microsoft YaHei", "SimSun", sans-serif;
+    font-size: 10.5pt;
+    line-height: 1.65;
+  }
+  .layout { display: block; width: auto; padding: 0; }
+  .sidebar, .mobile-toc, .to-top, .skip-link { display: none !important; }
+  .sheet {
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    overflow: visible;
+  }
+  .sheet::before { display: none; }
+  article > h1 { margin-top: 0; font-size: 23pt; }
+  article > h1::after { margin-top: 10px; height: 3px; }
+  article h2 { margin-top: 1.55em; font-size: 16pt; break-after: avoid; }
+  article h3 { margin-top: 1.35em; font-size: 13pt; break-after: avoid; }
+  article h4 { margin-top: 1.1em; font-size: 11pt; break-after: avoid; }
+  article p, article li { orphans: 3; widows: 3; }
+  article a { color: inherit; text-decoration: none; }
+  blockquote { padding: 0.65em 0.9em; break-inside: avoid; }
+  blockquote.meta { color: #172b35; background: #f0f6f7; border: 1px solid #b9d3d7; box-shadow: none; }
+  blockquote.meta strong { color: #174a59; }
+  blockquote.warning { background: #fff8ee; }
+  code { color: #164b55; background: #f2f6f7; }
+  pre {
+    overflow: visible;
+    color: #17323f;
+    background: #f3f7f8;
+    border: 1px solid #c9dce1;
+    box-shadow: none;
+    font-size: 8.5pt;
+    break-inside: avoid;
+  }
+  pre code { white-space: pre-wrap; overflow-wrap: anywhere; }
+  .table-wrap { overflow: visible; border-radius: 0; break-inside: auto; }
+  table { min-width: 0; font-size: 8.7pt; line-height: 1.55; }
+  thead { display: table-header-group; }
+  thead th { color: #17323f; background: #e7f1f3; border: 1px solid #bfd3d9; white-space: normal; }
+  tbody td { border-color: #d5e1e5; padding: 0.42em 0.5em; }
+  tbody tr:nth-child(even) { background: #f8fbfc; }
+  tbody tr:hover { background: inherit; }
+  tr { break-inside: avoid; }
+  .doc-footer { margin-top: 2em; }
+  .doc-footer, .to-top { display: none !important; }
+}
+
+  </style>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20width%3D%2764%27%20height%3D%2764%27%20rx%3D%2714%27%20fill%3D%27%230c6d75%27%2F%3E%3Ctext%20x%3D%2732%27%20y%3D%2744%27%20font-family%3D%27Segoe%20UI%20Symbol%2CNoto%20Sans%20SC%2Csans-serif%27%20font-size%3D%2734%27%20fill%3D%27%23ffffff%27%20text-anchor%3D%27middle%27%3E%E2%9A%97%3C%2Ftext%3E%3C%2Fsvg%3E">
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">跳到正文</a>
+  <div class="layout">
+    <aside class="sidebar">
+      <a class="brand" href="#top" aria-label="返回页面顶部">
+        <span class="brand-mark" aria-hidden="true">化</span>
+        <span class="brand-copy"><strong>化学知识点梳理</strong><small>沪科技版 · 必修第二册</small></span>
+      </a>
+      <div class="toc-label">目录</div>
+      <nav class="toc" aria-label="章节目录"><ul>
+<li><a href="#c2-map">一、学习地图</a>
+<ul>
+<li><a href="#c2-map-1">1. 三章之间的关系</a></li>
+<li><a href="#c2-map-2">2. 章节—核心考点—必须会做的事—常见题型</a></li>
+<li><a href="#c2-map-3">3. 复习顺序建议</a></li>
+</ul>
+</li>
+<li><a href="#c2-ch5">二、第5章 金属及其化合物</a>
+<ul>
+<li><a href="#c2-ch5-1">5.1 金属的性质</a></li>
+<li><a href="#c2-ch5-2">5.2 重要的金属化合物</a></li>
+<li><a href="#c2-ch5-3">5.3 化学变化中的能量变化</a></li>
+</ul>
+</li>
+<li><a href="#c2-ch6">三、第6章 化学反应速率和化学平衡</a>
+<ul>
+<li><a href="#c2-ch6-1">6.1 化学反应速率</a></li>
+<li><a href="#c2-ch6-2">6.2 化学平衡</a></li>
+<li><a href="#c2-ch6-3">6.3 化工生产</a></li>
+</ul>
+</li>
+<li><a href="#c2-ch7">四、第7章 常见的有机化合物</a>
+<ul>
+<li><a href="#c2-ch7-1">7.1 饱和烃</a></li>
+<li><a href="#c2-ch7-2">7.2 不饱和烃</a></li>
+<li><a href="#c2-ch7-3">7.3 乙醇和乙酸</a></li>
+<li><a href="#c2-ch7-4">7.4 糖、油脂和蛋白质</a></li>
+</ul>
+</li>
+<li><a href="#c2-cheat">五、方程式与现象速查</a>
+</li>
+<li><a href="#c2-models">六、计算与推断模型</a>
+</li>
+<li><a href="#c2-errors">七、易错点清单（20 条）</a>
+</li>
+<li><a href="#c2-review">八、复盘清单（可逐条打勾）</a>
+</li>
+<li><a href="#c2-note">九、整理说明</a>
+</li>
+</ul></nav>
+    </aside>
+    <main id="main-content">
+      <details class="mobile-toc"><summary>展开章节目录</summary><nav class="toc" aria-label="移动端章节目录"><ul>
+<li><a href="#c2-map">一、学习地图</a>
+<ul>
+<li><a href="#c2-map-1">1. 三章之间的关系</a></li>
+<li><a href="#c2-map-2">2. 章节—核心考点—必须会做的事—常见题型</a></li>
+<li><a href="#c2-map-3">3. 复习顺序建议</a></li>
+</ul>
+</li>
+<li><a href="#c2-ch5">二、第5章 金属及其化合物</a>
+<ul>
+<li><a href="#c2-ch5-1">5.1 金属的性质</a></li>
+<li><a href="#c2-ch5-2">5.2 重要的金属化合物</a></li>
+<li><a href="#c2-ch5-3">5.3 化学变化中的能量变化</a></li>
+</ul>
+</li>
+<li><a href="#c2-ch6">三、第6章 化学反应速率和化学平衡</a>
+<ul>
+<li><a href="#c2-ch6-1">6.1 化学反应速率</a></li>
+<li><a href="#c2-ch6-2">6.2 化学平衡</a></li>
+<li><a href="#c2-ch6-3">6.3 化工生产</a></li>
+</ul>
+</li>
+<li><a href="#c2-ch7">四、第7章 常见的有机化合物</a>
+<ul>
+<li><a href="#c2-ch7-1">7.1 饱和烃</a></li>
+<li><a href="#c2-ch7-2">7.2 不饱和烃</a></li>
+<li><a href="#c2-ch7-3">7.3 乙醇和乙酸</a></li>
+<li><a href="#c2-ch7-4">7.4 糖、油脂和蛋白质</a></li>
+</ul>
+</li>
+<li><a href="#c2-cheat">五、方程式与现象速查</a>
+</li>
+<li><a href="#c2-models">六、计算与推断模型</a>
+</li>
+<li><a href="#c2-errors">七、易错点清单（20 条）</a>
+</li>
+<li><a href="#c2-review">八、复盘清单（可逐条打勾）</a>
+</li>
+<li><a href="#c2-note">九、整理说明</a>
+</li>
+</ul></nav></details>
+      <div class="sheet">
+        <article>
+<h1 id="c2-top">上海高一下学期化学知识点梳理</h1>
+
+<blockquote class="meta">
+<p><strong>适用教材</strong>：上海现行沪科技版新教材《普通高中教科书·化学·必修第二册》（2020 年审定），高一下学期学习第5—7章：第5章 金属及其化合物、第6章 化学反应速率和化学平衡、第7章 常见的有机化合物。<br />
+<strong>覆盖范围</strong>：三章的全部知识点——金属及其化合物的性质与冶炼、化学反应速率与平衡、常见有机物（烷烃、不饱和烃、乙醇与乙酸、糖油脂蛋白质），配方程式速查、计算模型、例题与答案、易错点与复盘清单。可与必修第一册（物质分类、离子反应、氧化还原、卤素、硫氮、原子结构、化学键）接续使用。<br />
+<strong>使用说明</strong>：按“章 → 节 → 知识块 → 方程式/规律 → 例题”整理。标 <strong>【必背】</strong> 的是必须默写的内容；标 <strong>【拓展】</strong> 的是帮助理解、不属教材正文必学的补充；标 <strong>【易错】</strong> 的是高频失分点。</p>
+</blockquote>
+
+<p><strong>符号约定</strong>：<code>c</code> 表示物质的量浓度（mol/L）；<code>v</code> 表示化学反应速率〔mol/(L·s) 或 mol/(L·min)〕；<code>α</code> 表示转化率；<code>n</code> 表示物质的量；<code>M</code> 表示摩尔质量；<code>V<sub>m</sub></code> 标准状况下取 <code>22.4 L/mol</code>；<code>ΔH &lt; 0</code> 表示放热、<code>ΔH &gt; 0</code> 表示吸热；<code>⇌</code> 表示可逆反应。有机物结构简式中 <code>CH<sub>3</sub>CH<sub>2</sub>OH</code> 即乙醇。</p>
+
+<blockquote class="lead">
+<p>一句话主线：第五章把“金属”看成<b>最外层电子少、只会失电子的还原剂</b>，于是金属的化学性质就是“跟谁抢电子”，金属化合物则是这些阳离子在不同 pH 下的沉淀与溶解；第六章把化学反应从“能不能发生”推进到<b>“多快”和“多完全”</b>——速率看单位时间浓度变化，平衡看正逆速率相等，二者都由浓度、温度、压强、催化剂调控，这正是化工生产选条件的依据；第七章换成<b>碳骨架与官能团</b>的视角：碳四价、可成链可成环，饱和烃只取代、不饱和烃能加成、含氧衍生物的性质由羟基、羧基、酯基决定。三条线合起来是“<b>得失电子 → 快慢限度 → 结构决定性质</b>”。</p>
+</blockquote>
+
+<h2 id="c2-map">一、学习地图</h2>
+
+<h3 id="c2-map-1">1. 三章之间的关系</h3>
+<pre><code>第5章 金属及其化合物
+  金属性质（原子结构 → 还原性） → 金属化合物（氧化物/氢氧化物/盐） → 冶炼（电解、热还原、热分解）
+      │  电子转移的方向，就是原电池的方向
+      ▼
+第6章 化学反应速率和化学平衡
+  速率（多快） → 平衡（多完全） → 移动（条件改变往哪走） → 化工生产（把速率与平衡折中）
+      │  速率与平衡的“条件调控”思路，同样适用于有机反应（光照、催化剂、浓硫酸、加热）
+      ▼
+第7章 常见的有机化合物
+  饱和烃（只取代） → 不饱和烃（能加成） → 含氧衍生物（官能团决定性质） → 糖油脂蛋白质（生命中的有机物）</code></pre>
+
+<h3 id="c2-map-2">2. 章节—核心考点—必须会做的事—常见题型</h3>
+<div class="table-wrap">
+<table style="table-layout:fixed">
+<colgroup><col style="width:12%"><col style="width:26%"><col style="width:34%"><col style="width:28%"></colgroup>
+<thead><tr><th>章</th><th>核心考点</th><th>必须会做的事</th><th>常见题型</th></tr></thead>
+<tbody>
+<tr><td><strong>第5章</strong><br />金属及其化合物</td><td>金属活动性顺序、金属与酸/盐/水的反应、金属冶炼；Na₂O₂、Al(OH)₃ 两性、Fe²⁺/Fe³⁺ 转化与检验、Na₂CO₃/NaHCO₃；放热吸热、原电池、金属腐蚀</td><td>默写 25 条以上金属及其化合物的化学方程式与离子方程式；用“金属活动性 + 氧化还原”判断反应能否发生；写原电池正负极与电极反应式；设计 Fe²⁺、Fe³⁺、Al³⁺、CO₃²⁻ 的检验方案</td><td>离子共存与离子方程式正误；物质推断（框图）；实验探究（沉淀颜色变化）；金属与酸/碱的定量计算；原电池原理题</td></tr>
+<tr><td><strong>第6章</strong><br />速率与平衡</td><td>速率定义与换算、影响因素；可逆反应、平衡状态判断、平衡移动；转化率；化工生产条件选择</td><td>用 <code>v = Δc/Δt</code> 计算并换算成同一物质比较快慢；判断“是否已达平衡”（直接标志 + 间接标志）；用三段式算转化率；解释合成氨、制硫酸为什么选这样的温度压强</td><td>速率大小比较；图像题（v-t、含量-温度/压强）；平衡标志判断；条件改变后各量变化；转化率与产率计算</td></tr>
+<tr><td><strong>第7章</strong><br />有机化合物</td><td>碳四价与同分异构；甲烷取代、乙烯加成与加聚、苯的取代；乙醇、乙酸的官能团性质与酯化；糖油脂蛋白质</td><td>由分子式写结构式/结构简式，判断同分异构体数目；区分取代、加成、氧化、酯化、水解、加聚；写出酯化反应并说明断键位置；用溴水、酸性 KMnO₄、碘水、银氨溶液鉴别常见有机物</td><td>同分异构体计数；反应类型判断；鉴别与除杂；有机推断（由性质推结构）；燃烧计算与分子式确定</td></tr>
+</tbody>
+</table>
+</div>
+
+<h3 id="c2-map-3">3. 复习顺序建议</h3>
+<ol>
+<li><strong>先过“方程式关”</strong>：金属及其化合物的 25 条方程式、有机反应 12 条方程式，是本章全部推断题与实验题的地基。先按“金属 → 氧化物 → 氢氧化物 → 盐”的顺序默写一遍。</li>
+<li><strong>再抓“两个判断”</strong>：① 氧化还原判断（谁失电子、谁是氧化剂）；② 平衡移动判断（改变条件后正逆速率谁大）。这两件事各占试卷约 15 分。</li>
+<li><strong>然后攻有机</strong>：先记“结构 → 官能团 → 性质”的对应表（C=C 加成、—OH 与钠及催化氧化、—COOH 弱酸与酯化），再做同分异构体计数。</li>
+<li><strong>最后补实验</strong>：Fe(OH)₂ 的颜色变化、Al(OH)₃ 的两性溶解、Na₂CO₃/NaHCO₃ 鉴别、菠菜中铁的检验，都是实验题的原型。</li>
+</ol>
+
+<blockquote class="aside">
+<p><strong>时间分配建议</strong>：金属及其化合物约 35%（方程最多），速率与平衡约 35%（图像与计算最绕），有机约 30%（概念新、但要背的方程式最少）。如果只剩一周，优先做三件事：① 默写金属方程式；② 平衡移动 + 三段式计算；③ 有机官能团性质表与同分异构体计数。</p>
+</blockquote>
+<h2 id="c2-ch5">二、第5章 金属及其化合物</h2>
+
+<h3 id="c2-ch5-1">5.1 金属的性质</h3>
+
+<h4>1. 金属的物理性质与原子结构</h4>
+<div class="table-wrap">
+<table style="table-layout:fixed">
+<colgroup><col style="width:16%"><col style="width:42%"><col style="width:42%"></colgroup>
+<thead><tr><th>性质</th><th>表现</th><th>原因 / 说明</th></tr></thead>
+<tbody>
+<tr><td>金属光泽</td><td>块状金属有金属光泽（金、银、铜、铝、铁各有特征颜色）</td><td>金属中的自由电子吸收并反射可见光</td></tr>
+<tr><td>导电、导热性</td><td>能导电、易导热，银、铜、铝导电性最好</td><td>金属中含自由移动的电子</td></tr>
+<tr><td>延展性</td><td>能拉成丝（延）、压成片（展）</td><td>金属原子层间可相对滑动而不破裂</td></tr>
+<tr><td>密度、熔点、硬度</td><td>差异很大：Hg 常温为液体，W 熔点极高（3410 ℃）</td><td>金属晶体中原子半径、堆积方式不同，<strong>金属不是“都软、都重”</strong></td></tr>
+</tbody>
+</table>
+</div>
+
+<p><strong>原子结构特征【必背】</strong>：金属元素原子最外层电子数一般较少（1—3 个），原子半径较大，容易<strong>失去电子</strong>；因此金属在化学反应中只作<strong>还原剂</strong>，表现出金属性。金属活动性顺序：</p>
+
+<blockquote><p><strong>K Ca Na Mg Al Zn Fe Sn Pb (H) Cu Hg Ag Pt Au</strong>　—— 活动性由强到弱</p>
+<p>记忆口诀：钾钙钠镁铝，锌铁锡铅氢，铜汞银铂金。（“锡铅氢”读作“锡铅轻”）</p></blockquote>
+
+<p>顺序的含义（三条，逐字记住）：① 排在 <strong>H 前面</strong>的金属，能与稀盐酸、稀硫酸反应放出 H₂；② 排在 <strong>前面</strong>的金属，能把排在后面的金属从其盐溶液中置换出来；③ 越靠前，单质的<strong>还原性</strong>越强、对应阳离子的<strong>氧化性</strong>越弱。</p>
+
+<h4>2. 金属与非金属的反应【必背】</h4>
+<div class="table-wrap">
+<table style="table-layout:fixed">
+<colgroup><col style="width:12%"><col style="width:30%"><col style="width:34%"><col style="width:24%"></colgroup>
+<thead><tr><th>金属</th><th>与 O₂</th><th>与 Cl₂</th><th>与 S（加热）</th></tr></thead>
+<tbody>
+<tr><td>Na</td><td>常温：<code>4Na + O₂ = 2Na₂O</code>（白色）；<br />点燃：<code>2Na + O₂ —点燃→ Na₂O₂</code>（淡黄色）</td><td><code>2Na + Cl₂ —点燃→ 2NaCl</code>，产生<strong>白色烟</strong></td><td><code>2Na + S = Na₂S</code>（研磨即可爆炸）</td></tr>
+<tr><td>Mg</td><td><code>2Mg + O₂ —点燃→ 2MgO</code>，耀眼白光，生成白色固体</td><td><code>Mg + Cl₂ —点燃→ MgCl₂</code></td><td><code>Mg + S —加热→ MgS</code></td></tr>
+<tr><td>Al</td><td>常温下表面生成<strong>致密氧化膜</strong>（4Al + 3O₂ = 2Al₂O₃），故铝制品耐腐蚀</td><td>活泼，能直接化合；铝箔加热时“<strong>熔化而不滴落</strong>”（氧化膜兜住熔化的铝）</td><td><code>2Al + 3S —加热→ Al₂S₃</code></td></tr>
+<tr><td>Fe</td><td>点燃生成<strong>四氧化三铁</strong>：<code>3Fe + 2O₂ —点燃→ Fe₃O₄</code>（黑色，火星四射）；常温生锈是 Fe₂O₃·<i>x</i>H₂O</td><td><code>2Fe + 3Cl₂ —点燃→ 2FeCl₃</code>，产生<strong>棕黄色烟</strong>（不是 FeCl₂！）</td><td><code>Fe + S —加热→ FeS</code>（只能到 +2 价）</td></tr>
+<tr><td>Cu</td><td><code>2Cu + O₂ —加热→ 2CuO</code>（黑色）</td><td><code>Cu + Cl₂ —点燃→ CuCl₂</code>，棕黄色烟</td><td><code>2Cu + S —加热→ Cu₂S</code>（不是 CuS）</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="note"><p><strong>【规律】变价金属与不同氧化剂反应，产物价态不同</strong>：铁与 Cl₂、浓硝酸等<strong>强氧化剂</strong>反应生成 +3 价；与 S、稀盐酸、CuSO₄ 等<strong>弱氧化剂</strong>反应只生成 +2 价。<br />“烟”与“雾”：<strong>烟是固体小颗粒</strong>（NaCl、FeCl₃、CuCl₂、MgO），<strong>雾是液体小液滴</strong>（盐酸的雾）。</p></div>
+
+<h4>3. 金属与水的反应【必背】</h4>
+<div class="table-wrap">
+<table style="table-layout:fixed">
+<colgroup><col style="width:12%"><col style="width:44%"><col style="width:44%"></colgroup>
+<thead><tr><th>金属</th><th>方程式</th><th>现象与要点</th></tr></thead>
+<tbody>
+<tr><td>Na</td><td><code>2Na + 2H₂O = 2NaOH + H₂↑</code></td><td>现象五字：<strong>浮</strong>（密度小于水）、<strong>熔</strong>（反应放热、钠熔点低，熔成小球）、<strong>游</strong>（生成 H₂ 推动）、<strong>响</strong>（嘶嘶声）、<strong>红</strong>（酚酞变红，说明生成碱）</td></tr>
+<tr><td>Mg</td><td>与冷水几乎不反应；与沸水缓慢反应：<code>Mg + 2H₂O —加热→ Mg(OH)₂ + H₂↑</code></td><td>说明 Mg 的活动性比 Na 弱</td></tr>
+<tr><td>Fe</td><td>与冷水、热水都不反应；<strong>高温水蒸气</strong>中：<code>3Fe + 4H₂O(g) —高温→ Fe₃O₄ + 4H₂↑</code></td><td>产物是 Fe₃O₄，不是 Fe₂O₃；反应后固体质量增大</td></tr>
+<tr><td>Al</td><td>与沸水反应，但表面氧化膜阻碍，几乎观察不到</td><td>去掉氧化膜后才明显</td></tr>
+</tbody>
+</table>
+</div>
+
+<h4>4. 金属与酸、与碱的反应</h4>
+<ul>
+<li><strong>稀盐酸、稀硫酸</strong>：排在 H 前的金属置换出 H₂。注意 Fe 只到 +2：<code>Fe + 2HCl = FeCl₂ + H₂↑</code>。Al、Zn、Mg 反应速率：Mg &gt; Al &gt; Zn &gt; Fe（同浓度、同表面积时）。</li>
+<li><strong>浓硫酸、浓硝酸的“钝化”</strong>：常温下铁、铝遇浓硫酸、浓硝酸，表面被氧化成<strong>致密氧化膜</strong>而停止反应，叫<strong>钝化</strong>。所以可用铁制或铝制容器<strong>盛装冷的浓硫酸、浓硝酸</strong>。但加热时反应照常进行。<strong>【易错】钝化不是“不反应”，是反应后自行停止；稀硫酸、稀硝酸不能钝化铁铝。</strong></li>
+<li><strong>Cu 与硝酸</strong>：稀硝酸生成 NO，浓硝酸生成 NO₂：<code>3Cu + 8HNO₃(稀) = 3Cu(NO₃)₂ + 2NO↑ + 4H₂O</code>；<code>Cu + 4HNO₃(浓) = Cu(NO₃)₂ + 2NO₂↑ + 2H₂O</code>。Cu 与浓硫酸需加热：<code>Cu + 2H₂SO₄(浓) —加热→ CuSO₄ + SO₂↑ + 2H₂O</code>。</li>
+<li><strong>Al 与 NaOH 溶液（铝的特殊性）</strong>：<code>2Al + 2NaOH + 2H₂O = 2NaAlO₂ + 3H₂↑</code>。这是铝“既能与酸又能与强碱反应”的体现，也是判断某金属是否为铝的常用方法。<strong>【易错】Fe、Cu、Mg 都不与 NaOH 溶液反应产生 H₂。</strong></li>
+</ul>
+
+<h4>5. 金属与盐溶液的置换</h4>
+<p>规则：“<strong>前换后，盐可溶</strong>”。K、Ca、Na 太活泼，投入盐溶液中先与水反应（如钠投入 CuSO₄ 溶液：先 2Na + 2H₂O = 2NaOH + H₂↑，再 2NaOH + CuSO₄ = Cu(OH)₂↓ + Na₂SO₄，<strong>得不到铜</strong>）。</p>
+<ul>
+<li><code>Fe + CuSO₄ = FeSO₄ + Cu</code>（湿法炼铜，铁钉表面附红色铜，溶液由蓝色变浅绿）</li>
+<li><code>Cu + 2AgNO₃ = Cu(NO₃)₂ + 2Ag</code>（铜丝表面附银白晶体，溶液变蓝）</li>
+<li><code>Zn + CuSO₄ = ZnSO₄ + Cu</code>（用于除去 ZnSO₄ 中的 Cu²⁺）</li>
+</ul>
+
+<h4>6. 金属的冶炼</h4>
+<div class="table-wrap">
+<table style="table-layout:fixed">
+<colgroup><col style="width:18%"><col style="width:30%"><col style="width:26%"><col style="width:26%"></colgroup>
+<thead><tr><th>方法</th><th>适用金属</th><th>实例</th><th>选择依据</th></tr></thead>
+<tbody>
+<tr><td>电解法</td><td>K、Ca、Na、Mg、Al 等极活泼金属</td><td><code>2NaCl(熔融) —电解→ 2Na + Cl₂↑</code>；<code>2Al₂O₃(熔融) —电解→ 4Al + 3O₂↑</code></td><td>阳离子氧化性太弱，只能用更强的还原手段（通电）</td></tr>
+<tr><td>热还原法</td><td>Zn、Fe、Cu 等中等活泼金属</td><td><code>Fe₂O₃ + 3CO —高温→ 2Fe + 3CO₂</code>；<code>2Al + Fe₂O₃ —高温→ Al₂O₃ + 2Fe</code>（铝热反应）</td><td>用 C、CO、H₂、Al 作还原剂</td></tr>
+<tr><td>热分解法</td><td>Hg、Ag 等很不活泼金属</td><td><code>2HgO —加热→ 2Hg + O₂↑</code>；<code>2Ag₂O —加热→ 4Ag + O₂↑</code></td><td>氧化物不稳定，加热即分解</td></tr>
+<tr><td>物理/湿法</td><td>Au、Pt 以单质存在；Cu 可用湿法</td><td>淘金；<code>Fe + CuSO₄ = FeSO₄ + Cu</code></td><td>活动性最弱的金属自然界中呈单质</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="note"><p><strong>铝热反应</strong>：铝粉与 Fe₂O₃（或 Fe₃O₄、Cr₂O₃、MnO₂）混合，用镁条点燃，放出大量热，生成<strong>熔融的铁</strong>。用途：焊接钢轨、冶炼难熔金属（Cr、Mn、V）。条件写“高温”，实质是放热反应自身维持高温。<strong>【易错】铝热反应中 Al 作还原剂，不是催化剂；反应是放热反应，不需要持续外加热源。</strong></p></div>
+
+<div class="warning"><p><strong>【易错】这一节最容易错的 6 处</strong></p>
+<ol>
+<li>Fe 在 O₂ 中燃烧生成 Fe₃O₄，不是 Fe₂O₃；铁锈主要成分才是 Fe₂O₃·<i>x</i>H₂O。</li>
+<li>Fe 与 Cl₂ 反应生成 FeCl₃，与盐酸反应生成 FeCl₂。</li>
+<li>Na 与 O₂ 常温生成 Na₂O，点燃生成 Na₂O₂——条件不同产物不同。</li>
+<li>钠投入盐溶液，先与水反应，不能置换出比钠不活泼的金属。</li>
+<li>“钝化”是常温、浓硫酸/浓硝酸、铁铝三者同时满足；加热后仍能反应。</li>
+<li>金属导电是<strong>自由电子</strong>定向移动，电解质溶液导电是<strong>离子</strong>定向移动。</li>
+</ol></div>
+
+<h4>7. 例题</h4>
+<div class="note"><p><strong>例 1</strong>　将一小块钠投入盛有 CuSO₄ 溶液的烧杯中，写出全部反应的方程式，并描述现象。</p>
+<p><strong>解</strong>：钠先与水反应 <code>2Na + 2H₂O = 2NaOH + H₂↑</code>，生成的 NaOH 再与 CuSO₄ 反应 <code>2NaOH + CuSO₄ = Cu(OH)₂↓ + Na₂SO₄</code>，总式 <code>2Na + 2H₂O + CuSO₄ = Cu(OH)₂↓ + Na₂SO₄ + H₂↑</code>。现象：钠浮在水面、熔成小球、四处游动、发出嘶嘶声，同时有<strong>蓝色沉淀</strong>生成，<strong>没有红色铜析出</strong>。</p></div>
+
+<div class="note"><p><strong>例 2</strong>　等质量的 Mg、Al、Zn、Fe 分别与足量同浓度盐酸反应，产生 H₂ 由多到少的顺序是？</p>
+<p><strong>解</strong>：用<strong>电子守恒</strong>——1 g 金属失去的电子越多，产生 H₂ 越多。n(e⁻) = m/M × 价态，故比较“价态/M”：Al 3/27 = 0.111、Mg 2/24 = 0.0833、Fe 2/56 = 0.0357、Zn 2/65 = 0.0308。顺序：<strong>Al &gt; Mg &gt; Fe &gt; Zn</strong>。（若改成“等物质的量”，则 Al 产生 1.5 mol H₂ 最多，Na、Mg、Zn、Fe 均为 1 mol。）</p></div>
+
+<div class="note"><p><strong>例 3</strong>　铝制水壶能否用来盛放 NaOH 溶液？为什么？</p>
+<p><strong>解</strong>：不能。铝表面的 Al₂O₃ 与 NaOH 反应 <code>Al₂O₃ + 2NaOH = 2NaAlO₂ + H₂O</code>，氧化膜被溶解后，内层铝继续与碱反应 <code>2Al + 2NaOH + 2H₂O = 2NaAlO₂ + 3H₂↑</code>，水壶会被腐蚀穿孔。</p></div>
+<h3 id="c2-ch5-2">5.2 重要的金属化合物</h3>
+
+<p>本节按“<strong>氧化物 → 过氧化物 → 氢氧化物 → 盐</strong>”四类整理，每种物质记三件事：<strong>颜色状态、与酸/碱/水/热的反应、用途或检验</strong>。四种金属主线是 Na（活泼、特殊氧化物）、Mg（典型二价）、Al（两性）、Fe（变价），Cu 作补充。</p>
+
+<h4>1. 氧化物与过氧化物</h4>
+<div class="table-wrap">
+<table style="table-layout:fixed">
+<colgroup><col style="width:15%"><col style="width:9%"><col style="width:38%"><col style="width:38%"></colgroup>
+<thead><tr><th>物质</th><th>颜色</th><th>重要反应</th><th>用途 / 要点</th></tr></thead>
+<tbody>
+<tr><td>Na₂O</td><td>白色</td><td><code>Na₂O + H₂O = 2NaOH</code>；<code>Na₂O + 2HCl = 2NaCl + H₂O</code></td><td><strong>碱性氧化物</strong>：只与酸反应生成盐和水</td></tr>
+<tr><td>Na₂O₂</td><td>淡黄色</td><td><code>2Na₂O₂ + 2H₂O = 4NaOH + O₂↑</code>；<code>2Na₂O₂ + 2CO₂ = 2Na₂CO₃ + O₂</code></td><td><strong>过氧化物</strong>（不是碱性氧化物）；<strong>不是</strong>氧化还原中的“碱性氧化物”；呼吸面具、潜水艇供氧剂；有强氧化性，可漂白</td></tr>
+<tr><td>MgO</td><td>白色</td><td><code>MgO + 2HCl = MgCl₂ + H₂O</code>；熔点高（2852 ℃）</td><td>耐火材料、陶瓷；不溶于水</td></tr>
+<tr><td>Al₂O₃</td><td>白色</td><td><code>Al₂O₃ + 6HCl = 2AlCl₃ + 3H₂O</code>；<code>Al₂O₃ + 2NaOH = 2NaAlO₂ + H₂O</code></td><td><strong>两性氧化物</strong>：既与酸又与强碱反应；刚玉（天然 Al₂O₃）硬度大，红宝石、蓝宝石是含杂质的 Al₂O₃；电解熔融 Al₂O₃ 制铝</td></tr>
+<tr><td>FeO</td><td>黑色</td><td><code>FeO + 2HCl = FeCl₂ + H₂O</code></td><td>不稳定，空气中易被氧化</td></tr>
+<tr><td>Fe₂O₃</td><td>红棕色</td><td><code>Fe₂O₃ + 6HCl = 2FeCl₃ + 3H₂O</code></td><td>俗称铁红，红色油漆、颜料；铁锈主要成分（含结晶水）</td></tr>
+<tr><td>Fe₃O₄</td><td>黑色</td><td><code>Fe₃O₄ + 8HCl = FeCl₂ + 2FeCl₃ + 4H₂O</code></td><td>有磁性（磁铁矿）；Fe 燃烧产物；可看作 FeO·Fe₂O₃，含 +2、+3 两种价态</td></tr>
+<tr><td>CuO</td><td>黑色</td><td><code>CuO + 2HCl = CuCl₂ + H₂O</code>；<code>CuO + H₂ —加热→ Cu + H₂O</code></td><td>黑色氧化铜，可被 CO、H₂ 还原为铜</td></tr>
+<tr><td>Cu₂O</td><td>红色</td><td>—</td><td>红色氧化亚铜，含 +1 价铜</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="note"><p><strong>Na₂O₂ 的三个高频结论</strong></p>
+<ol>
+<li><strong>与水、CO₂ 反应都放出 O₂</strong>，因此可用于供氧；反应中 Na₂O₂ 既是氧化剂又是还原剂（自身歧化，O 由 −1 价变为 0 价和 −2 价）。</li>
+<li><strong>增重规律</strong>：Na₂O₂ 与 CO₂ 反应，固体增重相当于“CO”的质量；与 H₂O 反应，增重相当于“H₂”的质量。即 <code>2Na₂O₂ + 2CO₂ = 2Na₂CO₃ + O₂</code> 中每吸收 2 mol CO₂ 放出 1 mol O₂，固体净增 2 mol CO 的质量（56 g）。</li>
+<li>Na₂O₂ 有强氧化性，能使有色物质褪色（漂白），也能把 Fe²⁺ 氧化为 Fe³⁺、把 SO₂ 氧化为 SO₄²⁻。<strong>【易错】Na₂O₂ 不是碱性氧化物，与水反应生成 NaOH 的同时还放出 O₂，属于氧化还原反应。</strong></li>
+</ol></div>
+
+<h4>2. 氢氧化物</h4>
+<div class="table-wrap">
+<table style="table-layout:fixed">
+<colgroup><col style="width:16%"><col style="width:10%"><col style="width:38%"><col style="width:36%"></colgroup>
+<thead><tr><th>物质</th><th>颜色</th><th>重要反应</th><th>要点</th></tr></thead>
+<tbody>
+<tr><td>NaOH</td><td>白色</td><td>强碱，全部电离：<code>NaOH = Na⁺ + OH⁻</code>；吸收 CO₂：<code>2NaOH + CO₂ = Na₂CO₃ + H₂O</code></td><td>俗称烧碱、火碱、苛性钠；易潮解、有强腐蚀性；实验室常用溶液、固体作干燥剂（不能干燥 CO₂、SO₂、HCl 等酸性气体）</td></tr>
+<tr><td>Mg(OH)₂</td><td>白色</td><td><code>Mg(OH)₂ + 2HCl = MgCl₂ + 2H₂O</code>；不溶于 NaOH</td><td>难溶弱碱；海水提镁的中间产物；与 Al(OH)₃ 的区别可用 NaOH 溶液检验</td></tr>
+<tr><td>Al(OH)₃</td><td>白色</td><td><code>Al(OH)₃ + 3HCl = AlCl₃ + 3H₂O</code>；<code>Al(OH)₃ + NaOH = NaAlO₂ + 2H₂O</code>；<code>2Al(OH)₃ —加热→ Al₂O₃ + 3H₂O</code></td><td><strong>两性氢氧化物</strong>：既溶于强酸又溶于强碱；医用胃酸中和剂（不宜用 NaOH）；制备用 <strong>铝盐 + 氨水</strong>：<code>Al³⁺ + 3NH₃·H₂O = Al(OH)₃↓ + 3NH₄⁺</code></td></tr>
+<tr><td>Fe(OH)₂</td><td>白色</td><td>在空气中迅速变色：<code>4Fe(OH)₂ + O₂ + 2H₂O = 4Fe(OH)₃</code></td><td>颜色变化：<strong>白色 → 灰绿色 → 红褐色</strong>；制备时必须<strong>隔绝空气</strong>（用煮沸过的水、滴加 NaOH 时把滴管伸入液面下）</td></tr>
+<tr><td>Fe(OH)₃</td><td>红褐色</td><td><code>Fe(OH)₃ + 3HCl = FeCl₃ + 3H₂O</code>；<code>2Fe(OH)₃ —加热→ Fe₂O₃ + 3H₂O</code></td><td>难溶弱碱；受热分解；与 Fe³⁺ 的棕黄色溶液区分</td></tr>
+<tr><td>Cu(OH)₂</td><td>蓝色</td><td><code>Cu²⁺ + 2OH⁻ = Cu(OH)₂↓</code>；<code>Cu(OH)₂ —加热→ CuO + H₂O</code></td><td>蓝色絮状沉淀；检验 Cu²⁺ 的常用方法</td></tr>
+</tbody>
+</table>
+</div>
+
+<blockquote class="warning"><p><strong>【易错】Al(OH)₃ 制备为什么用氨水而不用 NaOH？</strong>因为 Al(OH)₃ 能溶于过量 NaOH（生成 NaAlO₂），若用 NaOH 且过量，沉淀会重新溶解，得不到纯净的 Al(OH)₃。氨水是弱碱，不能溶解 Al(OH)₃。</p></blockquote>
+
+<h4>3. 钠的两种碳酸盐：Na₂CO₃ 与 NaHCO₃</h4>
+<div class="table-wrap">
+<table style="table-layout:fixed">
+<colgroup><col style="width:18%"><col style="width:41%"><col style="width:41%"></colgroup>
+<thead><tr><th>比较项</th><th>Na₂CO₃</th><th>NaHCO₃</th></tr></thead>
+<tbody>
+<tr><td>俗称</td><td>纯碱、苏打</td><td>小苏打</td></tr>
+<tr><td>溶解性</td><td>易溶（20 ℃ 约 21.5 g）</td><td>可溶，但明显小于 Na₂CO₃（约 9.6 g）</td></tr>
+<tr><td>溶液碱性</td><td>较强（0.1 mol/L pH≈11.6）</td><td>较弱（pH≈8.3）</td></tr>
+<tr><td>与盐酸</td><td>逐滴加入时先生成 NaHCO₃：<code>Na₂CO₃ + HCl = NaHCO₃ + NaCl</code>，再加酸才放气：<code>NaHCO₃ + HCl = NaCl + H₂O + CO₂↑</code></td><td>直接放气，速率更快：<code>NaHCO₃ + HCl = NaCl + H₂O + CO₂↑</code></td></tr>
+<tr><td>热稳定性</td><td>稳定，加热不分解</td><td>不稳定：<code>2NaHCO₃ —加热→ Na₂CO₃ + H₂O + CO₂↑</code></td></tr>
+<tr><td>与碱</td><td>与 Ca(OH)₂ 生成 CaCO₃ 沉淀</td><td><code>NaHCO₃ + NaOH = Na₂CO₃ + H₂O</code></td></tr>
+<tr><td>相互转化</td><td>通入 CO₂：<code>Na₂CO₃ + CO₂ + H₂O = 2NaHCO₃</code></td><td>加热或加 NaOH 即转化为 Na₂CO₃</td></tr>
+<tr><td>用途</td><td>制玻璃、造纸、洗涤剂、去油污</td><td>发酵粉、治胃酸过多、泡沫灭火器</td></tr>
+<tr><td>鉴别</td><td>加 CaCl₂（或 BaCl₂）溶液<strong>生成白色沉淀</strong></td><td>同浓度下<strong>不生成沉淀</strong>（或加热法：加热产生使石灰水变浑浊的气体的是 NaHCO₃）</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="note"><p><strong>“与盐酸反应”的图像判别</strong>：向 Na₂CO₃ 溶液中逐滴加盐酸，开始无气泡、后产生气泡；向 NaHCO₃ 溶液中逐滴加盐酸，立即产生气泡。若是“<em>向盐酸中</em>滴加 Na₂CO₃”，因酸过量，一开始就放气——<strong>滴加顺序不同，现象不同</strong>，这是实验题常设的陷阱。</p></div>
+
+<h4>4. 铝盐与明矾</h4>
+<ul>
+<li><strong>AlCl₃</strong>：白色固体，溶液中 Al³⁺ 水解使溶液显酸性：<code>Al³⁺ + 3H₂O ⇌ Al(OH)₃ + 3H⁺</code>。</li>
+<li><strong>明矾 KAl(SO₄)₂·12H₂O</strong>：无色晶体，溶于水后 Al³⁺ 水解生成 Al(OH)₃ 胶体，胶体粒子能吸附水中悬浮杂质而沉降，故可作<strong>净水剂</strong>。<strong>【易错】明矾净水是物理吸附，不是杀菌消毒</strong>（杀菌靠 Cl₂、O₃、ClO₂）。</li>
+<li><strong>偏铝酸钠 NaAlO₂</strong>：Al(OH)₃、Al₂O₃、Al 与 NaOH 反应的产物；溶液中通入 CO₂ 可重新析出 Al(OH)₃：<code>NaAlO₂ + CO₂ + 2H₂O = Al(OH)₃↓ + NaHCO₃</code>。</li>
+</ul>
+
+<h4>5. 铁盐与亚铁盐：Fe²⁺ 与 Fe³⁺</h4>
+<div class="table-wrap">
+<table style="table-layout:fixed">
+<colgroup><col style="width:16%"><col style="width:28%"><col style="width:28%"><col style="width:28%"></colgroup>
+<thead><tr><th>项目</th><th>Fe²⁺（亚铁离子）</th><th>Fe³⁺（铁离子）</th><th>说明</th></tr></thead>
+<tbody>
+<tr><td>溶液颜色</td><td>浅绿色</td><td>棕黄色</td><td>看颜色可初步判断</td></tr>
+<tr><td>氧化还原性</td><td><strong>只有还原性</strong>（可被氧化为 Fe³⁺）</td><td><strong>只有氧化性</strong>（可被还原为 Fe²⁺）</td><td>Fe²⁺ 是中间价态，但中学阶段重点讲其还原性</td></tr>
+<tr><td>典型反应</td><td><code>2Fe²⁺ + Cl₂ = 2Fe³⁺ + 2Cl⁻</code>；<code>4Fe²⁺ + O₂ + 4H⁺ = 4Fe³⁺ + 2H₂O</code></td><td><code>2Fe³⁺ + Cu = 2Fe²⁺ + Cu²⁺</code>；<code>2Fe³⁺ + Fe = 3Fe²⁺</code>；<code>2Fe³⁺ + 2I⁻ = 2Fe²⁺ + I₂</code></td><td>“铁三角”：Fe ⇌ Fe²⁺ ⇌ Fe³⁺，靠还原剂/氧化剂互相转化</td></tr>
+<tr><td>与碱</td><td>白色 Fe(OH)₂ → 灰绿 → 红褐</td><td>红褐色 Fe(OH)₃ 沉淀</td><td>现象题高频</td></tr>
+<tr><td>检验（KSCN 法）</td><td>加 KSCN <strong>不变色</strong>，再加氯水（或 H₂O₂）<strong>变红</strong></td><td>加 KSCN 溶液<strong>立即变红</strong>：<code>Fe³⁺ + 3SCN⁻ ⇌ Fe(SCN)₃</code></td><td>KSCN 是检验 Fe³⁺ 的专用试剂，灵敏度高</td></tr>
+<tr><td>其他检验</td><td>加 NaOH 观察沉淀颜色变化；加酸性 KMnO₄ 溶液紫色褪去（证明还原性）</td><td>加 NaOH 生成红褐色沉淀；加苯酚显紫色</td><td>—</td></tr>
+<tr><td>盐的用途</td><td>FeSO₄ 作补铁剂、还原剂</td><td>FeCl₃ 作净水剂、蚀刻铜板（<code>2FeCl₃ + Cu = 2FeCl₂ + CuCl₂</code>）</td><td>Fe³⁺ 水解生成胶体可净水</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="note"><p><strong>Fe²⁺ 溶液为何常显浅绿色却容易变黄？</strong>Fe²⁺ 具有还原性，能被空气中的 O₂ 缓慢氧化为 Fe³⁺，所以久置的 FeSO₄ 溶液会变黄。保存 FeSO₄ 溶液时要<strong>加少量铁粉</strong>（把 Fe³⁺ 还原回 Fe²⁺）并<strong>加少量稀硫酸</strong>（抑制水解），密封保存。</p></div>
+
+<h4>6. 铜盐</h4>
+<ul>
+<li><strong>CuSO₄</strong>：白色粉末，遇水变蓝（检验水的常用试剂）：<code>CuSO₄ + 5H₂O = CuSO₄·5H₂O</code>。</li>
+<li><strong>CuSO₄·5H₂O</strong>：蓝色晶体，俗称<strong>胆矾</strong>或蓝矾；受热失去结晶水变白：<code>CuSO₄·5H₂O —加热→ CuSO₄ + 5H₂O</code>（是<strong>化学变化</strong>）。</li>
+<li>Cu²⁺ 与 NaOH：蓝色絮状沉淀；与 Fe：<code>Fe + Cu²⁺ = Fe²⁺ + Cu</code>。</li>
+</ul>
+
+<h4>7. 例题</h4>
+<div class="note"><p><strong>例 4</strong>　将 0.1 mol Na₂O₂ 投入足量水中，求生成 O₂ 的物质的量与 NaOH 的物质的量。</p></div>
+<blockquote class="aside"><p><strong>解</strong>：由 <code>2Na₂O₂ + 2H₂O = 4NaOH + O₂↑</code>，2 mol Na₂O₂ 生成 1 mol O₂ 和 4 mol NaOH，故 0.1 mol Na₂O₂ 生成 <code>O₂ 0.05 mol</code>（标准状况 1.12 L）、<code>NaOH 0.2 mol</code>。<br /><strong>答案</strong>：n(O₂) = 0.05 mol，n(NaOH) = 0.2 mol。若改为“通入足量 CO₂”，则生成 0.1 mol Na₂CO₃（不是 NaOH）与 0.05 mol O₂。</p></blockquote>
+
+<div class="note"><p><strong>例 5</strong>　某溶液中可能含 Fe²⁺、Fe³⁺、Al³⁺、Mg²⁺。请设计实验逐一检验，写出步骤、现象与结论。</p></div>
+<blockquote class="aside"><p><strong>解</strong>：① 取少量溶液加 KSCN 溶液，若<strong>变红</strong>则含 Fe³⁺；② 另取溶液滴加 NaOH 溶液至过量，观察沉淀：先生成白色沉淀、迅速变灰绿最后变红褐色 → 含 Fe²⁺（Fe(OH)₂ 被氧化）；生成红褐色沉淀 → 含 Fe³⁺；生成白色沉淀且<strong>溶于过量 NaOH</strong> → 含 Al³⁺；生成白色沉淀且<strong>不溶于过量 NaOH</strong> → 含 Mg²⁺。<br /><strong>答案</strong>：检验顺序的关键是“先 KSCN 验 Fe³⁺，再用过量 NaOH 区分 Al³⁺ 与 Mg²⁺”；Fe²⁺ 也可先加 KSCN 不变红、再加氯水变红来确认。</p></blockquote>
+
+<div class="note"><p><strong>例 6</strong>　如何除去 Na₂CO₃ 固体中混有的少量 NaHCO₃？如何除去 NaHCO₃ 溶液中混有的少量 Na₂CO₃？</p></div>
+<blockquote class="aside"><p><strong>解</strong>：① 固体除 NaHCO₃：<strong>加热</strong>（2NaHCO₃ —加热→ Na₂CO₃ + H₂O + CO₂↑），Na₂CO₃ 稳定不分解。② 溶液除 Na₂CO₃：<strong>通入足量 CO₂</strong>（Na₂CO₃ + CO₂ + H₂O = 2NaHCO₃）。<br /><strong>答案</strong>：固体用加热法，溶液用通 CO₂ 法。<strong>不能</strong>对溶液加热浓缩除 Na₂CO₃（会同时析出 NaHCO₃ 并使其分解）。</p></blockquote>
+
+<div class="note"><p><strong>例 7</strong>　向 AlCl₃ 溶液中逐滴加入 NaOH 溶液至过量，描述现象并写出各步离子方程式；若把试剂反过来（向 NaOH 溶液中滴加 AlCl₃），现象有何不同？</p></div>
+<blockquote class="aside"><p><strong>解</strong>：向 AlCl₃ 中滴加 NaOH：先出现白色沉淀 <code>Al³⁺ + 3OH⁻ = Al(OH)₃↓</code>，NaOH 过量后沉淀溶解 <code>Al(OH)₃ + OH⁻ = AlO₂⁻ + 2H₂O</code>，现象为“<strong>先沉淀后溶解</strong>”。反过来向 NaOH 中滴加 AlCl₃：开始 NaOH 过量，生成 AlO₂⁻ 而无沉淀 <code>Al³⁺ + 4OH⁻ = AlO₂⁻ + 2H₂O</code>，滴到一定程度后 Al³⁺ 过量才出现沉淀 <code>3AlO₂⁻ + Al³⁺ + 6H₂O = 4Al(OH)₃↓</code>，现象为“<strong>开始无沉淀，后产生沉淀且不消失</strong>”。<br /><strong>答案</strong>：滴加顺序决定现象，这是“铝三角”图像题的来源。</p></blockquote>
+
+<blockquote class="warning"><p><strong>【易错】本节高频错误</strong>：① 把 Na₂O₂ 当作碱性氧化物；② 写 Al(OH)₃ 溶于氨水（错误，只溶于强碱）；③ Fe 与盐酸写成 FeCl₃；④ 检验 Fe²⁺ 直接加 KSCN（应“先 KSCN 后氯水”）；⑤ 明矾净水说成“杀菌消毒”；⑥ CuSO₄·5H₂O 受热失水当成物理变化。</p></blockquote>
+<h3 id="c2-ch5-3">5.3 化学变化中的能量变化</h3>
+
+<h4>1. 放热反应与吸热反应</h4>
+<div class="table-wrap">
+<table style="table-layout:fixed">
+<colgroup><col style="width:14%"><col style="width:43%"><col style="width:43%"></colgroup>
+<thead><tr><th>类型</th><th>常见实例</th><th>判断与说明</th></tr></thead>
+<tbody>
+<tr><td><strong>放热反应</strong><br />（ΔH &lt; 0）</td><td>所有燃烧反应；酸碱中和；金属与酸、金属与水；大多数化合反应（如 CaO + H₂O）；铝热反应；缓慢氧化（铁生锈、呼吸作用）；浓硫酸稀释、NaOH 固体溶于水（<strong>溶解过程</strong>）</td><td>反应后体系温度<strong>升高</strong>（放出的热量使环境升温）</td></tr>
+<tr><td><strong>吸热反应</strong><br />（ΔH &gt; 0）</td><td>大多数分解反应（CaCO₃ 高温分解、2NaHCO₃ 受热分解）；<code>C + CO₂ —高温→ 2CO</code>；<code>Ba(OH)₂·8H₂O + 2NH₄Cl = BaCl₂ + 2NH₃↑ + 10H₂O</code>（经典“冰袋”实验）；<code>N₂ + O₂ —放电→ 2NO</code></td><td>反应后体系温度<strong>降低</strong>；需要持续提供热量才能进行</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="note"><p><strong>本质：断键吸热、成键放热</strong>。反应热 = 断裂反应物化学键吸收的总能量 − 形成生成物化学键放出的总能量。断键吸收的能量小于成键放出的能量 → 放热；反之 → 吸热。（此即<strong>键能</strong>估算反应热的方法，必修阶段只需定性理解。）</p>
+<p>图示记法：放热反应中“反应物总能量 &gt; 生成物总能量”，能量差以热的形式放出；吸热反应相反。<strong>【易错】“需要加热才能发生的反应”不一定是吸热反应</strong>——燃烧需要点燃，但它是放热反应；判断依据是能量变化，不是“要不要加热”。</p></div>
+
+<h4>2. 化学能与电能的转化：原电池</h4>
+<p><strong>定义</strong>：把<strong>化学能转化为电能</strong>的装置叫原电池。以铜锌原电池（Zn、Cu 插入稀硫酸，用导线连接）为例：锌比铜活泼，锌失电子被氧化为 Zn²⁺ 进入溶液，电子经导线流向铜片，溶液中的 H⁺ 在铜片得电子被还原为 H₂ 放出，电子定向移动形成电流。</p>
+
+<blockquote class="warning"><p><strong>【必背】铜锌原电池（稀硫酸）的三个式子</strong></p>
+<pre><code>负极（Zn）：Zn − 2e⁻ = Zn²⁺　　　氧化反应
+正极（Cu）：2H⁺ + 2e⁻ = H₂↑　　还原反应
+总反应　　：Zn + 2H⁺ = Zn²⁺ + H₂↑（即 Zn + H₂SO₄ = ZnSO₄ + H₂↑）</code></pre>
+<p>记忆：“<strong>负失氧、正得还</strong>”——负极失电子发生氧化反应，正极得电子发生还原反应。</p></blockquote>
+
+<div class="table-wrap">
+<table style="table-layout:fixed">
+<colgroup><col style="width:20%"><col style="width:28%"><col style="width:26%"><col style="width:26%"></colgroup>
+<thead><tr><th>要素</th><th>构成条件</th><th>Zn-Cu-稀硫酸 中的情况</th><th>易错点</th></tr></thead>
+<tbody>
+<tr><td>电极</td><td>两种活动性不同的电极（金属或石墨）</td><td>Zn 较活泼为负极，Cu 为正极</td><td>负极不一定是“活动性更强”的金属——如 Mg-Al-NaOH 溶液中 Al 作负极（Mg 不与碱反应）；同种金属不能构成原电池</td></tr>
+<tr><td>电解质</td><td>有电解质溶液（或熔融电解质）</td><td>稀硫酸</td><td>两电极插入<strong>非电解质</strong>（如蔗糖溶液、酒精）不能构成原电池</td></tr>
+<tr><td>回路</td><td>形成闭合回路（导线连接或直接接触）</td><td>导线 + 电流计</td><td>两电极<strong>直接接触</strong>会短路，不产生持续电流</td></tr>
+<tr><td>反应</td><td>能自发进行的氧化还原反应</td><td>Zn + 2H⁺ = Zn²⁺ + H₂↑</td><td>无自发的氧化还原反应则无电流</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="table-wrap">
+<table style="table-layout:fixed">
+<colgroup><col style="width:24%"><col style="width:38%"><col style="width:38%"></colgroup>
+<thead><tr><th>判断项</th><th>规律</th><th>Zn-Cu-稀硫酸 中</th></tr></thead>
+<tbody>
+<tr><td>正负极</td><td>失电子（被氧化）的一极是负极；得电子（被还原）的一极是正极</td><td>Zn 为负极，Cu 为正极</td></tr>
+<tr><td>电子流向</td><td>负极 → 导线 → 正极（<strong>电子只走导线，不走溶液</strong>）</td><td>Zn → Cu</td></tr>
+<tr><td>电流方向</td><td>与电子流向相反：正极 → 导线 → 负极</td><td>Cu → Zn</td></tr>
+<tr><td>离子移动</td><td>溶液中<strong>阳离子移向正极</strong>，阴离子移向负极</td><td>H⁺ 移向 Cu 片（正极）；SO₄²⁻ 移向 Zn 片（负极）</td></tr>
+<tr><td>电极现象</td><td>负极溶解、质量减小；正极有气泡或析出金属</td><td>Zn 逐渐溶解，Cu 表面产生气泡</td></tr>
+<tr><td>pH 变化</td><td>消耗 H⁺ 则 pH 升高</td><td>H⁺ 被消耗，pH 升高</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="note"><p><strong>原电池原理的三类应用</strong>：① <strong>加快反应速率</strong>——粗锌与稀硫酸反应比纯锌快，因为杂质与锌构成原电池；② <strong>比较金属活动性</strong>——作负极的金属更活泼（如 Mg-Al 在 NaOH 溶液中，Al 反而是负极，因为 Mg 不与 NaOH 反应）；③ <strong>制造化学电源</strong>——干电池、铅蓄电池、锂离子电池、氢燃料电池（燃料从外部供给、可连续工作，能量利用率高）。<br />反之，把电能转化为化学能的装置叫<strong>电解池</strong>（如电解饱和食盐水、电解熔融 Al₂O₃ 制铝）。</p></div>
+
+<h4>3. 金属的腐蚀与防护【拓展必知】</h4>
+<div class="table-wrap">
+<table style="table-layout:fixed">
+<colgroup><col style="width:20%"><col style="width:40%"><col style="width:40%"></colgroup>
+<thead><tr><th>项目</th><th>吸氧腐蚀（主要）</th><th>析氢腐蚀</th></tr></thead>
+<tbody>
+<tr><td>环境</td><td>中性或弱酸性（潮湿空气、海水）</td><td>酸性较强（酸雨、工业废气）</td></tr>
+<tr><td>负极</td><td><code>2Fe − 4e⁻ = 2Fe²⁺</code></td><td><code>Fe − 2e⁻ = Fe²⁺</code></td></tr>
+<tr><td>正极</td><td><code>O₂ + 2H₂O + 4e⁻ = 4OH⁻</code></td><td><code>2H⁺ + 2e⁻ = H₂↑</code></td></tr>
+<tr><td>总反应</td><td><code>2Fe + O₂ + 2H₂O = 2Fe(OH)₂</code>（进一步被氧化成铁锈）</td><td><code>Fe + 2H⁺ = Fe²⁺ + H₂↑</code></td></tr>
+</tbody>
+</table>
+</div>
+<p><strong>防护方法</strong>：① 改变金属内部结构（制不锈钢）；② 覆盖保护层（涂漆、涂油、电镀、镀锌、搪瓷）；③ <strong>电化学保护</strong>——牺牲阳极法（在船体、管道上焊锌块或镁块，活泼金属作负极被腐蚀，保护铁）、外加电流阴极保护法。</p>
+
+<h4>4. 项目学习：测定菠菜中铁元素的含量（思路题）</h4>
+<ol>
+<li><strong>取样与预处理</strong>：称取一定质量菠菜，烘干、<strong>灼烧</strong>成灰（除去有机物），得灰分。</li>
+<li><strong>溶解</strong>：用稀盐酸（或稀硫酸）溶解灰分，使铁元素转化为 Fe³⁺/Fe²⁺ 进入溶液，过滤除去不溶物。</li>
+<li><strong>显色</strong>：加入 KSCN 溶液（Fe³⁺ 显红色）或邻二氮菲（显橙红色），颜色深浅与铁含量有关；测定前需把 Fe²⁺ 全部氧化为 Fe³⁺，保证只有一种显色形式。</li>
+<li><strong>比色</strong>：用标准铁溶液配制一系列浓度梯度，与样品显色后比较颜色深浅（或测吸光度），用<strong>对照/标准曲线</strong>定量。</li>
+<li><strong>计算</strong>：由测得的铁质量除以菠菜样品质量，得铁元素的质量分数（mg/kg 或 mg/100 g）。</li>
+</ol>
+<blockquote class="warning"><p><strong>【易错】项目题的三个得分点</strong>：① 灼烧的目的是<strong>除去有机物</strong>，不是“提取铁”；② 加酸是为了<strong>把铁转化为可溶性离子</strong>；③ 比色要求“<strong>同一显色条件、同一测定条件</strong>”，否则颜色不可比。</p></blockquote>
+
+<h4>5. 例题</h4>
+<div class="note"><p><strong>例 8</strong>　把 Zn 片和 Cu 片用导线连接后插入稀硫酸中，若外电路转移 0.2 mol 电子，求溶解的 Zn 的质量与生成 H₂ 的体积（标准状况）。</p></div>
+<blockquote class="aside"><p><strong>解</strong>：负极 <code>Zn − 2e⁻ = Zn²⁺</code>，2 mol 电子对应 1 mol Zn；0.2 mol 电子对应 0.1 mol Zn，质量 0.1 × 65 = <strong>6.5 g</strong>。正极 <code>2H⁺ + 2e⁻ = H₂↑</code>，0.2 mol 电子对应 0.1 mol H₂，体积 0.1 × 22.4 = <strong>2.24 L</strong>。<br /><strong>答案</strong>：m(Zn) = 6.5 g，V(H₂) = 2.24 L。此类题一律用<strong>电子守恒</strong>列比例，不必逐个写物质的量。</p></blockquote>
+
+<div class="note"><p><strong>例 9</strong>　下列反应属于放热反应的是（　）<br />A. 灼热的炭与 CO₂ 反应　B. Ba(OH)₂·8H₂O 与 NH₄Cl 反应　C. 盐酸与 NaOH 溶液反应　D. 煅烧石灰石</p></div>
+<blockquote class="aside"><p><strong>解</strong>：A、D 为吸热（C + CO₂、CaCO₃ 分解需高温持续供热），B 为吸热（经典低温实验），C 为中和反应放热。<br /><strong>答案</strong>：<strong>C</strong>。</p></blockquote>
+
+<div class="note"><p><strong>例 10</strong>　有人用铁制容器盛装硫酸铜溶液，发现容器很快被腐蚀。请用电化学原理解释，并给出改进措施。</p></div>
+<blockquote class="aside"><p><strong>解</strong>：铁与 CuSO₄ 溶液发生置换 <code>Fe + Cu²⁺ = Fe²⁺ + Cu</code>，析出的铜附着在铁表面，与铁、CuSO₄ 溶液共同构成<strong>原电池</strong>：铁为负极被氧化（Fe − 2e⁻ = Fe²⁺），铜为正极（Cu²⁺ + 2e⁻ = Cu），腐蚀速率大大加快。<br /><strong>答案</strong>：改用塑料、玻璃或内衬防腐层的容器；根本措施是避免“活泼金属 + 不活泼金属 + 电解质溶液”三者同时接触。</p></blockquote>
+<h2 id="c2-ch6">三、第6章 化学反应速率和化学平衡</h2>
+
+<p>本章回答两个问题：<strong>反应进行得多快</strong>（速率）和<strong>反应进行得多完全</strong>（平衡）。二者合起来决定“这个反应在工业上划不划算”，第 6.3 节正是用它们来给化工生产选条件。</p>
+
+<h3 id="c2-ch6-1">6.1 化学反应速率</h3>
+
+<h4>1. 定义与表达式【必背】</h4>
+<blockquote class="warning"><p><strong>化学反应速率</strong>：单位时间内反应物或生成物<strong>物质的量浓度的变化量</strong>，用来衡量化学反应的快慢。</p>
+<pre><code>v = Δc / Δt = Δn / (V · Δt)　　单位：mol/(L·s)、mol/(L·min)</code></pre>
+<p>式中 <code>Δc</code> 是浓度的变化量（mol/L），<code>Δt</code> 是时间间隔；<code>Δn</code> 为物质的量变化，<code>V</code> 为容器体积。速率取<strong>正值</strong>（用反应物计算时取“减少量”的绝对值）。</p></blockquote>
+
+<div class="table-wrap">
+<table style="table-layout:fixed">
+<colgroup><col style="width:26%"><col style="width:74%"></colgroup>
+<thead><tr><th>要点</th><th>说明</th></tr></thead>
+<tbody>
+<tr><td>平均速率 vs 瞬时速率</td><td>用一段时间内的浓度变化算出的是<strong>平均速率</strong>；某一时刻的速率是瞬时速率（必修阶段主要考平均速率）</td></tr>
+<tr><td>同一反应、不同物质</td><td>用不同物质表示速率时，数值之比 <strong>= 化学方程式中化学计量数之比</strong>。如 <code>N₂ + 3H₂ ⇌ 2NH₃</code> 中 v(N₂) : v(H₂) : v(NH₃) = 1 : 3 : 2</td></tr>
+<tr><td>比较快慢的前提</td><td>必须<strong>换算成同一种物质</strong>再比较，且注意单位统一（mol/(L·s) 与 mol/(L·min) 差 60 倍）</td></tr>
+<tr><td>固体、纯液体</td><td>固体和纯液体的浓度视为常数，<strong>不用</strong>它们表示速率；也<strong>不能</strong>用“某物质浓度不变”来说明反应停止了</td></tr>
+<tr><td>容积与压强的影响</td><td>恒容时充入惰性气体，各物质浓度不变 → 速率不变；恒压时充入惰性气体，体积增大、浓度减小 → 速率减小</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="note"><p><strong>计算模板（三步）</strong>：① 写方程式；② 列“起始—变化—某时刻”三行（单位 mol 或 mol/L）；③ 由 <code>v = Δc/Δt</code> 求速率，再按计量数之比换算到目标物质。<br />示例如 <code>2SO₂ + O₂ ⇌ 2SO₃</code>：起始 2 mol SO₂、1 mol O₂ 于 2 L 容器，2 s 后 SO₂ 剩 1.2 mol。则 Δn(SO₂) = 0.8 mol，Δc = 0.4 mol/L，v(SO₂) = 0.2 mol/(L·s)；v(O₂) = 0.1、v(SO₃) = 0.2 mol/(L·s)。</p></div>
+
+<h4>2. 影响化学反应速率的因素</h4>
+<p><strong>内因（决定因素）</strong>：反应物本身的性质——分子结构、键的强弱、氧化性/还原性强弱。内因决定“能不能快”，外因只是“让它更快或更慢”。</p>
+
+<div class="table-wrap">
+<table style="table-layout:fixed">
+<colgroup><col style="width:16%"><col style="width:30%"><col style="width:30%"><col style="width:24%"></colgroup>
+<thead><tr><th>外因</th><th>改变方式</th><th>对速率的影响</th><th>实质</th></tr></thead>
+<tbody>
+<tr><td>浓度</td><td>增大反应物浓度</td><td><strong>加快</strong></td><td>单位体积内活化分子数增多，有效碰撞增多</td></tr>
+<tr><td>压强（气体）</td><td>缩小容器体积（加压）</td><td><strong>加快</strong></td><td>气体浓度增大（本质仍是浓度变化）</td></tr>
+<tr><td>温度</td><td>升高温度</td><td><strong>加快</strong>（无论正逆反应）</td><td>活化分子百分数增大，分子运动加快</td></tr>
+<tr><td>催化剂</td><td>加入正催化剂</td><td><strong>加快</strong></td><td>降低反应所需活化能，活化分子百分数增大</td></tr>
+<tr><td>接触面积</td><td>把固体粉碎、增大表面积</td><td><strong>加快</strong></td><td>增大接触面，碰撞机会增多</td></tr>
+<tr><td>其他</td><td>形成原电池、光照、超声波、溶剂性质</td><td>一般加快（如粗锌与酸反应更快）</td><td>提供新的反应路径或能量</td></tr>
+</tbody>
+</table>
+</div>
+
+<blockquote class="warning"><p><strong>【易错】关于“加快”的四个陷阱</strong><br />
+① <strong>升温使正逆速率都加快</strong>，不是“只加快正反应”；<br />
+② <strong>催化剂同等程度加快正逆反应</strong>，不改变平衡，只缩短达到平衡的时间；<br />
+③ 增大固体反应物的<strong>用量</strong>（颗粒大小不变）不能加快反应，只有<strong>增大表面积</strong>才行；<br />
+④ 恒容容器中充入与反应无关的气体，速率<strong>不变</strong>；恒压充入则速率减小。</p></blockquote>
+
+<div class="note"><p><strong>理论解释（选修衔接，理解即可）</strong>：只有能量足够高的“<strong>活化分子</strong>”发生“<strong>有效碰撞</strong>”才能反应。浓度增大 → 活化分子数增多；升温、加催化剂 → 活化分子<strong>百分数</strong>增大。二者都使单位时间有效碰撞次数增加，速率加快。</p></div>
+
+<h4>3. 测定速率的方法与实验设计</h4>
+<div class="table-wrap">
+<table style="table-layout:fixed">
+<colgroup><col style="width:26%"><col style="width:44%"><col style="width:30%"></colgroup>
+<thead><tr><th>测量对象</th><th>方法</th><th>适用反应</th></tr></thead>
+<tbody>
+<tr><td>气体体积</td><td>用注射器或排水量气法测单位时间产生气体的体积</td><td>Zn + 稀硫酸、H₂O₂ 分解</td></tr>
+<tr><td>质量变化</td><td>用天平测单位时间固体质量减少（或增加）</td><td>大理石与盐酸、铁与硫酸铜</td></tr>
+<tr><td>颜色 / 透光率</td><td>测量溶液褪色所需时间，或用比色计测吸光度变化</td><td>KMnO₄ 与草酸、碘与淀粉</td></tr>
+<tr><td>沉淀出现时间</td><td>记录从混合到出现浑浊（或沉淀量）所需时间</td><td>Na₂S₂O₃ + 稀硫酸（“硫”字模糊法）</td></tr>
+<tr><td>pH 或导电性</td><td>测 pH 变化速率、电导率变化</td><td>酯的水解、酸碱中和</td></tr>
+</tbody>
+</table>
+</div>
+<p><strong>实验设计三原则</strong>：① <strong>控制变量</strong>——只改变一个因素，其余（浓度、温度、体积、固体颗粒大小）完全相同；② <strong>可测量</strong>——选择一个能明显观察或读数的量；③ <strong>可重复</strong>——同一条件下至少做 2—3 次取平均，减小偶然误差。</p>
+
+<h4>4. 例题</h4>
+<div class="note"><p><strong>例 11</strong>　在 2 L 密闭容器中发生 <code>N₂ + 3H₂ ⇌ 2NH₃</code>，起始加入 1 mol N₂ 和 3 mol H₂，2 min 后测得 NH₃ 为 0.8 mol。求 v(N₂)、v(H₂)、v(NH₃)。</p></div>
+<blockquote class="aside"><p><strong>解</strong>：Δn(NH₃) = 0.8 mol → Δc(NH₃) = 0.4 mol/L → v(NH₃) = 0.4/120 = <strong>0.0033 mol/(L·s)</strong>（2 min = 120 s）。按计量数比 1 : 3 : 2：v(N₂) = 0.0017、v(H₂) = 0.0050 mol/(L·s)。<br /><strong>答案</strong>：v(N₂) ≈ 1.7×10⁻³、v(H₂) = 5.0×10⁻³、v(NH₃) ≈ 3.3×10⁻³ mol/(L·s)。注意单位统一为 s。</p></blockquote>
+
+<div class="note"><p><strong>例 12</strong>　反应 <code>A + 3B = 2C</code>，某段时间内 v(A) = 0.5 mol/(L·min)。下列速率中表示该反应最快的是（　）<br />A. v(A) = 0.5 mol/(L·min)　B. v(B) = 1.2 mol/(L·min)　C. v(C) = 0.9 mol/(L·min)　D. v(B) = 0.03 mol/(L·s)</p></div>
+<blockquote class="aside"><p><strong>解</strong>：全部换算为 v(A)（除以计量数）：A 为 0.5；B 为 1.2/3 = 0.4；C 为 0.9/2 = 0.45；D 为 0.03 mol/(L·s) = 1.8 mol/(L·min)，除以 3 得 0.6。<br /><strong>答案</strong>：<strong>D</strong>（换算成 v(A) = 0.6 mol/(L·min) 最大）。这一步最容易忘记“除以计量数”和“换算单位”。</p></blockquote>
+
+<div class="note"><p><strong>例 13</strong>　用锌粒与稀硫酸反应制氢气，下列措施能加快反应速率的是（　）<br />① 改用锌粉　② 增加锌粒用量　③ 升高温度　④ 加入少量 CuSO₄ 溶液　⑤ 用 98% 浓硫酸代替稀硫酸</p></div>
+<blockquote class="aside"><p><strong>解</strong>：① 增大表面积 → 加快；② 固体用量增加不改变浓度 → 不影响速率；③ 升温 → 加快；④ 析出的 Cu 与 Zn 构成原电池 → 加快；⑤ 浓硫酸与 Zn 反应生成 SO₂ 而非 H₂，且反应机理改变，不属于“加快同一反应”。<br /><strong>答案</strong>：<strong>①③④</strong>。</p></blockquote>
+
+<div class="note"><p><strong>例 14</strong>　某同学探究“浓度对速率的影响”，用 0.1 mol/L 与 0.2 mol/L 的 Na₂S₂O₃ 溶液分别与同浓度稀硫酸反应，记录出现浑浊的时间。请指出实验中必须保持相同的条件（至少三项），并说明如何判断速率大小。</p></div>
+<blockquote class="aside"><p><strong>解</strong>：必须相同：<strong>温度</strong>、<strong>两种溶液的体积</strong>、<strong>硫酸的浓度与体积</strong>、<strong>混合方式与计时起点</strong>、容器规格。<br /><strong>答案</strong>：出现浑浊（或沉淀量达到同一程度）所用时间越短，速率越快；即“<strong>定时看量、定量看时</strong>”。</p></blockquote>
+
+<blockquote class="warning"><p><strong>【易错】本节高频错误</strong>：① 用固体或纯液体表示速率；② 忘记把 mol/(L·min) 换算为 mol/(L·s)；③ 比较速率时未除以计量数；④ 认为“增大压强一定加快速率”（只有涉及气体的浓度改变才加快）；⑤ 认为催化剂能提高转化率（它只改变速率）。</p></blockquote>
+<h3 id="c2-ch6-2">6.2 化学平衡</h3>
+
+<h4>1. 可逆反应</h4>
+<p><strong>定义</strong>：在相同条件下，既能向正反应方向进行、又能向逆反应方向进行的反应，叫<strong>可逆反应</strong>，用“<code>⇌</code>”表示。</p>
+<ul>
+<li><strong>正反应</strong>：向生成物方向进行的反应；<strong>逆反应</strong>：向反应物方向进行的反应。</li>
+<li><strong>特点</strong>：① 正逆反应<strong>同时进行</strong>；② 反应物<strong>不能完全转化</strong>（转化率永远小于 100%）；③ 条件相同（同一温度、压强下）。</li>
+<li><strong>典型例子</strong>：<code>N₂ + 3H₂ ⇌ 2NH₃</code>（合成氨）；<code>2SO₂ + O₂ ⇌ 2SO₃</code>（制硫酸）；<code>H₂ + I₂(g) ⇌ 2HI</code>；<code>Cl₂ + H₂O ⇌ HCl + HClO</code>；酯化反应 <code>CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O</code>。</li>
+<li>弱电解质的电离（<code>CH₃COOH ⇌ CH₃COO⁻ + H⁺</code>）、盐类水解、沉淀溶解平衡也是可逆过程，可用同一套“平衡移动”思路分析。</li>
+</ul>
+
+<h4>2. 化学平衡状态</h4>
+<blockquote class="warning"><p><strong>【必背】化学平衡状态的定义</strong>：在一定条件下的可逆反应里，正反应速率与逆反应速率<strong>相等</strong>，反应混合物中各组分的<strong>浓度（含量）保持不变</strong>的状态。化学平衡状态就是可逆反应在该条件下所能进行的<strong>最大程度</strong>。</p>
+<p>五个字概括：<strong>逆</strong>（可逆反应）、<strong>等</strong>（v正 = v逆 ≠ 0）、<strong>动</strong>（动态平衡，反应未停止）、<strong>定</strong>（各组分浓度恒定）、<strong>变</strong>（条件改变则平衡移动）。</p></blockquote>
+
+<div class="table-wrap">
+<table style="table-layout:fixed">
+<colgroup><col style="width:22%"><col style="width:78%"></colgroup>
+<thead><tr><th>角度</th><th>正确理解</th></tr></thead>
+<tbody>
+<tr><td>“等”</td><td>v正 = v逆，且必须<strong>一个指正反应、一个指逆反应</strong>；若两个都指同一方向，即使相等也不表示平衡</td></tr>
+<tr><td>“动”</td><td>平衡时反应并没有停止，正逆反应仍在进行，只是速率相等，故称<strong>动态平衡</strong></td></tr>
+<tr><td>“定”</td><td>各物质的浓度、质量分数、体积分数、颜色、密度（恒容恒温且全部为气体时不一定）等<strong>不随时间改变</strong></td></tr>
+<tr><td>“变”</td><td>平衡是<strong>有条件、暂时、相对</strong>的；浓度、温度、压强改变，平衡即移动</td></tr>
+</tbody>
+</table>
+</div>
+
+<h4>3. 判断是否达到平衡的标志【高频】</h4>
+<div class="table-wrap">
+<table style="table-layout:fixed">
+<colgroup><col style="width:14%"><col style="width:48%"><col style="width:38%"></colgroup>
+<thead><tr><th>类型</th><th>判断依据</th><th>举例（N₂ + 3H₂ ⇌ 2NH₃，恒容）</th></tr></thead>
+<tbody>
+<tr><td><strong>直接标志</strong></td><td>① v正 = v逆（同一物质，一向正一向逆）；② 各组分浓度（含量）不再变化</td><td>v(N₂)消耗 = v(N₂)生成；c(NH₃) 不再增大</td></tr>
+<tr><td>间接标志<br />（随反应进行而变化的量）</td><td>只要某物理量在反应过程中<strong>会变</strong>，它“不变”就说明已达平衡</td><td>总物质的量不变（3→2，会变）；压强不变；平均摩尔质量不变（<code>M̄ = m总/n总</code>）；密度不变（恒容且全为气体时密度恒定，<strong>不能</strong>作标志）</td></tr>
+<tr><td>不能作标志</td><td>始终不变的量</td><td>恒容下密度、总质量；全部为气体时的颜色（若气体有色则颜色可变）</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="note"><p><strong>判断口诀</strong>：“<strong>变量不变则平衡，恒量不变不算数</strong>”。判断步骤：先写方程式 → 看反应前后气体分子数是否变化 → 逐个物理量判断“反应过程中会不会变”。<br />特例：<code>H₂ + I₂(g) ⇌ 2HI</code> 反应前后气体分子数相等，故“总物质的量、压强、平均摩尔质量、密度”<strong>全程不变</strong>，都不能作平衡标志，只能靠“颜色不变（I₂ 紫红）”“浓度不变”来判断。</p></div>
+
+<h4>4. 化学平衡的移动</h4>
+<p><strong>定义</strong>：已达平衡的可逆反应，若改变条件（浓度、温度、压强等），正逆速率不再相等，平衡混合物中各组分的含量随之改变，直到在新条件下建立新平衡，这个过程叫<strong>化学平衡的移动</strong>。</p>
+
+<div class="table-wrap">
+<table style="table-layout:fixed">
+<colgroup><col style="width:18%"><col style="width:26%"><col style="width:56%"></colgroup>
+<thead><tr><th>条件改变</th><th>移动方向</th><th>原因与例子（N₂ + 3H₂ ⇌ 2NH₃，正反应放热）</th></tr></thead>
+<tbody>
+<tr><td>增大反应物浓度</td><td>向<strong>正</strong>反应方向</td><td>v正 瞬间增大、v逆 暂不变，v正 &gt; v逆 → 正移，反应物转化率提高（对另一种反应物而言）</td></tr>
+<tr><td>减小生成物浓度</td><td>向<strong>正</strong>反应方向</td><td>及时分离出 NH₃（液化分离），促使平衡正移，提高原料利用率</td></tr>
+<tr><td>增大生成物浓度</td><td>向<strong>逆</strong>反应方向</td><td>—</td></tr>
+<tr><td>升高温度</td><td>向<strong>吸热</strong>方向</td><td>正反应放热 → 升温使逆反应速率增大得更多 → 逆移，NH₃ 产率下降</td></tr>
+<tr><td>降低温度</td><td>向<strong>放热</strong>方向</td><td>降温 → 正移，NH₃ 产率提高（但速率变慢，工业上要折中）</td></tr>
+<tr><td>增大压强（缩小体积）</td><td>向<strong>气体分子数减小</strong>的方向</td><td>3 + 1 → 2，正移，NH₃ 含量增大；若反应前后气体分子数不变（H₂ + I₂ ⇌ 2HI），加压<strong>不移动</strong></td></tr>
+<tr><td>使用催化剂</td><td><strong>不移动</strong></td><td>正逆速率同等程度增大，只是更快达到平衡，转化率不变</td></tr>
+<tr><td>恒容充入惰性气体</td><td><strong>不移动</strong></td><td>各组分浓度不变</td></tr>
+</tbody>
+</table>
+</div>
+
+<blockquote class="warning"><p><strong>【易错】平衡移动的三条铁律</strong><br />
+① 平衡移动<strong>只改变“到达平衡的途径”</strong>，催化剂不能使平衡移动，也不能提高转化率；<br />
+② “<strong>加什么就减什么</strong>”：增大某物质浓度，平衡向消耗该物质的方向移动，但其<strong>新平衡浓度仍比原平衡大</strong>（只是转化掉一部分）；<br />
+③ 压强只对“<strong>有气体参与且反应前后气体分子数不等</strong>”的反应才有移动效果；改变压强若未改变浓度（恒容充惰性气体），平衡不动。</p></blockquote>
+
+<div class="note"><p><strong>勒夏特列原理（拓展表述）</strong>：如果改变影响平衡的一个条件（浓度、温度、压强），平衡就向<strong>能够减弱这种改变</strong>的方向移动。它只是“定性判断的捷径”，不能定量。教材正文以浓度、温度为例说明，压强的影响通过“改变浓度”体现，答题时用“向气体分子数减小的方向移动”更稳妥。</p></div>
+
+<h4>5. 转化率与“三段式”计算</h4>
+<blockquote class="warning"><p><strong>转化率</strong>：<code>α = 已转化的量 / 起始的量 × 100%</code>（对反应物而言）。<strong>产率</strong>：<code>实际产量 / 理论产量 × 100%</code>。二者不是一回事：转化率高不一定产率高（可能有副反应）。</p></blockquote>
+
+<p><strong>三段式模板</strong>（以 <code>N₂ + 3H₂ ⇌ 2NH₃</code>，2 L 容器为例）：</p>
+<pre><code>　　　　　　N₂　+　3H₂　⇌　2NH₃
+起始/mol　　1.0　　3.0　　　　0
+转化/mol　　x　　　3x　　　　2x
+平衡/mol　　1.0−x　3.0−3x　　2x
+
+α(N₂) = x/1.0 × 100%；α(H₂) = 3x/3.0 × 100%
+平衡时 c(NH₃) = 2x/2 (mol/L)；平衡时总物质的量 = 4.0 − 2x</code></pre>
+
+<p>再由题给条件（如“平衡时 NH₃ 的体积分数为 20%”）列方程：<code>2x / (4 − 2x) = 0.2</code>，解得 x = 0.364 mol，则 α(N₂) = 36.4%。</p>
+
+<h4>6. 图像题读法</h4>
+<div class="table-wrap">
+<table style="table-layout:fixed">
+<colgroup><col style="width:20%"><col style="width:40%"><col style="width:40%"></colgroup>
+<thead><tr><th>图像类型</th><th>怎么看</th><th>结论来源</th></tr></thead>
+<tbody>
+<tr><td>速率—时间图（v-t）</td><td>看突变点：某条件改变瞬间，若 v正、v逆 <strong>同时</strong>突变且幅度不同 → 改变的是温度或压强（催化剂则两者同等突变）；若只有一条曲线突变 → 改变的是浓度</td><td>突变幅度大的一侧，说明该方向速率增大更多，平衡向该方向移动</td></tr>
+<tr><td>含量—温度图</td><td>固定压强看不同温度曲线：温度升高，某物质含量下降 → 说明正反应<strong>放热</strong>（升温逆移）</td><td>“先拐先平数值大”：同一含量下先达到平衡的曲线对应更高温度或更大压强</td></tr>
+<tr><td>含量—压强图</td><td>固定温度看不同压强：压强增大，某物质含量上升 → 正反应是<strong>气体分子数减小</strong>的方向</td><td>同上</td></tr>
+<tr><td>转化率—时间图</td><td>比较不同条件下达到同一转化率所需时间，时间短的速率快（温度高或用了催化剂）</td><td>再由最终转化率高低判断平衡移动方向</td></tr>
+</tbody>
+</table>
+</div>
+
+<h4>7. 例题</h4>
+<div class="note"><p><strong>例 15</strong>　在恒容密闭容器中进行 <code>2SO₂ + O₂ ⇌ 2SO₃</code>，下列能说明已达平衡的是（　）<br />A. SO₂ 的消耗速率等于 SO₃ 的生成速率　B. 容器内压强不再变化　C. SO₂、O₂、SO₃ 的浓度之比为 2 : 1 : 2　D. 混合气体的密度不再变化</p></div>
+<blockquote class="aside"><p><strong>解</strong>：A 中“消耗 SO₂”与“生成 SO₃”都是正反应方向，不能说明平衡（应改为“SO₂ 的消耗速率与 SO₂ 的生成速率相等”）；B 反应前后气体分子数 3→2，恒容下压强会随反应进行而减小，故“压强不变”可作标志；C 浓度比等于计量数比只是偶然情况，不能作标志；D 恒容、全为气体时密度始终不变，不能作标志。<br /><strong>答案</strong>：<strong>B</strong>。</p></blockquote>
+
+<div class="note"><p><strong>例 16</strong>　反应 <code>N₂(g) + 3H₂(g) ⇌ 2NH₃(g)</code>（正反应放热）已达平衡，分别改变下列条件，NH₃ 的浓度、v正、v逆如何变化？① 升温　② 加压（缩小体积）　③ 加入催化剂　④ 分离出部分 NH₃</p></div>
+<blockquote class="aside"><p><strong>解</strong>：① 升温：v正、v逆 都增大，v逆 增大更多，平衡逆移，c(NH₃) 减小。② 加压：v正、v逆 都增大，v正 增大更多，平衡正移，c(NH₃) 增大（体积缩小本身也使浓度增大）。③ 催化剂：v正、v逆 同等增大，平衡不移动，c(NH₃) 不变（达到平衡更快）。④ 分离 NH₃：c(NH₃) 立即减小，v逆 减小、v正 暂不变，平衡正移，随后 c(NH₃) 回升但低于原平衡。<br /><strong>答案</strong>：见上；规律是“<strong>先看速率谁大，再判断移动方向，最后看新平衡的含量</strong>”。</p></blockquote>
+
+<div class="note"><p><strong>例 17</strong>　在 1 L 容器中加入 2 mol SO₂ 和 1 mol O₂，一定条件下反应 <code>2SO₂ + O₂ ⇌ 2SO₃</code>，平衡时测得 SO₃ 为 1.2 mol。求 SO₂ 的转化率与平衡时 O₂ 的浓度。</p></div>
+<blockquote class="aside"><p><strong>解</strong>：生成 SO₃ 1.2 mol → 消耗 SO₂ 1.2 mol、消耗 O₂ 0.6 mol。α(SO₂) = 1.2/2 = <strong>60%</strong>；平衡时 n(O₂) = 1 − 0.6 = 0.4 mol，c(O₂) = <strong>0.4 mol/L</strong>；平衡时 c(SO₂) = 0.8 mol/L、c(SO₃) = 1.2 mol/L。<br /><strong>答案</strong>：α(SO₂) = 60%，c(O₂) = 0.4 mol/L。注意“转化率按反应物算”，且体积为 1 L 时物质的量在数值上等于浓度。</p></blockquote>
+
+<div class="note"><p><strong>例 18</strong>　某温度下 <code>H₂(g) + I₂(g) ⇌ 2HI(g)</code> 达平衡后，缩小容器体积（加压），平衡是否移动？混合气体颜色如何变化？</p></div>
+<blockquote class="aside"><p><strong>解</strong>：反应前后气体分子数相等（1 + 1 = 2），加压时 v正、v逆 同等增大，<strong>平衡不移动</strong>；但体积缩小使 I₂ 浓度增大，故颜色<strong>变深</strong>（颜色加深来自浓度变化，不是平衡移动）。<br /><strong>答案</strong>：不移动；颜色变深。<strong>【易错】“颜色变深”不等于“平衡向生成 I₂ 的方向移动”。</strong></p></blockquote>
+
+<blockquote class="warning"><p><strong>【易错】本节高频错误</strong>：① 认为平衡时反应停止；② 用“同一方向的速率相等”判断平衡；③ 恒容全气体时用密度不变判断平衡；④ 认为催化剂能提高转化率；⑤ 认为加压一定使平衡移动（分子数相等的反应不动）；⑥ 把“颜色加深”一律解释为平衡移动。</p></blockquote>
+<h3 id="c2-ch6-3">6.3 化工生产</h3>
+
+<p>本节以<strong>接触法制硫酸</strong>为例，说明“速率与平衡的知识如何变成工业上的操作条件”。学完要能回答三类问题：<strong>为什么这样选条件</strong>、<strong>设备为什么这样设计</strong>、<strong>三废怎么处理</strong>。</p>
+
+<h4>1. 生产流程与三步反应</h4>
+<pre><code>硫（或硫铁矿）→ 沸腾炉（燃烧）→ SO₂ 炉气 → 净化（除尘、除杂）→ 干燥
+　　→ 转化器（催化氧化，V₂O₅，475 ℃）→ SO₃
+　　→ 吸收塔（用 98.3% 浓硫酸吸收）→ 硫酸</code></pre>
+
+<div class="table-wrap">
+<table style="table-layout:fixed">
+<colgroup><col style="width:12%"><col style="width:30%"><col style="width:22%"><col style="width:36%"></colgroup>
+<thead><tr><th>步骤</th><th>化学方程式</th><th>设备</th><th>要点</th></tr></thead>
+<tbody>
+<tr><td>① 造气</td><td><code>S + O₂ —点燃→ SO₂</code>（或 <code>4FeS₂ + 11O₂ —高温→ 2Fe₂O₃ + 8SO₂</code>）</td><td>沸腾炉</td><td>硫铁矿燃烧生成 Fe₂O₃ 炉渣（可炼铁）；炉气中含尘、砷等杂质，必须<strong>净化</strong>，否则会使催化剂中毒</td></tr>
+<tr><td>② 转化</td><td><code>2SO₂ + O₂ ⇌ 2SO₃</code></td><td>转化器（接触室）</td><td>可逆反应，正反应<strong>放热、气体分子数减小</strong>；用 V₂O₅ 催化，温度约 475 ℃</td></tr>
+<tr><td>③ 吸收</td><td><code>SO₃ + H₂O = H₂SO₄</code></td><td>吸收塔</td><td>用 <strong>98.3% 的浓硫酸</strong>（而不是水）吸收 SO₃，避免形成酸雾、提高吸收率</td></tr>
+</tbody>
+</table>
+</div>
+
+<h4>2. 为什么选 475 ℃——速率与平衡的折中【核心】</h4>
+<div class="table-wrap">
+<table style="table-layout:fixed">
+<colgroup><col style="width:20%"><col style="width:44%"><col style="width:36%"></colgroup>
+<thead><tr><th>考虑</th><th>分析</th><th>结论</th></tr></thead>
+<tbody>
+<tr><td>从速率看</td><td>升温使反应加快，但温度过高，SO₂ 与 O₂ 化合时 SO₃ 会分解，且设备耐温、能耗都受限</td><td>需要“足够快”</td></tr>
+<tr><td>从平衡看</td><td>正反应<strong>放热</strong>，升温使平衡<strong>逆移</strong>，SO₂ 转化率下降</td><td>温度越低转化率越高，但速率太慢</td></tr>
+<tr><td>从催化剂看</td><td>V₂O₅ 在约 <strong>475 ℃</strong> 时活性最大</td><td>温度由催化剂“定调”</td></tr>
+<tr><td>综合</td><td>475 ℃ 时 SO₂ 的转化率已可达 90% 以上，速率也足够快</td><td><strong>兼顾速率、平衡与催化剂活性</strong></td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="note"><p><strong>为什么用“过量空气（过量 O₂）”？</strong>增大反应物 O₂ 的浓度，使平衡向正反应方向移动，提高 SO₂ 的转化率（同时提高另一反应物的利用率）。<strong>为什么不用更高压强？</strong>常压下 SO₂ 转化率已经很高（&gt;90%），加压对设备要求高、成本大，得不偿失——这就是“<strong>综合经济效益</strong>”的判断。</p></div>
+
+<h4>3. 能量的充分利用：热交换器</h4>
+<ul>
+<li>SO₂ 转化为 SO₃ 是<strong>放热反应</strong>，转化器内设有<strong>热交换器</strong>，用反应放出的热量<strong>预热</strong>进入转化器的 SO₂、O₂ 混合气。</li>
+<li>好处：① 维持转化器内温度稳定在催化剂活性区间；② 回收反应热、节约能源；③ 缩短开车时的升温时间。</li>
+<li>同理，合成氨工业中“反应放热”的热量也用于预热原料气、副产蒸汽。</li>
+</ul>
+<blockquote class="warning"><p><strong>【易错】热交换器不是“催化剂再生器”，也不是“降温设备”</strong>；它的作用是<strong>用反应热预热原料</strong>，属于能量综合利用。</p></blockquote>
+
+<h4>4. 三废处理与环境保护</h4>
+<div class="table-wrap">
+<table style="table-layout:fixed">
+<colgroup><col style="width:16%"><col style="width:44%"><col style="width:40%"></colgroup>
+<thead><tr><th>类别</th><th>来源</th><th>处理方法</th></tr></thead>
+<tbody>
+<tr><td>废气（尾气 SO₂）</td><td>转化率不可能 100%，尾气中含 SO₂</td><td>用<strong>氨水</strong>吸收：<code>SO₂ + 2NH₃ + H₂O = (NH₄)₂SO₃</code>，再氧化得肥料 (NH₄)₂SO₄；或用<strong>石灰乳</strong>吸收：<code>SO₂ + Ca(OH)₂ = CaSO₃ + H₂O</code></td></tr>
+<tr><td>废水</td><td>洗涤、冷却产生的酸性废水</td><td>中和处理（加石灰乳），达标后排放</td></tr>
+<tr><td>废渣</td><td>沸腾炉排出的烧渣（主要含 Fe₂O₃）</td><td>用于炼铁、制水泥、制砖，实现资源化</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="note"><p><strong>“尾气循环”思路</strong>：工业上常把未转化的 SO₂ 分离后<strong>循环回转化器</strong>，既提高总转化率又减少污染，是“<strong>源头减量 + 末端治理</strong>”的典型做法。答题模板：<em>“将尾气中的 SO₂ 循环利用（或通入转化器），可提高原料利用率并减少 SO₂ 排放，防止酸雨。”</em></p></div>
+
+<h4>5. 拓展：合成氨的适宜条件（同源思路）</h4>
+<div class="table-wrap">
+<table style="table-layout:fixed">
+<colgroup><col style="width:18%"><col style="width:34%"><col style="width:48%"></colgroup>
+<thead><tr><th>条件</th><th>工业选择</th><th>理由</th></tr></thead>
+<tbody>
+<tr><td>温度</td><td>约 500 ℃（400—500 ℃）</td><td>正反应放热，低温利于平衡，但速率太慢、催化剂需一定温度</td></tr>
+<tr><td>压强</td><td>约 2×10⁷—5×10⁷ Pa（200—500 大气压）</td><td>正反应气体分子数减小，加压利于平衡；压强太高设备成本高</td></tr>
+<tr><td>催化剂</td><td>铁触媒（含 K₂O、Al₂O₃ 助剂）</td><td>加快反应，缩短达到平衡的时间</td></tr>
+<tr><td>原料气</td><td>N₂ 与 H₂ 按 1 : 3 配比，并适当过量 N₂</td><td>提高 H₂ 的转化率</td></tr>
+<tr><td>分离</td><td>液化分离出 NH₃ 并循环使用未反应气</td><td>减小生成物浓度，使平衡正移</td></tr>
+</tbody>
+</table>
+</div>
+
+<h4>6. 例题</h4>
+<div class="note"><p><strong>例 19</strong>　接触法制硫酸中，为什么用 98.3% 的浓硫酸吸收 SO₃，而不用水？</p></div>
+<blockquote class="aside"><p><strong>解</strong>：SO₃ 与水反应剧烈放热，若直接用水吸收，放出的热量会使大量水分汽化，SO₃ 与水蒸气在气相中形成<strong>酸雾</strong>（细小液滴），酸雾难以被吸收，吸收率下降并腐蚀设备。用 98.3% 的浓硫酸吸收，SO₃ 溶于其中生成发烟硫酸，再稀释得硫酸，吸收完全、不产生酸雾。<br /><strong>答案</strong>：避免形成酸雾、提高吸收率。</p></blockquote>
+
+<div class="note"><p><strong>例 20</strong>　转化器中温度为何选在 475 ℃ 左右？若把温度提高到 600 ℃，会有什么后果？</p></div>
+<blockquote class="aside"><p><strong>解</strong>：475 ℃ 是 V₂O₅ 活性最大的温度，此时速率足够快，SO₂ 转化率也较高（&gt;90%），是速率、平衡、催化剂的折中。升到 600 ℃：① 催化剂活性下降甚至失活；② 正反应放热，升温使平衡逆移、SO₂ 转化率下降；③ 能耗增大、设备寿命缩短。<br /><strong>答案</strong>：转化率下降、催化剂活性降低、成本上升。</p></blockquote>
+
+<div class="note"><p><strong>例 21</strong>　某硫酸厂尾气中仍含少量 SO₂，请设计两种处理方案并写出方程式，说明各自的产物用途。</p></div>
+<blockquote class="aside"><p><strong>解</strong>：方案一（氨法）：<code>SO₂ + 2NH₃ + H₂O = (NH₄)₂SO₃</code>，再通空气氧化 <code>2(NH₄)₂SO₃ + O₂ = 2(NH₄)₂SO₄</code>，产物可作化肥。方案二（钙法）：<code>SO₂ + Ca(OH)₂ = CaSO₃ + H₂O</code>，进一步氧化为 CaSO₄（石膏），可作建筑材料。<br /><strong>答案</strong>：两法都能把 SO₂ 转化为有用产品，实现“治理 + 资源化”，防止酸雨。</p></blockquote>
+
+<blockquote class="warning"><p><strong>【易错】本节高频错误</strong>：① 把 475 ℃ 的理由只说“加快速率”，漏掉“催化剂活性最大”与“平衡转化率”；② 认为“温度越低越好”（速率太慢、催化剂不工作）；③ 吸收塔用水吸收 SO₃；④ 认为加入催化剂能提高 SO₂ 的平衡转化率（只加快达到平衡）。</p></blockquote>
+<h2 id="c2-ch7">四、第7章 常见的有机化合物</h2>
+
+<p>有机化学的入门钥匙只有两把：<strong>碳的四价与碳骨架</strong>（决定“长什么样”）、<strong>官能团</strong>（决定“能发生什么反应”）。本章按“饱和烃 → 不饱和烃 → 含氧衍生物 → 生命中的有机物”推进，性质都从结构推出来。</p>
+
+<blockquote class="warning"><p><strong>【必背】有机物的四个基本认识</strong><br />
+① 碳原子最外层 4 个电子，总是形成 <strong>4 个共价键</strong>（碳四价）；② 碳原子之间可成<strong>单键、双键、三键</strong>，也可成<strong>链状或环状</strong>；③ 只含碳、氢两种元素的有机物叫<strong>烃</strong>；④ 决定有机物化学特性的原子或原子团叫<strong>官能团</strong>（—OH、—COOH、—COO—、C=C、C≡C 等）。</p></blockquote>
+
+<h3 id="c2-ch7-1">7.1 饱和烃</h3>
+
+<h4>1. 甲烷：最简单的有机物</h4>
+<div class="table-wrap">
+<table style="table-layout:fixed">
+<colgroup><col style="width:18%"><col style="width:82%"></colgroup>
+<thead><tr><th>项目</th><th>内容</th></tr></thead>
+<tbody>
+<tr><td>分子式 / 结构式</td><td>CH₄；结构式为碳居中、四个氢在四周；<strong>空间构型为正四面体</strong>（不是平面正方形），键角 109°28′，四个 C—H 键完全等同</td></tr>
+<tr><td>物理性质</td><td>无色、无味气体，密度比空气小（可用向下排空气法收集），<strong>难溶于水</strong>（可用排水法收集）；天然气、沼气的主要成分</td></tr>
+<tr><td>稳定性</td><td>常温下很稳定，<strong>不能</strong>使酸性 KMnO₄ 溶液褪色，<strong>不能</strong>使溴水（或溴的 CCl₄ 溶液）褪色</td></tr>
+<tr><td>燃烧</td><td><code>CH₄ + 2O₂ —点燃→ CO₂ + 2H₂O</code>，淡蓝色火焰，放出大量热；点燃前必须<strong>验纯</strong>（否则可能爆炸）</td></tr>
+<tr><td>取代反应</td><td>在<strong>光照</strong>下与 Cl₂ 发生取代，产物是混合物（CH₃Cl、CH₂Cl₂、CHCl₃、CCl₄ 及 HCl）</td></tr>
+</tbody>
+</table>
+</div>
+
+<blockquote class="warning"><p><strong>【必背】甲烷的氯代反应（四步，光照）</strong></p>
+<pre><code>CH₄ + Cl₂ —光照→ CH₃Cl + HCl　　（一氯甲烷，气体）
+CH₃Cl + Cl₂ —光照→ CH₂Cl₂ + HCl　（二氯甲烷，液体）
+CH₂Cl₂ + Cl₂ —光照→ CHCl₃ + HCl　（三氯甲烷，即氯仿，液体）
+CHCl₃ + Cl₂ —光照→ CCl₄ + HCl　　（四氯化碳，液体，常用萃取剂）</code></pre>
+<p>反应特点：① <strong>取代反应</strong>——有机物分子中的原子或原子团被其他原子或原子团替代；② 必须<strong>光照</strong>，不加热、不见光不反应；③ 产物是<strong>多种氯代物的混合物</strong>，无法只得到一种；④ 每取代 1 个 H，生成 1 个 HCl。<strong>【易错】甲烷与氯气在光照下是“取代”，不是“加成”；在黑暗中不反应。</strong></p></blockquote>
+
+<div class="note"><p><strong>取代反应的定量关系</strong>：1 mol CH₄ 与足量 Cl₂ 完全取代，共消耗 4 mol Cl₂、生成 4 mol HCl（每取代 1 个 H 消耗 1 个 Cl₂ 分子，其中 1 个 Cl 进入有机物、1 个 Cl 与 H 结合成 HCl）。若只问“生成一氯甲烷”，则消耗 1 mol Cl₂。这是计算题常考点。</p></div>
+
+<h4>2. 烷烃：同系物与通式</h4>
+<ul>
+<li><strong>定义</strong>：烃分子中碳原子之间以<strong>碳碳单键</strong>结合成链状、其余价键全部与氢原子结合的烃叫<strong>烷烃</strong>（饱和烃）。甲烷是最简单的烷烃。</li>
+<li><strong>通式</strong>：<code>C<sub>n</sub>H<sub>2n+2</sub></code>（n ≥ 1）。由通式可算：n = (氢原子数 − 2)/2，或由相对分子质量求 n。</li>
+<li><strong>命名</strong>：碳原子数 + “烷”。1—10 用“甲、乙、丙、丁、戊、己、庚、辛、壬、癸”，超过 10 用中文数字（如 C₁₆H₃₄ 叫十六烷）。</li>
+<li><strong>同系物</strong>：具有相同通式、组成上相差一个或若干个 “CH₂” 原子团、化学性质相似、物理性质随碳原子数增加呈规律性变化的化合物系列。甲烷、乙烷、丙烷……互为同系物。</li>
+<li><strong>烃基</strong>：烃分子失去 1 个氢原子后剩余的原子团。—CH₃ 叫甲基，—CH₂CH₃（或—C₂H₅）叫乙基。</li>
+</ul>
+
+<h4>3. 同分异构现象</h4>
+<blockquote class="warning"><p><strong>同分异构体</strong>：具有<strong>相同的分子式</strong>而<strong>结构不同</strong>（因而性质不同）的化合物互称同分异构体，这种现象叫<strong>同分异构现象</strong>。例：正丁烷（CH₃CH₂CH₂CH₃，直链）与异丁烷〔CH₃CH(CH₃)CH₃，带支链〕，分子式都是 C₄H₁₀。</p></blockquote>
+
+<div class="table-wrap">
+<table style="table-layout:fixed">
+<colgroup><col style="width:18%"><col style="width:14%"><col style="width:38%"><col style="width:30%"></colgroup>
+<thead><tr><th>烷烃</th><th>异构体数</th><th>结构简式</th><th>沸点规律</th></tr></thead>
+<tbody>
+<tr><td>甲烷 CH₄</td><td>1</td><td>CH₄</td><td>—</td></tr>
+<tr><td>乙烷 C₂H₆</td><td>1</td><td>CH₃CH₃</td><td>—</td></tr>
+<tr><td>丙烷 C₃H₈</td><td>1</td><td>CH₃CH₂CH₃</td><td>—</td></tr>
+<tr><td>丁烷 C₄H₁₀</td><td><strong>2</strong></td><td>正丁烷 CH₃CH₂CH₂CH₃；异丁烷 CH₃CH(CH₃)CH₃</td><td>正丁烷沸点 −0.5 ℃ &gt; 异丁烷 −11.7 ℃</td></tr>
+<tr><td>戊烷 C₅H₁₂</td><td><strong>3</strong></td><td>正戊烷、异戊烷〔CH₃CH(CH₃)CH₂CH₃〕、新戊烷〔C(CH₃)₄〕</td><td>支链越多，沸点越低</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="note"><p><strong>写同分异构体的方法（“减链法”）</strong>：① 先写最长的直链；② 依次减少主链 1 个碳，把减下的碳作为支链（甲基、乙基）挂在<strong>不同的位置</strong>上；③ 注意<strong>对称性</strong>，挂在对称位置上是同一种物质（如戊烷主链 4 个碳时，甲基只能挂在 2 号位）；④ 检查每个碳是否都是 4 个键。<br /><strong>【易错】“结构不同”指原子连接顺序不同，不是“形状不同”</strong>；正丁烷与异丁烷看作同一种物质的不同画法就错了。</p></div>
+
+<h4>4. 烷烃的物理性质递变</h4>
+<div class="table-wrap">
+<table style="table-layout:fixed">
+<colgroup><col style="width:26%"><col style="width:74%"></colgroup>
+<thead><tr><th>性质</th><th>随碳原子数增加的变化</th></tr></thead>
+<tbody>
+<tr><td>状态</td><td>C₁—C₄ 为气体，C₅—C₁₆ 为液体，C₁₇ 以上为固体</td></tr>
+<tr><td>沸点</td><td>逐渐<strong>升高</strong>（相对分子质量增大，分子间作用力增强）；同分异构体中<strong>支链越多，沸点越低</strong>（分子越“球”、接触面积小）</td></tr>
+<tr><td>熔点</td><td>总体升高，但正构烷烃呈“锯齿形”上升（偶数碳与奇数碳交替）</td></tr>
+<tr><td>密度</td><td>逐渐增大，但都<strong>小于水</strong>（烃类都不溶于水，密度小于水）</td></tr>
+<tr><td>溶解性</td><td>难溶于水，易溶于四氯化碳、苯等有机溶剂（“相似相溶”）</td></tr>
+</tbody>
+</table>
+</div>
+
+<h4>5. 例题</h4>
+<div class="note"><p><strong>例 22</strong>　写出 C₅H₁₂ 的全部同分异构体的结构简式，并指出沸点最高的一种。</p></div>
+<blockquote class="aside"><p><strong>解</strong>：① 正戊烷 CH₃CH₂CH₂CH₂CH₃；② 异戊烷（2-甲基丁烷）CH₃CH(CH₃)CH₂CH₃；③ 新戊烷（2,2-二甲基丙烷）C(CH₃)₄。共 <strong>3 种</strong>。支链越多沸点越低，故<strong>正戊烷沸点最高</strong>（36.0 ℃），新戊烷最低（9.5 ℃）。</p></blockquote>
+
+<div class="note"><p><strong>例 23</strong>　1 mol 甲烷与 3 mol Cl₂ 在光照下充分反应，最多可生成多少 mol HCl？（假设只发生取代、氯气足量分配）</p></div>
+<blockquote class="aside"><p><strong>解</strong>：每取代 1 个 H 消耗 1 mol Cl₂ 并生成 1 mol HCl。有 3 mol Cl₂ 参与取代，故生成 <strong>3 mol HCl</strong>；此时甲烷被取代了 3 个氢，主要产物是三氯甲烷（同时含少量一氯、二氯代物）。<br /><strong>答案</strong>：3 mol HCl。<strong>注意</strong>：不能说“生成 3 mol CHCl₃”，因为取代是逐步进行的混合物。</p></blockquote>
+
+<div class="note"><p><strong>例 24</strong>　如何用实验区别甲烷和乙烯？</p></div>
+<blockquote class="aside"><p><strong>解</strong>：方案一：分别通入<strong>酸性 KMnO₄ 溶液</strong>，使紫色褪去的是乙烯，不褪色的是甲烷。方案二：分别通入<strong>溴水</strong>（或溴的 CCl₄ 溶液），使橙色（红棕色）褪去的是乙烯，不褪色的是甲烷。方案三：点燃，火焰明亮并带黑烟的是乙烯，淡蓝色火焰的是甲烷。<br /><strong>答案</strong>：任选一种即可；注意<strong>不能</strong>用“能否燃烧”区分（两者都能燃烧）。</p></blockquote>
+
+<blockquote class="warning"><p><strong>【易错】本节高频错误</strong>：① 认为甲烷是平面正方形结构；② 认为甲烷能使溴水或 KMnO₄ 褪色（都不能）；③ 把甲烷与氯气的反应写成加成；④ 认为“分子式相同、性质相似”就是同系物（同系物要求相差 CH₂ 且结构相似，如乙烯与环丙烷不是同系物）；⑤ 同分异构体写成“同一物质的不同画法”。</p></blockquote>
+<h3 id="c2-ch7-2">7.2 不饱和烃</h3>
+
+<p>“不饱和”指碳原子没有“用满”四个键、还留有可加成的位置。判断方法：<strong>能使溴水或酸性 KMnO₄ 溶液褪色</strong>，往往含 C=C 或 C≡C（苯环是例外，见下文）。</p>
+
+<h4>1. 碳原子的成键特点（再强调）</h4>
+<ul>
+<li><strong>单键</strong>（C—C）：可自由旋转，饱和，只发生取代。</li>
+<li><strong>双键</strong>（C=C）：含 1 个 σ 键 + 1 个 π 键，<strong>不能旋转</strong>，π 键易断裂 → 能发生加成、加聚、氧化。</li>
+<li><strong>三键</strong>（C≡C）：1 个 σ + 2 个 π，加成能力更强。</li>
+<li>键能对比：乙烷 C—C 键能 368 kJ/mol，乙烯 C=C 键能 682 kJ/mol——双键不是单键的两倍，说明其中 π 键较弱、易断，这正是“不饱和易加成”的原因。</li>
+</ul>
+
+<h4>2. 乙烯：石油化工的“龙头”</h4>
+<div class="table-wrap">
+<table style="table-layout:fixed">
+<colgroup><col style="width:16%"><col style="width:84%"></colgroup>
+<thead><tr><th>项目</th><th>内容</th></tr></thead>
+<tbody>
+<tr><td>分子式 / 结构</td><td>C₂H₄；结构简式 CH₂=CH₂；<strong>6 个原子共平面</strong>（平面型分子），键角约 120°</td></tr>
+<tr><td>物理性质</td><td>无色、稍有甜味的气体，密度略小于空气，难溶于水，易溶于有机溶剂</td></tr>
+<tr><td>燃烧</td><td><code>C₂H₄ + 3O₂ —点燃→ 2CO₂ + 2H₂O</code>，火焰<strong>明亮</strong>并伴有<strong>黑烟</strong>（含碳量高，不完全燃烧）</td></tr>
+<tr><td>氧化</td><td>能使<strong>酸性 KMnO₄ 溶液褪色</strong>（被氧化为 CO₂ 或乙二醇等），可用于鉴别</td></tr>
+<tr><td>加成</td><td>能使<strong>溴水</strong>（及溴的 CCl₄ 溶液）褪色，生成 1,2-二溴乙烷</td></tr>
+<tr><td>加聚</td><td><code>nCH₂=CH₂ —催化剂→ [CH₂—CH₂]<sub>n</sub></code>（聚乙烯）</td></tr>
+<tr><td>用途</td><td>作<strong>催熟剂</strong>（水果催熟）、制聚乙烯、乙醇、环氧乙烷等；乙烯产量是衡量国家石油化工发展水平的标志</td></tr>
+</tbody>
+</table>
+</div>
+
+<blockquote class="warning"><p><strong>【必背】乙烯的四类反应方程式</strong></p>
+<pre><code>① 加成（溴水褪色）：CH₂=CH₂ + Br₂ → CH₂Br—CH₂Br（1,2-二溴乙烷，无色液体）
+② 加成（催化加氢）：CH₂=CH₂ + H₂ —催化剂、加热→ CH₃CH₃
+③ 加成（制乙醇）：CH₂=CH₂ + H₂O —催化剂、加热加压→ CH₃CH₂OH
+④ 加聚：nCH₂=CH₂ —催化剂→ [CH₂—CH₂]ₙ（聚乙烯）</code></pre>
+<p><strong>加成反应</strong>：有机物分子中<strong>不饱和碳原子</strong>与其他原子或原子团直接结合，生成新的化合物的反应。特征是“<strong>双键变单键、只上不下</strong>”（没有副产物，原子全部进入产物）。</p></blockquote>
+
+<div class="note"><p><strong>加成与取代的比较</strong>：取代是“<strong>换</strong>”（一个原子被换掉，另有小分子 HCl 生成）；加成是“<strong>加</strong>”（双键打开，两个原子或基团分别加到两个碳上，无小分子生成）。<br /><strong>加聚</strong>是加成反应的延伸：成千上万个乙烯分子相互加成，双键打开连成长链，产物聚乙烯中<strong>不再有 C=C</strong>，所以聚乙烯<strong>不能</strong>使溴水褪色。</p></div>
+
+<h4>3. 乙炔</h4>
+<ul>
+<li>分子式 C₂H₂，结构简式 <code>HC≡CH</code>，<strong>4 个原子在同一直线上</strong>（直线型）。</li>
+<li><strong>实验室制法</strong>：<code>CaC₂ + 2H₂O = C₂H₂↑ + Ca(OH)₂</code>（电石与水，反应剧烈，常加饱和食盐水减缓；产物中混有 H₂S、PH₃ 等杂质，需通入 CuSO₄ 溶液除去）。</li>
+<li><strong>燃烧</strong>：<code>2C₂H₂ + 5O₂ —点燃→ 4CO₂ + 2H₂O</code>，火焰明亮、冒浓黑烟；氧炔焰温度可达 3000 ℃ 以上，用于焊接、切割金属。</li>
+<li><strong>加成</strong>：<code>HC≡CH + Br₂ → CHBr=CHBr</code>，可继续加成 <code>CHBr=CHBr + Br₂ → CHBr₂—CHBr₂</code>；1 mol 乙炔最多与 2 mol Br₂ 加成。</li>
+<li>能使溴水、酸性 KMnO₄ 溶液褪色。</li>
+</ul>
+
+<h4>4. 苯：介于单键与双键之间</h4>
+<div class="table-wrap">
+<table style="table-layout:fixed">
+<colgroup><col style="width:16%"><col style="width:40%"><col style="width:44%"></colgroup>
+<thead><tr><th>项目</th><th>内容</th><th>说明</th></tr></thead>
+<tbody>
+<tr><td>结构</td><td>分子式 C₆H₆；<strong>平面正六边形</strong>，6 个碳、6 个氢共平面，键角 120°</td><td>苯分子中<strong>不存在</strong>交替的单双键，六个碳碳键完全相同，是介于单键与双键之间的<strong>独特键</strong>（凯库勒式只是习惯写法）</td></tr>
+<tr><td>物理性质</td><td>无色、有特殊气味的液体，<strong>有毒</strong>（致癌物），不溶于水，密度小于水，是良好有机溶剂</td><td>萃取溴水中的溴：上层橙红色、下层无色</td></tr>
+<tr><td>燃烧</td><td><code>2C₆H₆ + 15O₂ —点燃→ 12CO₂ + 6H₂O</code>，火焰明亮、浓黑烟</td><td>含碳量高</td></tr>
+<tr><td>取代（溴代）</td><td><code>C₆H₆ + Br₂ —FeBr₃→ C₆H₅Br + HBr</code></td><td>需<strong>液溴 + FeBr₃ 催化剂</strong>，不是溴水；产物溴苯是无色油状液体（不溶于水、密度大于水）</td></tr>
+<tr><td>取代（硝化）</td><td><code>C₆H₆ + HNO₃ —浓硫酸、55—60℃→ C₆H₅NO₂ + H₂O</code></td><td>浓硝酸 + 浓硫酸（混酸），水浴加热；产物硝基苯有苦杏仁味、有毒</td></tr>
+<tr><td>加成</td><td><code>C₆H₆ + 3H₂ —Ni、加热→ C₆H₁₂</code>（环己烷）</td><td>加成比烯烃<strong>困难</strong>，需催化剂、加热</td></tr>
+<tr><td>与溴水 / KMnO₄</td><td><strong>不能</strong>使溴水褪色（只能萃取，发生物理变化）；<strong>不能</strong>使酸性 KMnO₄ 褪色</td><td>这是苯与烯烃、炔烃最重要的鉴别差异</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="note"><p><strong>苯的同系物</strong>：如甲苯 C₆H₅CH₃、二甲苯 C₆H₄(CH₃)₂。<strong>甲苯能使酸性 KMnO₄ 溶液褪色</strong>（甲基被氧化为羧基，生成苯甲酸），而苯不能——这是“苯环上的侧链被氧化”的重要区别。苯的同系物通式 C<sub>n</sub>H<sub>2n−6</sub>（n ≥ 6）。</p></div>
+
+<h4>5. 石油化工与煤化工</h4>
+<div class="table-wrap">
+<table style="table-layout:fixed">
+<colgroup><col style="width:14%"><col style="width:20%"><col style="width:36%"><col style="width:30%"></colgroup>
+<thead><tr><th>资源</th><th>加工方式</th><th>原理与产物</th><th>变化类型</th></tr></thead>
+<tbody>
+<tr><td rowspan="3">石油</td><td>分馏</td><td>按<strong>沸点</strong>不同分离：石油气、汽油、煤油、柴油、重油等</td><td><strong>物理</strong>变化</td></tr>
+<tr><td>裂化</td><td>把长链烃断裂为短链烃，提高<strong>汽油</strong>产量（C₁₆H₃₄ → C₈H₁₈ + C₈H₁₆）</td><td>化学变化</td></tr>
+<tr><td>裂解</td><td>深度裂化，生成<strong>乙烯、丙烯、丁二烯</strong>等小分子不饱和烃，为石油化工提供原料</td><td>化学变化</td></tr>
+<tr><td rowspan="3">煤</td><td>干馏</td><td><strong>隔绝空气加强热</strong>，得焦炭、煤焦油、焦炉气、粗氨水</td><td>化学变化</td></tr>
+<tr><td>气化</td><td>转化为可燃性气体：<code>C + H₂O(g) —高温→ CO + H₂</code>（水煤气）</td><td>化学变化</td></tr>
+<tr><td>液化</td><td>直接液化（加氢）或间接液化（先气化再合成甲醇等）</td><td>化学变化</td></tr>
+</tbody>
+</table>
+</div>
+<blockquote class="warning"><p><strong>【易错】“分馏”是物理变化</strong>（利用沸点差异），而“裂化、裂解、干馏、气化、液化”都是<strong>化学变化</strong>。判断依据只有一个：有没有新物质生成。</p></blockquote>
+
+<h4>6. 例题</h4>
+<div class="note"><p><strong>例 25</strong>　1 mol 某气态烃恰好与 2 mol Br₂ 完全加成，该烃可能是（　）<br />A. CH₄　B. C₂H₄　C. C₂H₂　D. C₃H₈</p></div>
+<blockquote class="aside"><p><strong>解</strong>：1 mol 烃加成 2 mol Br₂，说明含 1 个 C≡C（或 2 个 C=C）。A、D 为饱和烃不能加成；B 含 1 个 C=C，只加成 1 mol Br₂；C 含 1 个 C≡C，加成 2 mol Br₂。<br /><strong>答案</strong>：<strong>C</strong>。推论：1 mol 烃消耗 n mol Br₂ → 含 n 个“不饱和度”，每个 C=C 计 1、C≡C 计 2、苯环计 3（加成 3 mol H₂）。</p></blockquote>
+
+<div class="note"><p><strong>例 26</strong>　如何鉴别苯、己烯、四氯化碳三种无色液体？</p></div>
+<blockquote class="aside"><p><strong>解</strong>：分别取少量，加入<strong>溴水</strong>振荡、静置分层：① 上层橙红色、下层无色 → 苯（苯密度小于水，萃取溴后上层有色）；② 下层橙红色（紫红）、上层无色 → 四氯化碳（密度大于水，萃取后下层有色）；③ 溴水<strong>整体褪色</strong>、不分层有色 → 己烯（发生加成反应）。<br /><strong>答案</strong>：用溴水即可一次区分；“萃取”只改变颜色分布，“加成”才使颜色消失——这是分辨“物理萃取”与“化学反应”的经典题。</p></blockquote>
+
+<div class="note"><p><strong>例 27</strong>　等物质的量的乙烯与乙炔分别完全燃烧，耗氧量之比是多少？等质量的二者呢？</p></div>
+<blockquote class="aside"><p><strong>解</strong>：① 等物质的量：C₂H₄ 耗 O₂ = 2 + 4/4 = 3 mol；C₂H₂ 耗 O₂ = 2 + 2/4 = 2.5 mol，比为 <strong>6 : 5</strong>。② 等质量：把耗氧量换算成“每克”：C₂H₄ 为 3/28 ≈ 0.107；C₂H₂ 为 2.5/26 ≈ 0.096，比为 <strong>0.107 : 0.096 ≈ 28 : 25</strong>（即含氢量越高耗氧越多）。<br /><strong>答案</strong>：等物质的量 6 : 5；等质量约 28 : 25。通用公式：<code>耗氧量 = n(C) + n(H)/4</code>（mol O₂）。</p></blockquote>
+
+<blockquote class="warning"><p><strong>【易错】本节高频错误</strong>：① 认为苯能使溴水或 KMnO₄ 褪色（都不能，只能萃取）；② 乙烯使溴水褪色与使 KMnO₄ 褪色混为一谈（前者是加成，后者是氧化）；③ 把聚乙烯写成仍含双键；④ 认为石油分馏是化学变化；⑤ 苯的溴代用“溴水”而不用“液溴 + FeBr₃”。</p></blockquote>
+<h3 id="c2-ch7-3">7.3 乙醇和乙酸</h3>
+
+<p>本节是有机化学的“性质枢纽”：<strong>羟基</strong>决定醇的性质，<strong>羧基</strong>决定酸的性质，二者之间还能发生<strong>酯化</strong>。掌握“结构 → 官能团 → 反应”的链条，乙醇、乙酸、乙酸乙酯的推断题都能打通。</p>
+
+<h4>1. 乙醇的结构与物理性质</h4>
+<ul>
+<li>分子式 C₂H₆O，结构简式 <code>CH₃CH₂OH</code>（—OH 必须写在端位，不能写成 CH₃CH₂HO），官能团是<strong>羟基（—OH）</strong>。</li>
+<li>俗称<strong>酒精</strong>；无色、有特殊香味的液体，密度 0.789 g/cm³（<strong>小于水</strong>），沸点 78.3 ℃，<strong>与水以任意比互溶</strong>（因—OH 能与水形成氢键）。</li>
+<li>医用酒精体积分数约 75%；工业酒精含甲醇（有毒，误饮致失明或死亡）；无水乙醇含 C₂H₅OH ≥ 99.5%。</li>
+<li><strong>结构测定实验（教材原型）</strong>：1.15 g 乙醇（0.025 mol）与足量钠反应，生成标准状况下 0.28 L H₂（0.0125 mol）。推知 1 mol 乙醇生成 0.5 mol H₂，即 1 mol 乙醇中只有 <strong>1 mol 氢</strong>能被钠置换 → 六个氢中只有羟基上的氢活泼，故结构为 CH₃CH₂OH（而不是 CH₃OCH₃）。</li>
+</ul>
+
+<h4>2. 乙醇的化学性质【必背】</h4>
+<div class="table-wrap">
+<table style="table-layout:fixed">
+<colgroup><col style="width:18%"><col style="width:44%"><col style="width:38%"></colgroup>
+<thead><tr><th>反应</th><th>方程式</th><th>要点</th></tr></thead>
+<tbody>
+<tr><td>与钠反应（置换）</td><td><code>2CH₃CH₂OH + 2Na → 2CH₃CH₂ONa + H₂↑</code></td><td>钠沉在乙醇底部（乙醇密度小于钠的“浮沉”对比：钠浮在水上、沉在乙醇里）；反应比与水<strong>缓和</strong>，说明乙醇羟基上的氢不如水中氢活泼；生成乙醇钠</td></tr>
+<tr><td>燃烧</td><td><code>CH₃CH₂OH + 3O₂ —点燃→ 2CO₂ + 3H₂O</code></td><td>淡蓝色火焰，放出大量热；可作燃料、乙醇汽油</td></tr>
+<tr><td>催化氧化</td><td><code>2CH₃CH₂OH + O₂ —Cu 或 Ag、加热→ 2CH₃CHO + 2H₂O</code></td><td>产物<strong>乙醛</strong>（CH₃CHO，有刺激性气味）；铜丝加热变黑（CuO）再伸入乙醇变红，反复进行；断“O—H”和“与羟基相连碳上的 C—H”</td></tr>
+<tr><td>酯化</td><td><code>CH₃COOH + CH₃CH₂OH —浓硫酸、加热⇌ CH₃COOC₂H₅ + H₂O</code></td><td>见下文“酯化反应”</td></tr>
+<tr><td>脱水（拓展）</td><td><code>CH₃CH₂OH —浓硫酸、170℃→ CH₂=CH₂↑ + H₂O</code></td><td>分子内脱水生成乙烯；140 ℃ 时分子间脱水生成乙醚</td></tr>
+</tbody>
+</table>
+</div>
+
+<blockquote class="warning"><p><strong>【必背】乙醇催化氧化的断键位置</strong>：断的是<strong>羟基上的 O—H 键</strong>和<strong>与羟基相连的碳原子上的 C—H 键</strong>，即“<strong>去氢氧化</strong>”：<code>2R—CH₂OH + O₂ → 2R—CHO + 2H₂O</code>。<br />推论：<strong>只有“与—OH 相连的碳上有 2 个 H”的醇才能被催化氧化为醛</strong>；若该碳上只有 1 个 H，氧化产物是酮；若没有 H（如 C(CH₃)₃OH），则不能被催化氧化。这是有机推断的高频条件。</p></blockquote>
+
+<h4>3. 乙酸的结构与酸性</h4>
+<ul>
+<li>分子式 C₂H₄O₂，结构简式 <code>CH₃COOH</code>，官能团是<strong>羧基（—COOH）</strong>；俗称<strong>醋酸</strong>，食醋中含 3%—5% 的乙酸。</li>
+<li>无色、有强烈刺激性气味的液体，沸点 118 ℃，<strong>易溶于水</strong>；无水乙酸（冰醋酸）在 16.6 ℃ 以下凝结成冰状晶体。</li>
+<li><strong>弱酸性</strong>：在水溶液中只部分电离 <code>CH₃COOH ⇌ CH₃COO⁻ + H⁺</code>，酸性比碳酸强（故能与 Na₂CO₃、NaHCO₃ 反应放出 CO₂），但比盐酸、硫酸弱得多。</li>
+</ul>
+
+<div class="table-wrap">
+<table style="table-layout:fixed">
+<colgroup><col style="width:26%"><col style="width:40%"><col style="width:34%"></colgroup>
+<thead><tr><th>试剂</th><th>反应（离子方程式）</th><th>现象</th></tr></thead>
+<tbody>
+<tr><td>紫色石蕊试液</td><td>—</td><td>变<strong>红</strong>（证明有酸性）</td></tr>
+<tr><td>Na₂CO₃ / NaHCO₃</td><td><code>2CH₃COOH + CO₃²⁻ = 2CH₃COO⁻ + CO₂↑ + H₂O</code>；<code>CH₃COOH + HCO₃⁻ = CH₃COO⁻ + CO₂↑ + H₂O</code></td><td>产生<strong>气泡</strong>（证明酸性强于碳酸）</td></tr>
+<tr><td>NaOH</td><td><code>CH₃COOH + OH⁻ = CH₃COO⁻ + H₂O</code></td><td>中和，无明显现象（可用 pH 或指示剂判断）</td></tr>
+<tr><td>活泼金属（Mg、Zn）</td><td><code>2CH₃COOH + Mg = (CH₃COO)₂Mg + H₂↑</code></td><td>缓慢放出气体</td></tr>
+<tr><td>CuO、Fe(OH)₃ 等难溶碱/氧化物</td><td><code>2CH₃COOH + CuO = (CH₃COO)₂Cu + H₂O</code></td><td>固体溶解，溶液变蓝</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="note"><p><strong>乙酸酸性强弱的比较方法</strong>：用“<strong>强酸制弱酸</strong>”判断。乙酸能从 Na₂CO₃ 中置换出 CO₂，说明 <strong>CH₃COOH &gt; H₂CO₃</strong>；而盐酸与 CH₃COONa 反应生成 CH₃COOH，说明 <strong>HCl &gt; CH₃COOH</strong>。排序：HCl &gt; CH₃COOH &gt; H₂CO₃ &gt; HClO（与必修一知识衔接）。</p></div>
+
+<h4>4. 酯化反应</h4>
+<blockquote class="warning"><p><strong>定义</strong>：酸和醇作用生成<strong>酯</strong>和<strong>水</strong>的反应叫<strong>酯化反应</strong>，属于<strong>取代反应</strong>，且是<strong>可逆反应</strong>（教材用 ⇌）。</p>
+<pre><code>CH₃COOH + CH₃CH₂OH —浓硫酸、加热⇌ CH₃COOC₂H₅ + H₂O</code></pre>
+<p><strong>断键规律：“酸脱羟基、醇脱氢”</strong>——乙酸断 C—O 键（脱去 —OH），乙醇断 O—H 键（脱去 H），二者结合成水，剩余部分结合成乙酸乙酯（CH₃COOC₂H₅，官能团为<strong>酯基 —COO—</strong>）。</p></blockquote>
+
+<div class="table-wrap">
+<table style="table-layout:fixed">
+<colgroup><col style="width:20%"><col style="width:44%"><col style="width:36%"></colgroup>
+<thead><tr><th>实验要点</th><th>做法</th><th>原因</th></tr></thead>
+<tbody>
+<tr><td>反应条件</td><td>浓硫酸、加热（约 115—125 ℃ 水浴 / 小火加热）</td><td>浓硫酸作<strong>催化剂</strong>和<strong>吸水剂</strong>；吸水使平衡正移，提高产率</td></tr>
+<tr><td>加料顺序</td><td>先加乙醇，再加浓硫酸（振荡冷却），最后加乙酸</td><td>防止浓硫酸稀释放热使液体飞溅</td></tr>
+<tr><td>防暴沸</td><td>加碎瓷片（沸石）</td><td>防止液体暴沸</td></tr>
+<tr><td>冷凝</td><td>长导管（或冷凝管）起冷凝回流作用，导管末端<strong>不伸入饱和 Na₂CO₃ 溶液液面下</strong></td><td>回流提高原料利用率；防倒吸</td></tr>
+<tr><td>收集 / 除杂</td><td>导管末端伸入<strong>饱和 Na₂CO₃ 溶液</strong>上方</td><td>中和乙酸、溶解乙醇、降低酯的溶解度，便于分层</td></tr>
+<tr><td>产物观察</td><td>液面上有<strong>透明油状、有果香味的液体</strong></td><td>乙酸乙酯不溶于水、密度小于水</td></tr>
+</tbody>
+</table>
+</div>
+
+<blockquote class="warning"><p><strong>【易错】为什么用饱和 Na₂CO₃ 而不用 NaOH 溶液？</strong>NaOH 会使乙酸乙酯<strong>水解</strong>（酯在碱性条件下水解更完全），产物损失；饱和 Na₂CO₃ 碱性弱，只中和乙酸、溶解乙醇，且能降低酯的溶解度。</p></blockquote>
+
+<h4>5. 官能团与烃的衍生物</h4>
+<div class="table-wrap">
+<table style="table-layout:fixed">
+<colgroup><col style="width:22%"><col style="width:26%"><col style="width:52%"></colgroup>
+<thead><tr><th>官能团</th><th>代表物质</th><th>特征性质</th></tr></thead>
+<tbody>
+<tr><td>碳碳双键 C=C</td><td>乙烯、聚乙烯单体</td><td>加成、加聚、使溴水与酸性 KMnO₄ 褪色</td></tr>
+<tr><td>碳碳三键 C≡C</td><td>乙炔</td><td>加成（可两步）、氧化</td></tr>
+<tr><td>羟基 —OH</td><td>乙醇</td><td>与钠置换、催化氧化、酯化</td></tr>
+<tr><td>羧基 —COOH</td><td>乙酸</td><td>弱酸性、酯化</td></tr>
+<tr><td>酯基 —COO—</td><td>乙酸乙酯</td><td>水解（酸性或碱性条件）</td></tr>
+<tr><td>醛基 —CHO</td><td>乙醛、葡萄糖</td><td>银镜反应、与新制 Cu(OH)₂ 生成砖红沉淀（还原性）</td></tr>
+</tbody>
+</table>
+</div>
+<p><strong>烃的衍生物</strong>：烃分子中的氢原子被其他原子或原子团取代而生成的化合物（如 CH₃CH₂OH、CH₃COOH、CH₃COOC₂H₅）。它们具有与相应烃不同的化学特性，原因正是取代氢的<strong>官能团</strong>起了决定作用。</p>
+
+<h4>6. 例题</h4>
+<div class="note"><p><strong>例 28</strong>　乙酸与乙醇的酯化反应中，若用 <sup>18</sup>O 标记乙醇中的氧（CH₃CH₂<sup>18</sup>OH），则 <sup>18</sup>O 出现在哪种产物中？说明理由。</p></div>
+<blockquote class="aside"><p><strong>解</strong>：出现在<strong>乙酸乙酯</strong>中。因为“酸脱羟基、醇脱氢”：乙酸脱去 —OH，乙醇脱去羟基上的 H，二者结合成 H₂O（其中 O 来自乙酸）；乙醇保留 C—O 键，故 <sup>18</sup>O 留在酯中。<br /><strong>答案</strong>：酯中；若用 <sup>18</sup>O 标记乙酸（CH₃CO<sup>18</sup>OH），则 <sup>18</sup>O 进入<strong>水</strong>中。</p></blockquote>
+
+<div class="note"><p><strong>例 29</strong>　某有机物 A 能发生如下反应：① 与 Na 反应放出 H₂；② 能使酸性 KMnO₄ 溶液褪色；③ 与乙酸在浓硫酸加热下生成有果香味的物质。推断 A 的结构并写出 ③ 的方程式。</p></div>
+<blockquote class="aside"><p><strong>解</strong>：① 有 —OH；② 有不饱和键或易被氧化的醇（—CH₂OH）；③ 能与乙酸酯化 → 含 —OH 的醇。综合判断 A 为<strong>乙醇</strong>（CH₃CH₂OH）。<br />③：<code>CH₃COOH + CH₃CH₂OH —浓硫酸、加热⇌ CH₃COOC₂H₅ + H₂O</code>。<br /><strong>答案</strong>：A 为乙醇；①证明羟基，③证明醇羟基能酯化。若 A 还能与 Na₂CO₃ 反应放 CO₂，则含 —COOH。</p></blockquote>
+
+<div class="note"><p><strong>例 30</strong>　设计实验证明乙酸乙酯中含有乙酸和乙醇。</p></div>
+<blockquote class="aside"><p><strong>解</strong>：取样品加<strong>饱和 Na₂CO₃ 溶液</strong>振荡、静置：若有气泡产生 → 含乙酸（中和后仍有 CO₂ 放出说明酸较多）；分层后取水层，加入<strong>无水 CuSO₄</strong>（白色变蓝）或进行<strong>碘仿反应/与钠反应</strong>检验乙醇。更规范的做法是：先用石蕊或 pH 试纸检验酸性，再用 CuSO₄ 检验水层中的乙醇。<br /><strong>答案</strong>：先检验酸性（乙酸），再检验醇（CuSO₄ 变蓝或钠反应放气）。<strong>注意</strong>：不能直接闻气味判断，也不能用“加钠看气泡”单独证明乙醇（乙酸也与钠反应）。</p></blockquote>
+
+<blockquote class="warning"><p><strong>【易错】本节高频错误</strong>：① 乙醇结构式写成 CH₃CH₂HO 或 CH₃OCH₃；② 乙醇与钠反应当作“取代”写（应为<strong>置换</strong>，产物乙醇钠与 H₂）；③ 酯化反应条件漏写“浓硫酸、加热”；④ 断键说成“醇脱羟基、酸脱氢”；⑤ 收集乙酸乙酯时把导管伸入 Na₂CO₃ 液面下（会倒吸）；⑥ 认为乙酸是强酸（它是弱酸，离子方程式中写分子式）。</p></blockquote>
+<h3 id="c2-ch7-4">7.4 糖、油脂和蛋白质</h3>
+
+<p>本节是“有机化学落到生命与生活”。考点集中在三件事：<strong>分类与组成</strong>、<strong>水解反应</strong>、<strong>特征检验</strong>（碘水、银镜、盐析与变性）。</p>
+
+<h4>1. 糖类</h4>
+<blockquote class="warning"><p><strong>糖类的组成</strong>：多羟基醛或多羟基酮及其缩合产物，通式多写作 <code>C<sub>n</sub>(H₂O)<sub>m</sub></code>（故曾称“碳水化合物”）。<strong>【易错】糖类不一定都甜（淀粉、纤维素不甜），有甜味的不一定是糖（糖精）；糖类也不都符合 C<sub>n</sub>(H₂O)<sub>m</sub>（如脱氧核糖 C₅H₁₀O₄）。</strong></p></blockquote>
+
+<div class="table-wrap">
+<table style="table-layout:fixed">
+<colgroup><col style="width:12%"><col style="width:18%"><col style="width:14%"><col style="width:26%"><col style="width:30%"></colgroup>
+<thead><tr><th>类别</th><th>代表物</th><th>分子式</th><th>关键性质</th><th>用途 / 检验</th></tr></thead>
+<tbody>
+<tr><td>单糖</td><td>葡萄糖</td><td>C₆H₁₂O₆</td><td>白色晶体，易溶于水，有甜味；含 <strong>—CHO</strong> 和 —OH，有<strong>还原性</strong>：能发生银镜反应、与新制 Cu(OH)₂ 共热生成<strong>砖红色</strong> Cu₂O 沉淀；能与钠反应</td><td>营养品、制糖果；糖尿病检测（尿糖）</td></tr>
+<tr><td>单糖</td><td>果糖</td><td>C₆H₁₂O₆</td><td>与葡萄糖互为<strong>同分异构体</strong>；含多羟基酮，也有还原性</td><td>水果、蜂蜜中最甜</td></tr>
+<tr><td>二糖</td><td>蔗糖</td><td>C₁₂H₂₂O₁₁</td><td>非还原性糖（无 —CHO）；在稀酸或酶催化下<strong>水解</strong>：<code>C₁₂H₂₂O₁₁ + H₂O —催化剂→ C₆H₁₂O₆(葡萄糖) + C₆H₁₂O₆(果糖)</code></td><td>食用糖；水解后才显还原性</td></tr>
+<tr><td>二糖</td><td>麦芽糖</td><td>C₁₂H₂₂O₁₁</td><td>有还原性；水解生成 2 分子葡萄糖</td><td>饴糖</td></tr>
+<tr><td>多糖</td><td>淀粉</td><td>(C₆H₁₀O₅)<sub>n</sub></td><td>白色粉末，不溶于冷水，部分溶于热水成糊；<strong>遇碘变蓝</strong>；水解最终产物为葡萄糖</td><td>主食；检验碘；水解程度判断</td></tr>
+<tr><td>多糖</td><td>纤维素</td><td>(C₆H₁₀O₅)<sub>n</sub></td><td>白色纤维状固体，不溶于水，<strong>在人体内不能水解</strong>（缺纤维素酶），但能促进肠道蠕动；水解最终产物也是葡萄糖</td><td>造纸、纺织；食物纤维</td></tr>
+</tbody>
+</table>
+</div>
+
+<div class="note"><p><strong>淀粉水解程度的检验（必做实验）</strong>：取水解液分两份。① 加<strong>碘水</strong>：变蓝 → 淀粉未完全水解；不变蓝 → 已水解完全。② 加<strong>NaOH 中和至碱性</strong>后，加新制 Cu(OH)₂ 共热：出现砖红色沉淀 → 已有葡萄糖生成（说明已水解）。两份结合判断“未水解 / 部分水解 / 完全水解”。<br /><strong>【易错】检验葡萄糖前必须先中和酸</strong>（水解用稀硫酸催化），否则 Cu(OH)₂ 会被酸溶解，无法生成砖红色沉淀。</p></div>
+
+<h4>2. 油脂</h4>
+<ul>
+<li><strong>组成</strong>：油脂是<strong>高级脂肪酸</strong>（如硬脂酸 C₁₇H₃₅COOH、油酸 C₁₇H₃₃COOH）与<strong>丙三醇</strong>（甘油 HOCH₂CH(OH)CH₂OH）形成的<strong>酯</strong>，属于酯类。</li>
+<li><strong>状态</strong>：常温下呈固态的叫<strong>脂肪</strong>（多为饱和高级脂肪酸甘油酯，如猪油），呈液态的叫<strong>油</strong>（多为不饱和高级脂肪酸甘油酯，如花生油、豆油）。</li>
+<li><strong>物理性质</strong>：密度小于水，<strong>不溶于水</strong>，易溶于有机溶剂；工业上用有机溶剂萃取油脂。</li>
+<li><strong>水解</strong>：<code>油脂 + 3H₂O —酸或酶→ 高级脂肪酸 + 甘油</code>（酸性条件，可逆）。</li>
+<li><strong>皂化反应</strong>：油脂在<strong>碱性</strong>条件下的水解：<code>油脂 + 3NaOH —加热→ 3高级脂肪酸钠 + 甘油</code>。高级脂肪酸钠是<strong>肥皂</strong>的主要成分，甘油是重要化工原料。<strong>皂化反应是水解反应的特例，不是“酸碱中和”</strong>。</li>
+<li><strong>氢化（硬化）</strong>：液态油加氢转化为固态脂肪，制人造奶油、硬化油：<code>C₁₇H₃₃COOH + H₂ —Ni、加热→ C₁₇H₃₅COOH</code>（油酸→硬脂酸）。</li>
+</ul>
+
+<h4>3. 蛋白质</h4>
+<div class="table-wrap">
+<table style="table-layout:fixed">
+<colgroup><col style="width:18%"><col style="width:44%"><col style="width:38%"></colgroup>
+<thead><tr><th>性质</th><th>做法与现象</th><th>可逆性 / 应用</th></tr></thead>
+<tbody>
+<tr><td>水解</td><td>在酸、碱或酶作用下最终水解为<strong>氨基酸</strong></td><td>人体内消化吸收的基础；氨基酸可再合成人体所需蛋白质</td></tr>
+<tr><td>盐析</td><td>向蛋白质溶液中加入浓的<strong>轻金属盐</strong>溶液（如饱和 (NH₄)₂SO₄、Na₂SO₄），蛋白质析出</td><td><strong>可逆</strong>，加水可重新溶解；用于<strong>分离提纯</strong>蛋白质（不是变性）</td></tr>
+<tr><td>变性</td><td>加热、紫外线、强酸强碱、重金属盐（CuSO₄、Pb(Ac)₂、HgCl₂）、甲醛、酒精等使其凝结</td><td><strong>不可逆</strong>，失去生理活性；可用于杀菌消毒（酒精、高温）、解毒（误服重金属盐后服蛋清或牛奶）</td></tr>
+<tr><td>颜色反应</td><td>某些蛋白质遇<strong>浓硝酸</strong>变<strong>黄色</strong>（含苯环的氨基酸）</td><td>检验蛋白质的方法之一</td></tr>
+<tr><td>灼烧</td><td>灼烧时产生<strong>烧焦羽毛的气味</strong></td><td>鉴别蛋白质（如区分羊毛与化纤）</td></tr>
+</tbody>
+</table>
+</div>
+<blockquote class="warning"><p><strong>【易错】盐析 ≠ 变性</strong>：盐析用<strong>浓的轻金属盐（Na⁺、NH₄⁺ 等）</strong>，可逆，蛋白质结构未破坏；变性用<strong>重金属盐、加热、强酸碱、酒精</strong>，不可逆。<br />注意：CuSO₄ 属于重金属盐，会使蛋白质<strong>变性</strong>，不能用于盐析；医用酒精消毒是使细菌蛋白质<strong>变性</strong>。</p></blockquote>
+
+<h4>4. 三类营养物质的检验汇总</h4>
+<div class="table-wrap">
+<table style="table-layout:fixed">
+<colgroup><col style="width:22%"><col style="width:34%"><col style="width:44%"></colgroup>
+<thead><tr><th>待检物质</th><th>试剂 / 操作</th><th>现象与结论</th></tr></thead>
+<tbody>
+<tr><td>淀粉</td><td>碘水（碘酒）</td><td>变<strong>蓝</strong> → 含淀粉（碘遇淀粉显蓝是物理吸附，加热褪色、冷却复蓝）</td></tr>
+<tr><td>葡萄糖（还原性糖）</td><td>银氨溶液温水浴；或新制 Cu(OH)₂ 共热</td><td>出现<strong>银镜</strong>；或生成<strong>砖红色</strong> Cu₂O 沉淀</td></tr>
+<tr><td>蔗糖（非还原性）</td><td>先加稀硫酸水浴加热水解，<strong>NaOH 中和</strong>后再做银镜/Cu(OH)₂ 试验</td><td>水解前无银镜，水解后有银镜 → 蔗糖水解生成葡萄糖</td></tr>
+<tr><td>蛋白质</td><td>浓硝酸；灼烧；饱和 (NH₄)₂SO₄</td><td>变黄；烧焦羽毛味；盐析（可逆）</td></tr>
+<tr><td>油脂</td><td>加水振荡；加 NaOH 加热</td><td>不溶解、分层（密度小于水）；皂化后无分层、有肥皂味</td></tr>
+</tbody>
+</table>
+</div>
+
+<h4>5. 例题</h4>
+<div class="note"><p><strong>例 31</strong>　某学生检验淀粉水解程度：取水解液加碘水不变蓝，加新制 Cu(OH)₂ 共热无砖红色沉淀。请分析可能原因。</p></div>
+<blockquote class="aside"><p><strong>解</strong>：碘水不变蓝说明淀粉已水解完全；但 Cu(OH)₂ 无砖红色，可能是：① 水解液<strong>没有先加 NaOH 中和</strong>，残余硫酸把 Cu(OH)₂ 溶解了；② 水解时间不足、温度不够，葡萄糖太少；③ Cu(OH)₂ 不是新制的（已变质）；④ 加热方式不当（未煮沸）。<br /><strong>答案</strong>：最可能是①，必须先中和至碱性再检验还原性糖。规范结论：淀粉已完全水解，但葡萄糖的检验操作有误。</p></blockquote>
+
+<div class="note"><p><strong>例 32</strong>　误服重金属盐（如 Pb²⁺、Hg²⁺）后，为什么可立即服用大量牛奶或生蛋清？</p></div>
+<blockquote class="aside"><p><strong>解</strong>：牛奶、蛋清富含蛋白质，重金属离子使蛋白质<strong>变性</strong>（不可逆），重金属离子被蛋白质结合、包裹，减少其被人体吸收，从而减轻中毒。<br /><strong>答案</strong>：利用蛋白质变性“固定”重金属离子；同时应尽快就医。<strong>注意</strong>：不能靠“喝盐水”解毒（盐析不解决重金属中毒）。</p></blockquote>
+
+<div class="note"><p><strong>例 33</strong>　写出硬脂酸甘油酯（C₁₇H₃₅COO）₃C₃H₅ 在 NaOH 溶液中加热的化学方程式，并指出产物用途。</p></div>
+<blockquote class="aside"><p><strong>解</strong>：<code>(C₁₇H₃₅COO)₃C₃H₅ + 3NaOH —加热→ 3C₁₇H₃₅COONa + C₃H₅(OH)₃</code>。<br /><strong>答案</strong>：产物硬脂酸钠是肥皂主要成分，甘油（丙三醇）用于化妆品、制药、制硝化甘油；该反应即<strong>皂化反应</strong>。</p></blockquote>
+
+<blockquote class="warning"><p><strong>【易错】本节高频错误</strong>：① 认为糖类都甜、都有还原性（蔗糖、淀粉无还原性）；② 淀粉与纤维素通式相同但<strong>不是同分异构体</strong>（n 值不同，是混合物）；③ 把油脂当“高分子”（油脂是甘油酯，相对分子质量不大，不属高分子）；④ 盐析与变性混淆；⑤ 检验葡萄糖前不中和酸。</p></blockquote>
+<h2 id="c2-cheat">五、方程式与现象速查</h2>
+
+<p>这一节是“考前扫一眼”的清单。默写时注意：<strong>条件（点燃、加热、催化剂、浓硫酸）不能漏，气体与沉淀符号不能少，可逆反应用 ⇌</strong>。</p>
+
+<h4>1. 金属及其化合物（25 条）</h4>
+<div class="table-wrap">
+<table style="table-layout:fixed">
+<colgroup><col style="width:36%"><col style="width:30%"><col style="width:34%"></colgroup>
+<thead><tr><th>反应</th><th>方程式</th><th>现象 / 备注</th></tr></thead>
+<tbody>
+<tr><td>钠常温氧化</td><td><code>4Na + O₂ = 2Na₂O</code></td><td>表面变暗，生成白色固体</td></tr>
+<tr><td>钠点燃</td><td><code>2Na + O₂ —点燃→ Na₂O₂</code></td><td>黄色火焰，淡黄色固体</td></tr>
+<tr><td>钠与水</td><td><code>2Na + 2H₂O = 2NaOH + H₂↑</code></td><td>浮、熔、游、响、红</td></tr>
+<tr><td>钠与氯气</td><td><code>2Na + Cl₂ —点燃→ 2NaCl</code></td><td>白色烟</td></tr>
+<tr><td>过氧化钠与水</td><td><code>2Na₂O₂ + 2H₂O = 4NaOH + O₂↑</code></td><td>放热、放氧气</td></tr>
+<tr><td>过氧化钠与 CO₂</td><td><code>2Na₂O₂ + 2CO₂ = 2Na₂CO₃ + O₂</code></td><td>供氧原理；固体增重“CO”</td></tr>
+<tr><td>镁燃烧</td><td><code>2Mg + O₂ —点燃→ 2MgO</code></td><td>耀眼白光，白色固体</td></tr>
+<tr><td>镁与热水</td><td><code>Mg + 2H₂O —加热→ Mg(OH)₂ + H₂↑</code></td><td>缓慢，溶液变红（酚酞）</td></tr>
+<tr><td>铝与氧气</td><td><code>4Al + 3O₂ = 2Al₂O₃</code></td><td>致密氧化膜，耐腐蚀</td></tr>
+<tr><td>铝与 NaOH</td><td><code>2Al + 2NaOH + 2H₂O = 2NaAlO₂ + 3H₂↑</code></td><td>铝“两性”的体现</td></tr>
+<tr><td>氧化铝与 NaOH</td><td><code>Al₂O₃ + 2NaOH = 2NaAlO₂ + H₂O</code></td><td>两性氧化物</td></tr>
+<tr><td>氢氧化铝受热</td><td><code>2Al(OH)₃ —加热→ Al₂O₃ + 3H₂O</code></td><td>白色固体分解</td></tr>
+<tr><td>氢氧化铝与 NaOH</td><td><code>Al(OH)₃ + NaOH = NaAlO₂ + 2H₂O</code></td><td>沉淀溶解</td></tr>
+<tr><td>铁燃烧</td><td><code>3Fe + 2O₂ —点燃→ Fe₃O₄</code></td><td>火星四射，黑色固体</td></tr>
+<tr><td>铁与氯气</td><td><code>2Fe + 3Cl₂ —点燃→ 2FeCl₃</code></td><td>棕黄色烟（+3 价）</td></tr>
+<tr><td>铁与硫</td><td><code>Fe + S —加热→ FeS</code></td><td>黑色固体（+2 价）</td></tr>
+<tr><td>铁与水蒸气</td><td><code>3Fe + 4H₂O(g) —高温→ Fe₃O₄ + 4H₂↑</code></td><td>固体质量增大</td></tr>
+<tr><td>铁与盐酸</td><td><code>Fe + 2HCl = FeCl₂ + H₂↑</code></td><td>溶液变浅绿（+2 价）</td></tr>
+<tr><td>铁与硫酸铜</td><td><code>Fe + CuSO₄ = FeSO₄ + Cu</code></td><td>湿法炼铜；铁钉附红色铜</td></tr>
+<tr><td>Fe²⁺ 被氯气氧化</td><td><code>2Fe²⁺ + Cl₂ = 2Fe³⁺ + 2Cl⁻</code></td><td>浅绿 → 棕黄</td></tr>
+<tr><td>Fe³⁺ 与铜</td><td><code>2Fe³⁺ + Cu = 2Fe²⁺ + Cu²⁺</code></td><td>蚀刻铜板；溶液变蓝绿</td></tr>
+<tr><td>Fe(OH)₂ 被氧化</td><td><code>4Fe(OH)₂ + O₂ + 2H₂O = 4Fe(OH)₃</code></td><td>白 → 灰绿 → 红褐</td></tr>
+<tr><td>Fe(OH)₃ 受热</td><td><code>2Fe(OH)₃ —加热→ Fe₂O₃ + 3H₂O</code></td><td>红褐色 → 红棕色</td></tr>
+<tr><td>氢氧化铜受热</td><td><code>Cu(OH)₂ —加热→ CuO + H₂O</code></td><td>蓝色 → 黑色</td></tr>
+<tr><td>铜与浓硫酸</td><td><code>Cu + 2H₂SO₄(浓) —加热→ CuSO₄ + SO₂↑ + 2H₂O</code></td><td>溶液变蓝，有刺激性气体</td></tr>
+</tbody>
+</table>
+</div>
+
+<h4>2. 离子检验与颜色速查</h4>
+<div class="table-wrap">
+<table style="table-layout:fixed">
+<colgroup><col style="width:16%"><col style="width:46%"><col style="width:38%"></colgroup>
+<thead><tr><th>对象</th><th>试剂与操作</th><th>现象</th></tr></thead>
+<tbody>
+<tr><td>Fe³⁺</td><td>KSCN 溶液（或 NH₄SCN）</td><td>溶液变<strong>红</strong>（血红色）</td></tr>
+<tr><td>Fe²⁺</td><td>先加 KSCN 不变色，再加氯水（或 H₂O₂）</td><td>后<strong>变红</strong></td></tr>
+<tr><td>Fe²⁺（另一法）</td><td>加 NaOH 溶液</td><td>白色沉淀 → 灰绿 → 红褐</td></tr>
+<tr><td>Al³⁺</td><td>加 NaOH 至过量</td><td>白色沉淀，<strong>过量后溶解</strong></td></tr>
+<tr><td>Mg²⁺</td><td>加 NaOH 至过量</td><td>白色沉淀，<strong>不溶解</strong></td></tr>
+<tr><td>Cu²⁺</td><td>加 NaOH 溶液</td><td>蓝色絮状沉淀</td></tr>
+<tr><td>Na⁺</td><td>焰色试验（铂丝蘸取，酒精灯外焰）</td><td><strong>黄色</strong>火焰</td></tr>
+<tr><td>K⁺</td><td>焰色试验（透过蓝色钴玻璃观察）</td><td><strong>紫色</strong>火焰</td></tr>
+<tr><td>CO₃²⁻</td><td>加稀盐酸，产生气体通入澄清石灰水</td><td>石灰水<strong>变浑浊</strong></td></tr>
+<tr><td>SO₄²⁻</td><td>先加稀盐酸酸化，再加 BaCl₂ 溶液</td><td>白色沉淀（不溶于酸）</td></tr>
+<tr><td>Cl⁻</td><td>加稀硝酸酸化，再加 AgNO₃ 溶液</td><td>白色沉淀（不溶于稀硝酸）</td></tr>
+</tbody>
+</table>
+</div>
+
+<h4>3. 有机反应 12 条</h4>
+<div class="table-wrap">
+<table style="table-layout:fixed">
+<colgroup><col style="width:26%"><col style="width:44%"><col style="width:30%"></colgroup>
+<thead><tr><th>反应</th><th>方程式</th><th>类型</th></tr></thead>
+<tbody>
+<tr><td>甲烷氯代（第一步）</td><td><code>CH₄ + Cl₂ —光照→ CH₃Cl + HCl</code></td><td>取代</td></tr>
+<tr><td>甲烷燃烧</td><td><code>CH₄ + 2O₂ —点燃→ CO₂ + 2H₂O</code></td><td>氧化</td></tr>
+<tr><td>乙烯与溴</td><td><code>CH₂=CH₂ + Br₂ → CH₂BrCH₂Br</code></td><td>加成</td></tr>
+<tr><td>乙烯加氢</td><td><code>CH₂=CH₂ + H₂ —催化剂、加热→ CH₃CH₃</code></td><td>加成</td></tr>
+<tr><td>乙烯水化</td><td><code>CH₂=CH₂ + H₂O —催化剂、加热加压→ CH₃CH₂OH</code></td><td>加成</td></tr>
+<tr><td>乙烯加聚</td><td><code>nCH₂=CH₂ —催化剂→ [CH₂—CH₂]ₙ</code></td><td>加聚</td></tr>
+<tr><td>乙炔制备</td><td><code>CaC₂ + 2H₂O = C₂H₂↑ + Ca(OH)₂</code></td><td>水解（制气）</td></tr>
+<tr><td>苯的溴代</td><td><code>C₆H₆ + Br₂ —FeBr₃→ C₆H₅Br + HBr</code></td><td>取代</td></tr>
+<tr><td>苯的硝化</td><td><code>C₆H₆ + HNO₃ —浓硫酸、55—60℃→ C₆H₅NO₂ + H₂O</code></td><td>取代</td></tr>
+<tr><td>乙醇与钠</td><td><code>2CH₃CH₂OH + 2Na → 2CH₃CH₂ONa + H₂↑</code></td><td>置换</td></tr>
+<tr><td>乙醇催化氧化</td><td><code>2CH₃CH₂OH + O₂ —Cu/Ag、加热→ 2CH₃CHO + 2H₂O</code></td><td>氧化</td></tr>
+<tr><td>酯化反应</td><td><code>CH₃COOH + CH₃CH₂OH —浓硫酸、加热⇌ CH₃COOC₂H₅ + H₂O</code></td><td>取代（酯化）</td></tr>
+</tbody>
+</table>
+</div>
+
+<h4>4. 反应类型判别表</h4>
+<div class="table-wrap">
+<table style="table-layout:fixed">
+<colgroup><col style="width:18%"><col style="width:42%"><col style="width:40%"></colgroup>
+<thead><tr><th>类型</th><th>特征</th><th>典型例子</th></tr></thead>
+<tbody>
+<tr><td>取代反应</td><td>有机物中的原子（或原子团）被替换，另有小分子生成</td><td>CH₄ + Cl₂（光照）、苯的溴代与硝化、酯化</td></tr>
+<tr><td>加成反应</td><td>双键/三键打开，原子或基团直接加上，<strong>无小分子生成</strong></td><td>乙烯加 Br₂/H₂/H₂O；乙炔加成；苯加 H₂</td></tr>
+<tr><td>加聚反应</td><td>含 C=C 的小分子相互加成成长链，无小分子生成</td><td>乙烯 → 聚乙烯</td></tr>
+<tr><td>氧化反应</td><td>得氧或失氢；有机物被氧化</td><td>燃烧、乙醇催化氧化、乙烯使 KMnO₄ 褪色</td></tr>
+<tr><td>水解反应</td><td>与水反应，断裂酯基、糖苷键、肽键</td><td>酯水解、油脂皂化、蔗糖/淀粉水解、蛋白质水解</td></tr>
+<tr><td>酯化反应</td><td>酸 + 醇 → 酯 + 水（可逆）</td><td>乙酸 + 乙醇 → 乙酸乙酯</td></tr>
+</tbody>
+</table>
+</div>
+
+<blockquote class="warning"><p><strong>【易错】取代、加成、酯化的判别顺序</strong>：先看“有没有小分子（HCl、H₂O）生成”——有 → 取代（或酯化）；没有 → 加成。再看“反应物是不是含 C=C 的小分子且产物是高分子”——是 → 加聚。</p></blockquote>
+
+<h2 id="c2-models">六、计算与推断模型</h2>
+
+<p>以下 7 个模型覆盖本章 90% 的计算题。每个模型都是“<strong>识别特征 → 选定工具 → 列式 → 检验</strong>”。</p>
+
+<h4>模型 1　金属与酸/碱反应的电子守恒</h4>
+<pre><code>n(H₂) = n(金属) × 金属的化合价 / 2
+n(e⁻) = n(金属) × 化合价
+混合物：m总 = Σ n_i × M_i，且 Σ n_i · 价_i = 2 n(H₂)</code></pre>
+<p>适用：金属与盐酸、稀硫酸、NaOH（仅 Al、Zn 等两性金属）反应。要点：<strong>Fe 与酸反应按 +2 计</strong>，Al 按 +3 计。</p>
+
+<h4>模型 2　Na₂O₂ 与 CO₂、H₂O 的“增重”</h4>
+<pre><code>2Na₂O₂ + 2CO₂ = 2Na₂CO₃ + O₂　　固体增重 = n(CO₂) × 28 g
+2Na₂O₂ + 2H₂O = 4NaOH + O₂　　　固体增重 = n(H₂O) × 2 g</code></pre>
+<p>记忆：增重相当于“CO”与“H₂”的质量。若混合气体依次通过 Na₂O₂ 与其他吸收剂，按每一步的增重逐级叠加即可。</p>
+
+<h4>模型 3　“铝三角”图像与计算</h4>
+<pre><code>Al³⁺ —OH⁻→ Al(OH)₃↓ —OH⁻→ AlO₂⁻
+AlO₂⁻ —H⁺→ Al(OH)₃↓ —H⁺→ Al³⁺</code></pre>
+<p>关键比例：① 1 mol Al³⁺ 消耗 3 mol OH⁻ 生成沉淀；再消耗 1 mol OH⁻ 使沉淀完全溶解（共 4 mol）；② 用 NaOH 与 AlCl₃ 互滴时，纵轴沉淀量、横轴 NaOH 体积的图像呈“先升后平再降”或“先平后升”。判断要点：<strong>沉淀最大时 n(Al³⁺) : n(OH⁻) = 1 : 3</strong>。</p>
+
+<h4>模型 4　“铁三角”转化与判断</h4>
+<pre><code>Fe —强氧化剂(Cl₂/HNO₃/H₂O₂)→ Fe³⁺ —还原剂(Fe/Cu/I⁻)→ Fe²⁺ —氧化剂(O₂/Cl₂)→ Fe³⁺</code></pre>
+<p>常用关系：<code>2Fe³⁺ + Fe = 3Fe²⁺</code>（把 Fe³⁺ 还原为 Fe²⁺ 常用过量铁粉）；<code>2Fe²⁺ + Cl₂ = 2Fe³⁺ + 2Cl⁻</code>（检验 Fe²⁺ 时加氯水）。计算时先判断<strong>谁过量</strong>，再定产物价态。</p>
+
+<h4>模型 5　反应速率的换算与比较</h4>
+<pre><code>v(目标物) = Δc(目标物)/Δt = v(参照物) × 计量数(目标)/计量数(参照)</code></pre>
+<p>三步：① 统一单位（mol/(L·s) ↔ mol/(L·min)，乘以或除以 60）；② 除以各自计量数，化为“同一基准”；③ 比较数值大小。<strong>【易错】不除以计量数直接比较，是本节最常见的失分点。</strong></p>
+
+<h4>模型 6　平衡“三段式”与转化率</h4>
+<pre><code>　　　aA + bB ⇌ cC + dD
+起始　 n₁　 n₂　　 0　 0
+转化　 ax　 bx　　cx　dx
+平衡　n₁−ax n₂−bx　cx　dx
+
+α(A) = ax/n₁ × 100%
+平衡总物质的量 = n₁ + n₂ + (c + d − a − b)x
+体积分数 φ(C) = cx / 总物质的量</code></pre>
+<p>由“某物质平衡浓度”或“体积分数”“压强比”列一个方程，解出 x 即可。常用隐含条件：<strong>恒温恒容时，压强比 = 物质的量之比</strong>；<strong>恒温恒压时，体积比 = 物质的量之比</strong>。</p>
+
+<h4>模型 7　有机物燃烧与分子式确定</h4>
+<pre><code>C_xH_yO_z + (x + y/4 − z/2) O₂ → x CO₂ + (y/2) H₂O
+
+n(C) = n(CO₂)；n(H) = 2n(H₂O)；n(O) = (m − 12n(C) − n(H))/16
+若为气态烃：M = 密度 × 22.4（标准状况）
+平均摩尔质量 M̄ = m总 / n总</code></pre>
+<p>由“CO₂ 与 H₂O 的物质的量比”可得 C : H；再用相对分子质量或通式（烷烃 C<sub>n</sub>H<sub>2n+2</sub>、烯烃 C<sub>n</sub>H<sub>2n</sub>、炔烃 C<sub>n</sub>H<sub>2n−2</sub>、苯的同系物 C<sub>n</sub>H<sub>2n−6</sub>）确定 n。</p>
+
+<div class="note"><p><strong>例 34</strong>　某气态烃 0.1 mol 完全燃烧，生成 8.8 g CO₂ 和 5.4 g H₂O，求该烃的分子式。</p></div>
+<blockquote class="aside"><p><strong>解</strong>：n(CO₂) = 8.8/44 = 0.2 mol → n(C) = 0.2 mol；n(H₂O) = 5.4/18 = 0.3 mol → n(H) = 0.6 mol。0.1 mol 烃含 C 0.2 mol、H 0.6 mol，故 1 mol 烃含 C 2 mol、H 6 mol → C₂H₆。<br /><strong>答案</strong>：<strong>C₂H₆</strong>（乙烷，符合 C<sub>n</sub>H<sub>2n+2</sub>，n = 2）。若算得 C₂H₄ 则是乙烯。</p></blockquote>
+
+<div class="note"><p><strong>例 35</strong>　把 4.6 g 某有机物完全燃烧，生成 4.48 L CO₂（标准状况）和 5.4 g H₂O，求其实验式；若其相对分子质量为 46，求分子式。</p></div>
+<blockquote class="aside"><p><strong>解</strong>：n(C) = 4.48/22.4 = 0.2 mol（2.4 g）；n(H) = 2 × 5.4/18 = 0.6 mol（0.6 g）；m(O) = 4.6 − 2.4 − 0.6 = 1.6 g → n(O) = 0.1 mol。C : H : O = 0.2 : 0.6 : 0.1 = 2 : 6 : 1，实验式 C₂H₆O，式量 46，与相对分子质量相同，故分子式为 <strong>C₂H₆O</strong>（乙醇或二甲醚）。<br /><strong>答案</strong>：实验式 C₂H₆O，分子式 C₂H₆O；结合“能与钠反应放出 H₂”可确定为乙醇。</p></blockquote>
+<h2 id="c2-errors">七、易错点清单（20 条）</h2>
+
+<blockquote class="warning">
+<p><strong>每条都写成“错误做法 → 正确做法”，复习时逐条自问“我会不会这样错”。</strong></p>
+<ol>
+<li><strong>金属与酸反应产物价态</strong>：错——Fe + 2HCl = FeCl₃ + H₂↑；对——<code>Fe + 2HCl = FeCl₂ + H₂↑</code>（稀酸只能把铁氧化到 +2）。</li>
+<li><strong>铁燃烧产物</strong>：错——生成 Fe₂O₃；对——生成 <code>Fe₃O₄</code>；Fe₂O₃ 是铁锈的主要成分。</li>
+<li><strong>钠与盐溶液</strong>：错——钠置换成 Cu；对——钠先与水反应，生成 Cu(OH)₂ 蓝色沉淀。</li>
+<li><strong>钝化</strong>：错——“铁与浓硫酸不反应”；对——常温下迅速反应生成致密氧化膜后<strong>停止</strong>，加热仍反应。</li>
+<li><strong>Na₂O₂ 分类</strong>：错——Na₂O₂ 是碱性氧化物；对——是<strong>过氧化物</strong>，与酸反应还放出 O₂。</li>
+<li><strong>Al(OH)₃ 溶解性</strong>：错——溶于氨水；对——只溶于<strong>强酸、强碱</strong>，不溶于弱碱氨水。</li>
+<li><strong>明矾净水</strong>：错——杀菌消毒；对——<strong>吸附沉降</strong>悬浮杂质，无杀菌作用。</li>
+<li><strong>Fe²⁺ 检验</strong>：错——直接加 KSCN 看是否变红；对——先加 KSCN（不变红），再<strong>加氯水变红</strong>。</li>
+<li><strong>放热反应判断</strong>：错——需要加热的反应就是吸热反应；对——<strong>看反应物与生成物的总能量差</strong>，燃烧需点燃但放热。</li>
+<li><strong>原电池电子路径</strong>：错——电子通过溶液；对——电子只走<strong>导线</strong>，溶液中是<strong>离子</strong>定向移动。</li>
+<li><strong>原电池正负极</strong>：错——活动性强的金属一定是负极；对——要结合电解质：<strong>Mg-Al-NaOH 溶液中 Al 是负极</strong>。</li>
+<li><strong>速率单位与比较</strong>：错——直接比较不同物质的速率数值；对——先<strong>统一单位</strong>，再<strong>除以计量数</strong>化为同一基准。</li>
+<li><strong>固体用量与速率</strong>：错——多加固体反应物能加快速率；对——只有<strong>增大表面积</strong>（粉碎）才加快。</li>
+<li><strong>催化剂与平衡</strong>：错——加催化剂能提高转化率；对——<strong>同等加快正逆反应</strong>，只缩短达到平衡的时间。</li>
+<li><strong>平衡标志</strong>：错——恒容、全为气体时“密度不变”说明平衡；对——密度<strong>始终不变</strong>，不能作标志。</li>
+<li><strong>平衡标志（方向）</strong>：错——v(SO₂)消耗 = v(SO₃)生成 说明平衡；对——两者都指<strong>正反应</strong>，须一正一逆。</li>
+<li><strong>加压与平衡</strong>：错——加压一定使平衡移动；对——<strong>反应前后气体分子数相等时不移动</strong>（H₂ + I₂ ⇌ 2HI）。</li>
+<li><strong>苯与溴水</strong>：错——苯使溴水褪色（加成）；对——苯只能<strong>萃取</strong>溴（物理变化），不能加成。</li>
+<li><strong>酯化断键</strong>：错——醇脱羟基、酸脱氢；对——<strong>酸脱羟基、醇脱氢</strong>（用 ¹⁸O 标记可验证）。</li>
+<li><strong>盐析与变性</strong>：错——CuSO₄ 使蛋白质盐析；对——CuSO₄ 是重金属盐，使蛋白质<strong>变性</strong>（不可逆）；盐析用浓 (NH₄)₂SO₄。</li>
+</ol>
+</blockquote>
+
+<h2 id="c2-review">八、复盘清单（可逐条打勾）</h2>
+
+<p>用法：合上页面，逐条口述；说不出来的回到对应小节。全部打勾约需 40 分钟，适合考前一周每天一遍。</p>
+
+<h4>A. 金属及其化合物（12 条）</h4>
+<ul>
+<li class="task-item">我能默写金属活动性顺序，并说出它的三条用途（与酸反应、置换、还原性强弱）。</li>
+<li class="task-item">我能写出 Na、Mg、Al、Fe、Cu 与 O₂ 反应的方程式，并说出各自的条件与产物颜色。</li>
+<li class="task-item">我能解释“Fe 与 Cl₂ 生成 FeCl₃、与盐酸生成 FeCl₂”的原因。</li>
+<li class="task-item">我能写出 Na、Mg、Fe 与水的反应，并说明条件差异。</li>
+<li class="task-item">我能写出 Al 与 NaOH、Al₂O₃ 与 NaOH、Al(OH)₃ 与 NaOH 的三个方程式，并说明“两性”。</li>
+<li class="task-item">我能说出 Na₂O₂ 与 H₂O、CO₂ 的反应，并计算固体增重。</li>
+<li class="task-item">我能列表比较 Na₂CO₃ 与 NaHCO₃ 的溶解性、碱性、热稳定性、与酸反应和鉴别方法。</li>
+<li class="task-item">我能描述 Fe(OH)₂ 的颜色变化并写出氧化方程式。</li>
+<li class="task-item">我能写出 Fe²⁺、Fe³⁺ 相互转化的三个方程式（Cl₂ 氧化、Fe/Cu 还原）。</li>
+<li class="task-item">我能设计 Fe³⁺、Fe²⁺、Al³⁺、Mg²⁺ 的检验方案（含顺序与现象）。</li>
+<li class="task-item">我能说出四种金属冶炼方法及各自适用的金属，并各举一例。</li>
+<li class="task-item">我能写出铜锌原电池的电极反应式、总反应，并说明电子与离子的移动方向、pH 变化。</li>
+</ul>
+
+<h4>B. 速率与平衡（10 条）</h4>
+<ul>
+<li class="task-item">我能写出速率表达式、单位，并说明为什么不能用固体表示速率。</li>
+<li class="task-item">我能把不同物质表示的速率换算到同一物质并比较大小。</li>
+<li class="task-item">我能列举影响速率的五个外因，并说明温度、催化剂影响速率的本质。</li>
+<li class="task-item">我能说明“恒容充惰性气体”和“恒压充惰性气体”对速率的不同影响。</li>
+<li class="task-item">我能背出化学平衡状态的定义与“逆、等、动、定、变”五个字。</li>
+<li class="task-item">我能判断 8 种常见说法是否可作平衡标志（含密度、压强、平均摩尔质量）。</li>
+<li class="task-item">我能说明浓度、温度、压强、催化剂对平衡移动的影响方向。</li>
+<li class="task-item">我能用三段式计算转化率、平衡浓度与体积分数。</li>
+<li class="task-item">我能读懂 v-t 图与含量-温度/压强图，判断反应的热效应与气体分子数变化。</li>
+<li class="task-item">我能解释接触法制硫酸为何选 475 ℃、过量空气、98.3% 浓硫酸吸收，并说出尾气处理的两套方案。</li>
+</ul>
+
+<h4>C. 有机化合物（12 条）</h4>
+<ul>
+<li class="task-item">我能说出碳四价、碳骨架（链状/环状）与官能团的概念。</li>
+<li class="task-item">我能写出甲烷的电子式、结构式，并说明正四面体结构。</li>
+<li class="task-item">我能写出甲烷氯代的四步方程式，并说明“取代”与产物是混合物。</li>
+<li class="task-item">我能用通式 C<sub>n</sub>H<sub>2n+2</sub> 判断烷烃，并说出同系物的三个条件。</li>
+<li class="task-item">我能写出 C₄H₁₀、C₅H₁₂ 的全部同分异构体，并解释支链越多沸点越低。</li>
+<li class="task-item">我能写出乙烯与 Br₂、H₂、H₂O 的加成及加聚方程式，并说明“加成 vs 取代”。</li>
+<li class="task-item">我能说明苯的结构特点，并区分苯与烯烃对溴水、KMnO₄ 的不同表现。</li>
+<li class="task-item">我能说出石油分馏、裂化、裂解与煤的干馏、气化、液化，并判断物理/化学变化。</li>
+<li class="task-item">我能写出乙醇与钠、乙醇催化氧化、乙醇燃烧的方程式，并指出断键位置。</li>
+<li class="task-item">我能写出乙酸的酯化方程式，说明“酸脱羟基、醇脱氢”与浓硫酸的作用。</li>
+<li class="task-item">我能说出糖类、油脂、蛋白质的分类、水解产物与特征检验（碘水、银镜、盐析、变性）。</li>
+<li class="task-item">我能用溴水、KMnO₄、新制 Cu(OH)₂、碘水设计一组鉴别实验，区分甲烷/乙烯/苯/乙醇/乙酸/葡萄糖/淀粉。</li>
+</ul>
+
+<h4>D. 综合（6 条）</h4>
+<ul>
+<li class="task-item">我能把“金属活动性 → 氧化还原 → 原电池”串成一条线解释金属腐蚀。</li>
+<li class="task-item">我能把“速率—平衡—条件选择”串起来解释一个工业反应（制硫酸或合成氨）。</li>
+<li class="task-item">我能由分子式、燃烧数据推出有机物结构（模型 7）。</li>
+<li class="task-item">我能在离子方程式题中正确拆写：强酸强碱可溶盐拆、弱酸弱碱沉淀气体不拆、乙酸写分子式。</li>
+<li class="task-item">我能说出本册与必修第一册的衔接点（离子反应、氧化还原、卤素、硫氮、原子结构）。</li>
+<li class="task-item">我能限时 60 分钟完成一套本章综合练习，并把错题归入上面 20 条易错点。</li>
+</ul>
+
+<h2 id="c2-note">九、整理说明</h2>
+
+<h4>1. 教材依据</h4>
+<ul>
+<li>章节结构依据<strong>沪科技版（上海科学技术出版社）普通高中教科书·化学·必修第二册（2020 年审定）</strong>：第5章 金属及其化合物（5.1 金属的性质、5.2 重要的金属化合物、5.3 化学变化中的能量变化、项目学习活动“如何测定菠菜中铁元素的含量”）、第6章 化学反应速率和化学平衡（6.1 化学反应速率、6.2 化学平衡、6.3 化工生产）、第7章 常见的有机化合物（7.1 饱和烃、7.2 不饱和烃、7.3 乙醇和乙酸、7.4 糖、油脂和蛋白质）。</li>
+<li>正文关键表述与教材一致：原电池以锌铜稀硫酸为例，电极反应式写作 <code>Zn − 2e⁻ = Zn²⁺</code>（负极）、<code>2H⁺ + 2e⁻ = H₂</code>（正极）；教材把化学平衡状态表述为“可逆反应在该条件下所能进行的最大程度”，并从“正逆反应速率相等、各组分含量不变”定义；接触法制硫酸转化温度取 <strong>475 ℃</strong>（V₂O₅ 活性最大），转化器内设热交换器回收反应热；乙醇结构由“1.15 g 乙醇与足量钠生成 0.28 L H₂”实验推出，1 mol 乙醇含 1 mol 活泼氢。</li>
+<li>教材未在必修阶段引入<strong>平衡常数 K</strong> 的定量计算，故本页以“定性判断 + 三段式转化率”为主；标【拓展】的内容（勒夏特列原理、活化能、吸氧/析氢腐蚀、乙醇脱水）用于衔接选择性必修，考试若未要求可只作理解。</li>
+</ul>
+
+<h4>2. 标记说明</h4>
+<ul>
+<li><strong>【必背】</strong>：必须能默写的定义、方程式、电极反应式与规律。</li>
+<li><strong>【拓展】</strong>：帮助理解、衔接后续模块，不属教材正文必学。</li>
+<li><strong>【易错】</strong>：考试高频失分点，均写成“错法 → 正确做法”。</li>
+<li>例题连续编号（例 1—例 35），答案统一放在 <code>blockquote.aside</code> 的“解”中；多解题注明讨论方向。</li>
+</ul>
+
+<h4>3. 数据口径</h4>
+<ul>
+<li>相对原子质量取近似值：H 1、C 12、N 14、O 16、Na 23、Mg 24、Al 27、S 32、Cl 35.5、K 39、Ca 40、Fe 56、Cu 64、Zn 65。</li>
+<li>标准状况（0 ℃、101 kPa）气体摩尔体积取 <code>V<sub>m</sub> = 22.4 L/mol</code>；室温下不说明时按题目给定条件计算。</li>
+<li>速率单位统一用 mol/(L·s) 或 mol/(L·min)，换算关系 1 mol/(L·min) = 1/60 mol/(L·s)。</li>
+<li>方程式中的“点燃、加热、高温、催化剂、浓硫酸、光照”等条件按教材写法标注；可逆反应用 <code>⇌</code>。</li>
+<li>颜色描述采用教材常用说法（如 Fe(OH)₂ 白色、Fe(OH)₃ 红褐色、Na₂O₂ 淡黄色、CuSO₄·5H₂O 蓝色）。</li>
+</ul>
+
+<h4>4. 页面与工具体系</h4>
+<ul>
+<li>页面为单文件自包含 HTML：CSS 内联、图标为 data-URI SVG、无任何外部链接与外部字体，可直接双击打开，也可用浏览器“打印 → 另存为 PDF”得到 A4 讲义（打印时自动隐藏侧栏与返回顶部按钮）。</li>
+<li>正文由 <code>temp/chem2/</code> 下的分片按文件名顺序拼接生成；如需修改内容，改分片后重建，直接改成品会在下次重建时被覆盖。</li>
+<li>入口页 <code>index.html</code> 以相对路径登记本页；新增学科或页面时同步页头学科列表与卡片计数。</li>
+</ul>
+        </article>
+        <footer class="doc-footer">
+          <span>原文件：沪科技版必修第二册（第5—7章）教材整理</span>
+          <span>离线单文件 HTML · 目录与样式已内嵌 · 支持 A4 打印</span>
+        </footer>
+      </div>
+    </main>
+  </div>
+  <a class="to-top" href="#top" aria-label="返回顶部" title="返回顶部">↑</a>
+</body>
+</html>
